@@ -13,6 +13,7 @@ FORMATS ("format" in the spec, default "list")
   countdown   event{name, date "YYYY-MM-DD", time, place}; "postDate" (YYYY-MM-DD, the day it posts) sets the day count
 Shared keys: eyebrow, head1, head2, week (subtitle line), sub2, cta, cta2, button, gbpTitle, music 0-3.
 "pace" (e.g. 0.7) shortens every scene for retention; "button": "" drops the end-card button (share test, Nov 18, 2026).
+"tracker" (list format): incomplete-list tracker under each point, filled in as the video goes (default on for 3-7 items; false to turn off). Optional per-item "short" label for it.
 "itemWord" (list format): the word in the bold look's "UPDATE 1 OF 5" label, e.g. "TIP", "STEP", "IDEA" (default UPDATE).
 
 STYLES ("style"): navy | light | bold | cards (normal rotation) and seasonal holiday | shopsmall | yearend
@@ -232,6 +233,31 @@ def draw_item(d, x, y, w, F, p, lt, c):
     for ln in wrap(d, it["title"], tf, w)[:4]: d.text((x, y), ln, font=tf, fill=p["ink"]); y += tf.size * 1.1
     y += _bar(d, x, y, F, p, lt)
     y += _body(d, x, y, w, F, p, it.get("why", ""), 5 if c["L"].v else 3)
+    if _tracker_on(c["spec"]): y += _tracker(d, x, y + 26 * F.s, w, F, p, c) + 26 * F.s
+    return y - y0
+
+
+def _tracker_on(spec):
+    """Incomplete-list tracker (Michael's rule, Nov 30, 2026, from Logan Forsyth's "get more views with lists" reel):
+    show the whole numbered list from the first item, with the items still to come left blank, so viewers stay
+    to see it filled in. On by default for list videos with 3-7 items; set "tracker": false to turn it off."""
+    t = spec.get("tracker")
+    return bool(t) if t is not None else spec.get("format", "list") == "list" and 3 <= len(spec.get("items") or []) <= 7
+
+
+def _tracker(d, x, y, w, F, p, c):
+    items = c["spec"].get("items") or []; i = c["i"]; f = O(700, max(22, F.why.size * 0.82)); rh = f.size * 1.5; y0 = y
+    for k, it in enumerate(items):
+        lab = it.get("short") or it["title"]
+        if k > i: lab = "? ? ?"
+        num = f"{k + 1}."
+        col = p["ink"] if k == i else (p["ink2"] if k < i else p["ink2"])
+        d.text((x, y), num, font=f, fill=p["hi"] if k == i else col)
+        tx = x + d.textlength("00.", font=f) + 8
+        while d.textlength(lab, font=f) > w - (tx - x) and len(lab) > 6: lab = lab[:-2].rstrip() + "…" if not lab.endswith("…") else lab[:-2].rstrip() + "…"
+        d.text((tx, y), lab, font=f, fill=col)
+        if k > i: d.line((tx, y + f.size * 1.05, x + w * 0.62, y + f.size * 1.05), fill=p["ink2"], width=max(2, int(2 * F.s)))
+        y += rh
     return y - y0
 
 
