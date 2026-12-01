@@ -1,0 +1,306 @@
+{
+ "name": "ai-highlevel-series-2026-12",
+ "at": "2026-12-01T10:15:37.809668Z",
+ "results": [
+  {
+   "key": "ai-hl-1",
+   "ch": "facebook",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"f457db1d-3de1-4ec9-9405-0a96ebdbd6c8\"}"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "instagram",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"1b6c36c3-3eff-4e1f-83da-251d07415723\"}"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "instagram-b",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"cffd7335-c514-4831-a9d4-80845f974677\"}"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "threads",
+   "postId": "6b0e9e2d69ac1bfa8de302fa",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "threads-b",
+   "postId": "6b0e9e2dfa4314265199b936",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "linkedin",
+   "postId": "6b0e9e2e12ebcd8fa9c8b011",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "linkedin-b",
+   "postId": "6b0e9e2e2a83e9009d5a0c59",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "bluesky",
+   "postId": "6b0e9e2f12ebcd8fa9c8b1cd",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "youtube",
+   "postId": "6b0e9e2ffa4314265199bd5b",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "youtube-b",
+   "postId": "6b0e9e30efaf2740ada227d7",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "tiktok",
+   "postId": "6b0e9e31efaf2740ada22877",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "tiktok-b",
+   "postId": "6b0e9e312a83e9009d5a0f69",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-1",
+   "ch": "gbp",
+   "postId": "6b0e9e3269ac1bfa8de30b03",
+   "when": "2026-12-07T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "facebook",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"190f7a85-f37c-4fad-a599-76fe2f20f9d2\"}"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "instagram",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"a7f0f26b-4773-4cd2-83ce-a5a1f8f00de3\"}"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "instagram-b",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"c517586f-c796-4df3-838d-992a4ba19fe3\"}"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "threads",
+   "postId": "6b0e9e34cf2a2855cc7cfdb1",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "threads-b",
+   "postId": "6b0e9e35134e18d095150499",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "linkedin",
+   "postId": "6b0e9e3619947017872b78fc",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "linkedin-b",
+   "postId": "6b0e9e36fa4314265199c913",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "bluesky",
+   "postId": "6b0e9e37b0423c3f804fbdfb",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "youtube",
+   "postId": "6b0e9e37b0423c3f804fbef7",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "youtube-b",
+   "postId": "6b0e9e38ccd85cb70c914449",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "tiktok",
+   "postId": "6b0e9e382a83e9009d5a17df",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "tiktok-b",
+   "postId": "6b0e9e39efaf2740ada23185",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-2",
+   "ch": "gbp",
+   "postId": "6b0e9e3a2a83e9009d5a1a15",
+   "when": "2026-12-10T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "facebook",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"31dcd3cb-e19a-42bc-91f3-8d99cb9734b6\"}"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "instagram",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"81cb61dc-22bc-4e3a-9ef6-974ecadb60c2\"}"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "instagram-b",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"08496605-b8d5-426a-ba31-e02f4b1b22f9\"}"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "threads",
+   "postId": "6b0e9e3c2a83e9009d5a1d0c",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "threads-b",
+   "postId": "6b0e9e3c2a83e9009d5a1dcf",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "linkedin",
+   "postId": "6b0e9e3d19947017872b85bd",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "linkedin-b",
+   "postId": "6b0e9e3e781551b816ccba61",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "bluesky",
+   "postId": "6b0e9e3eccd85cb70c91491a",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "youtube",
+   "postId": "6b0e9e3f694349d6da0a94e5",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "youtube-b",
+   "postId": "6b0e9e3f12ebcd8fa9c8be83",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "tiktok",
+   "postId": "6b0e9e40b0423c3f804fccca",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "tiktok-b",
+   "postId": "6b0e9e41781551b816ccbe41",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-3",
+   "ch": "gbp",
+   "postId": "6b0e9e4119947017872b8b99",
+   "when": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "facebook",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"9698e8f4-88e1-4af0-a608-32ec3d8a08ec\"}"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "instagram",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"e6808edd-7115-483d-b8cc-28e96217da03\"}"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "instagram-b",
+   "error": "422: {\"status\":422,\"options\":{},\"message\":[\"property thumbnail should not exist\"],\"name\":\"UnprocessableEntityException\",\"error\":\"Unprocessable Entity\",\"statusCode\":422,\"traceId\":\"58b82b63-9382-401f-ab0b-fb432281f0c7\"}"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "threads",
+   "postId": "6b0e9e43781551b816ccc364",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "threads-b",
+   "postId": "6b0e9e4419947017872b8f08",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "linkedin",
+   "postId": "6b0e9e45fa4314265199dbe1",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "linkedin-b",
+   "postId": "6b0e9e452a83e9009d5a27f0",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "bluesky",
+   "postId": "6b0e9e46781551b816ccc633",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "youtube",
+   "postId": "6b0e9e464bd7a7c7daf6452e",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "youtube-b",
+   "postId": "6b0e9e47fa4314265199dfcf",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "tiktok",
+   "postId": "6b0e9e4812ebcd8fa9c8c1d8",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "tiktok-b",
+   "postId": "6b0e9e48b0423c3f804fd534",
+   "when": "2026-12-17T17:30:00.000Z"
+  },
+  {
+   "key": "ai-hl-4",
+   "ch": "gbp",
+   "postId": "6b0e9e4969ac1bfa8de329e0",
+   "when": "2026-12-17T17:30:00.000Z"
+  }
+ ]
+}
