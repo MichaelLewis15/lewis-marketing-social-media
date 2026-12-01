@@ -2,7 +2,7 @@
  "spec": "daily-social/video-specs/2026-12-16-ai-prompts.json",
  "out": "daily/video/2026-12-16-ai-prompts",
  "ok": true,
- "at": "2026-11-26T02:05:00.154277Z",
+ "at": "2026-12-01T02:06:46.216826Z",
  "seconds": 38.5,
  "qc": {
   "ok": true,
@@ -11,11 +11,11 @@
  },
  "files": {
   "cover169.jpg": "cd8885015d",
-  "cover916.jpg": "87bf45b422",
+  "cover916.jpg": "43f2ebe650",
   "gbp.png": "c42bdcf528",
   "qc.json": "71ed98afbe",
-  "v169.mp4": "d899a5e9ae",
-  "v916.mp4": "ff205649b7",
+  "v169.mp4": "37c3836525",
+  "v916.mp4": "337c88711e",
   "voice-check.json": "03e85e4ae6"
  },
  "voiceCheck": {

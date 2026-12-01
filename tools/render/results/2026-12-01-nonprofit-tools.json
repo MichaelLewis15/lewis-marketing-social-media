@@ -2,7 +2,7 @@
  "spec": "daily-social/video-specs/2026-12-01-nonprofit-tools.json",
  "out": "daily/video/2026-12-01-nonprofit-tools",
  "ok": true,
- "at": "2026-11-26T01:48:35.027866Z",
+ "at": "2026-12-01T01:53:22.377872Z",
  "seconds": 35.7,
  "qc": {
   "ok": true,
@@ -10,13 +10,13 @@
   "warnings": []
  },
  "files": {
-  "cover169.jpg": "233379cf33",
-  "cover916.jpg": "93d3f6f245",
+  "cover169.jpg": "9d0b8585f6",
+  "cover916.jpg": "da952561a5",
   "gbp.png": "b6e85f5ae9",
   "qc.json": "71ed98afbe",
-  "v169.mp4": "0da070a236",
-  "v916.mp4": "2fe46e80e1",
-  "voice-check.json": "fc97091fa8"
+  "v169.mp4": "f6de16365a",
+  "v916.mp4": "2d6551b4f4",
+  "voice-check.json": "a11a35494f"
  },
  "voiceCheck": {
   "ok": true,

@@ -3,12 +3,10 @@
   "scene": 0,
   "text": "Free marketing tools for nonprofits. Eligibility rules apply. Check each program's official site.",
   "spoken": "Free marketing tools for nonprofits. Eligibility rules apply. Check each program's official site.",
-  "heard": "free marketing tools for non -profits, eligibility rules apply. Check each program's official site.",
+  "heard": "Free marketing tools for nonprofits. Eligibility rules apply. Check each program's official site.",
   "match": 1.0,
   "ok": true,
-  "diffs": [
-   "nonprofits -> non profits"
-  ]
+  "diffs": []
  },
  {
   "scene": 1,

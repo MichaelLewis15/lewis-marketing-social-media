@@ -3,11 +3,11 @@
   "scene": 0,
   "text": "4 things we'd tell every business owner. ",
   "spoken": "4 things we'd tell every business owner.",
-  "heard": "or things we tell every business owner.",
-  "match": 0.938,
+  "heard": "for things we tell every business owner.",
+  "match": 0.923,
   "ok": true,
   "diffs": [
-   "4 -> or",
+   "4 -> for",
    "d -> "
   ]
  },

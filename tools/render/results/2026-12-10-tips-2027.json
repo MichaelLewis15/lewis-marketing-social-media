@@ -2,7 +2,7 @@
  "spec": "daily-social/video-specs/2026-12-10-tips-2027.json",
  "out": "daily/video/2026-12-10-tips-2027",
  "ok": true,
- "at": "2026-11-26T01:56:17.693078Z",
+ "at": "2026-12-01T02:04:01.774822Z",
  "seconds": 30.5,
  "qc": {
   "ok": true,
@@ -10,13 +10,13 @@
   "warnings": []
  },
  "files": {
-  "cover169.jpg": "526bf5178f",
-  "cover916.jpg": "c9198d1e11",
+  "cover169.jpg": "37559cdd0b",
+  "cover916.jpg": "74f1120ac6",
   "gbp.png": "208a108ca3",
   "qc.json": "71ed98afbe",
-  "v169.mp4": "54beb93eb1",
-  "v916.mp4": "8b61ee3146",
-  "voice-check.json": "6d1306813f"
+  "v169.mp4": "11f25b271d",
+  "v916.mp4": "ac603f4c23",
+  "voice-check.json": "27847e54df"
  },
  "voiceCheck": {
   "ok": true,
