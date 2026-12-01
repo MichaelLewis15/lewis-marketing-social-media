@@ -1,0 +1,43 @@
+{
+ "format": "results",
+ "style": "holiday",
+ "month": "November 2026",
+ "music": 2,
+ "eyebrow": "NOVEMBER 2026 CLIENT RESULTS",
+ "head1": "263 leads in",
+ "head2": "one month",
+ "sub2": "Combined across our clients in November.",
+ "stats": [
+  {
+   "value": "263",
+   "label": "inbound leads came in for our clients",
+   "vo": "263 inbound leads came in for our *clients*."
+  },
+  {
+   "value": "20",
+   "label": "client businesses grew their leads from October",
+   "vo": "*Twenty* client businesses grew their leads from October."
+  },
+  {
+   "value": "4",
+   "label": "client businesses more than doubled their leads",
+   "vo": "And four of them more than *doubled* their leads."
+  }
+ ],
+ "footnote": "Combined HighLevel CRM data from 74 client accounts Lewis Marketing manages, Nov 1-30, 2026. No individual client shown.",
+ "cta": "Send this to a business owner planning 2027.",
+ "cta2": "Thank you to every client who made November count.",
+ "vo": {
+  "intro": "263 leads in one month. Here's what *November* looked like for our clients.",
+  "outro": "Thank you to every client who made November *count*. And if you know a business owner planning next year, send this their way."
+ },
+ "howie": true,
+ "voice": true,
+ "pace": 0.72,
+ "button": "",
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "out": "daily/video/2026-12-recap"
+}
