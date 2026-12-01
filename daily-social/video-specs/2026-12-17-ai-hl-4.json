@@ -1,0 +1,43 @@
+{
+ "format": "list",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "week": "AI inside HighLevel",
+ "tracker": true,
+ "style": "cards",
+ "music": 2,
+ "eyebrow": "AI INSIDE HIGHLEVEL \u00b7 4 OF 4",
+ "head1": "An AI assistant",
+ "head2": "inside your CRM",
+ "items": [
+  {
+   "title": "Builds workflows from a sentence",
+   "why": "Describe it, AI builds it.",
+   "short": "Workflows"
+  },
+  {
+   "title": "Builds landing pages",
+   "why": "A working draft in minutes.",
+   "short": "Pages"
+  },
+  {
+   "title": "Writes and reads documents",
+   "why": "Ask AI drafts and sums them up.",
+   "short": "Documents"
+  },
+  {
+   "title": "Works from your phone",
+   "why": "Talk to it in the mobile app.",
+   "short": "Mobile"
+  }
+ ],
+ "cta": "Which one would save you the most time?",
+ "cta2": "Link in the caption.",
+ "vo": {
+  "intro": "Last one. Here's the AI assistant built right into HighLevel."
+ },
+ "out": "daily/video/2026-12-17-ai-hl-4"
+}

@@ -1,0 +1,43 @@
+{
+ "format": "list",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "week": "AI inside HighLevel",
+ "tracker": true,
+ "style": "light",
+ "music": 2,
+ "eyebrow": "AI INSIDE HIGHLEVEL \u00b7 2 OF 4",
+ "head1": "Every text and DM,",
+ "head2": "answered in seconds",
+ "items": [
+  {
+   "title": "Replies on text, Facebook and Instagram",
+   "why": "One AI, every inbox.",
+   "short": "Replies"
+  },
+  {
+   "title": "Qualifies the lead",
+   "why": "Asks what you would ask.",
+   "short": "Qualifies"
+  },
+  {
+   "title": "Books or hands off",
+   "why": "Your team steps in when it counts.",
+   "short": "Books"
+  },
+  {
+   "title": "Set up with a simple flow",
+   "why": "No coding needed.",
+   "short": "Easy setup"
+  }
+ ],
+ "cta": "How fast do you reply right now?",
+ "cta2": "Link in the caption.",
+ "vo": {
+  "intro": "Here's what Conversation AI inside HighLevel does with your texts and messages."
+ },
+ "out": "daily/video/2026-12-10-ai-hl-2"
+}

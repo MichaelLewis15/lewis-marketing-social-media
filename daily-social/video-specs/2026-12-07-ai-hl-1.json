@@ -1,0 +1,43 @@
+{
+ "format": "list",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "week": "AI inside HighLevel",
+ "tracker": true,
+ "style": "navy",
+ "music": 1,
+ "eyebrow": "AI INSIDE HIGHLEVEL \u00b7 1 OF 4",
+ "head1": "Never miss",
+ "head2": "another call",
+ "items": [
+  {
+   "title": "Answers every call",
+   "why": "Day, night and weekends.",
+   "short": "Answers"
+  },
+  {
+   "title": "Asks your questions",
+   "why": "Name, need and timeline.",
+   "short": "Qualifies"
+  },
+  {
+   "title": "Books the appointment",
+   "why": "Right onto your calendar.",
+   "short": "Books"
+  },
+  {
+   "title": "Takes WhatsApp calls too",
+   "why": "New this fall.",
+   "short": "WhatsApp"
+  }
+ ],
+ "cta": "Want to hear it answer your line?",
+ "cta2": "Link in the caption.",
+ "vo": {
+  "intro": "Here's what Voice AI inside HighLevel can do for your phone, right now."
+ },
+ "out": "daily/video/2026-12-07-ai-hl-1"
+}

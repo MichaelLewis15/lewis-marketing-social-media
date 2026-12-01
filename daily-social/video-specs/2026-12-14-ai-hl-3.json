@@ -1,0 +1,43 @@
+{
+ "format": "list",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "week": "AI inside HighLevel",
+ "tracker": true,
+ "style": "bold",
+ "music": 1,
+ "eyebrow": "AI INSIDE HIGHLEVEL \u00b7 3 OF 4",
+ "head1": "Reviews and content,",
+ "head2": "handled by AI",
+ "items": [
+  {
+   "title": "Replies to every review",
+   "why": "In your brand's voice.",
+   "short": "Replies"
+  },
+  {
+   "title": "Holds the tough ones for you",
+   "why": "You approve sensitive replies.",
+   "short": "You approve"
+  },
+  {
+   "title": "Drafts posts, blogs and emails",
+   "why": "A first draft in seconds.",
+   "short": "Drafts"
+  },
+  {
+   "title": "Makes images to match",
+   "why": "Built right into HighLevel.",
+   "short": "Images"
+  }
+ ],
+ "cta": "AI writes the draft. You make the call.",
+ "cta2": "Link in the caption.",
+ "vo": {
+  "intro": "Here's how AI inside HighLevel handles your reviews and your content."
+ },
+ "out": "daily/video/2026-12-14-ai-hl-3"
+}
