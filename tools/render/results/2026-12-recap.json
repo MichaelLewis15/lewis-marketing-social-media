@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-recap.json",
+ "out": "daily/video/2026-12-recap",
+ "ok": true,
+ "at": "2026-12-01T12:56:25.431773Z",
+ "seconds": 24.3,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "16ccbdf06b",
+  "cover916.jpg": "2e4809a920",
+  "gbp.png": "ed868041a7",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "fabdc5d34d",
+  "v916.mp4": "212dadb625",
+  "voice-check.json": "7b34d31b45"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

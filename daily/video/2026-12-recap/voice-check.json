@@ -1,0 +1,49 @@
+[
+ {
+  "scene": 0,
+  "text": "263 leads in one month. Here's what November looked like for our clients.",
+  "spoken": "263 leads in one month. Here's what November looked like for our clients.",
+  "heard": "263 leads in one month. Here's what November looked like for our clients.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "263 inbound leads came in for our clients.",
+  "spoken": "263 inbound leads came in for our clients.",
+  "heard": "263 inbound leads came in for our clients.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Twenty client businesses grew their leads from October.",
+  "spoken": "Twenty client businesses grew their leads from October.",
+  "heard": "20 client businesses grew their leads from October.",
+  "match": 0.911,
+  "ok": true,
+  "diffs": [
+   "twenty -> 20"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "And four of them more than doubled their leads.",
+  "spoken": "And four of them more than doubled their leads.",
+  "heard": "and four of them more than doubled their leads.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Thank you to every client who made November count. And if you know a business owner planning next year, send this their way.",
+  "spoken": "Thank you to every client who made November count. And if you know a business owner planning next year, send this their way.",
+  "heard": "Thank you to every client who made November count. And if you know a business owner planning next year, send this their way.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
