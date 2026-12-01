@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-14-ai-hl-3.json",
+ "out": "daily/video/2026-12-14-ai-hl-3",
+ "ok": true,
+ "at": "2026-12-01T10:01:04.399430Z",
+ "seconds": 33.5,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "d209fd341b",
+  "cover916.jpg": "9a1bd8250c",
+  "gbp.png": "01ec93ff95",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "f223d5078a",
+  "v916.mp4": "f34ab9355c",
+  "voice-check.json": "c84e152365"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

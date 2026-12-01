@@ -1,0 +1,60 @@
+[
+ {
+  "scene": 0,
+  "text": "Here's how AI inside HighLevel handles your reviews and your content.",
+  "spoken": "Here's how A.I. inside High Level handles your reviews and your content.",
+  "heard": "Here's how AI, inside high level handles your reviews and your content.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Replies to every review. In your brand's voice.",
+  "spoken": "Replies to every review. In your brand's voice.",
+  "heard": "replies to every review, in your brand's voice.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Holds the tough ones for you. You approve sensitive replies.",
+  "spoken": "Holds the tough ones for you. You approve sensitive replies.",
+  "heard": "holds the tough ones for you. You approve sensitive replies.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Drafts posts, blogs and emails. A first draft in seconds.",
+  "spoken": "Drafts posts, blogs and emails. A first draft in seconds.",
+  "heard": "Drafts post blogs and emails. A first draft in seconds.",
+  "match": 0.989,
+  "ok": true,
+  "diffs": [
+   "posts -> post"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Makes images to match. Built right into HighLevel.",
+  "spoken": "Makes images to match. Built right into High Level.",
+  "heard": "makes images to match. Built right into high level.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "AI writes the draft. You make the call. Link in the caption. Book a call at lewismarketingoc.com.",
+  "spoken": "A.I. writes the draft. You make the call. Link in the caption. Book a call at Lewis Marketing O.C. dot com.",
+  "heard": "AI writes the draft. You make the call. Link in the caption. Book a call at LewisMarketingOC .com.",
+  "match": 0.981,
+  "ok": true,
+  "diffs": [
+   "lewis marketing oc dot -> lewismarketingoc"
+  ]
+ }
+]

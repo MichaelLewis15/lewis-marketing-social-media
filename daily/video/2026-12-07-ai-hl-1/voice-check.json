@@ -1,0 +1,63 @@
+[
+ {
+  "scene": 0,
+  "text": "Here's what Voice AI inside HighLevel can do for your phone, right now.",
+  "spoken": "Here's what Voice A.I. inside High Level can do for your phone, right now.",
+  "heard": "Here's what voice AI inside high level can do for your phone right now.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Answers every call. Day, night and weekends.",
+  "spoken": "Answers every call. Day, night and weekends.",
+  "heard": "Answers every call. Day night and weekends.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Asks your questions. Name, need and timeline.",
+  "spoken": "Asks your questions. Name, need and timeline.",
+  "heard": "Ask your questions, name need and timeline.",
+  "match": 0.986,
+  "ok": true,
+  "diffs": [
+   "asks -> ask"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Books the appointment. Right onto your calendar.",
+  "spoken": "Books the appointment. Right onto your calendar.",
+  "heard": "Books the appointment, right onto your calendar.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Takes WhatsApp calls too. New this fall.",
+  "spoken": "Takes WhatsApp calls too. New this fall.",
+  "heard": "Takes what's app calls to. New this fall.",
+  "match": 0.984,
+  "ok": true,
+  "diffs": [
+   "whatsapp -> what s app",
+   "too -> to"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Want to hear it answer your line? Link in the caption. Book a call at lewismarketingoc.com.",
+  "spoken": "Want to hear it answer your line? Link in the caption. Book a call at Lewis Marketing O.C. dot com.",
+  "heard": "Want to hear it answer your line? Link in the caption. Book a call at LewisMarketingOC .com.",
+  "match": 0.98,
+  "ok": true,
+  "diffs": [
+   "lewis marketing oc dot -> lewismarketingoc"
+  ]
+ }
+]

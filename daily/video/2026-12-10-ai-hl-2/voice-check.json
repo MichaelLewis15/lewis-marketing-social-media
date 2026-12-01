@@ -1,0 +1,65 @@
+[
+ {
+  "scene": 0,
+  "text": "Here's what Conversation AI inside HighLevel does with your texts and messages.",
+  "spoken": "Here's what Conversation A.I. inside High Level does with your texts and messages.",
+  "heard": "Here's what conversation A, I, inside high level does with your text and messages.",
+  "match": 0.992,
+  "ok": true,
+  "diffs": [
+   "ai -> a i",
+   "texts -> text"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Replies on text, Facebook and Instagram. One AI, every inbox.",
+  "spoken": "Replies on text, Facebook and Instagram. One A.I., every inbox.",
+  "heard": "Replies on text, Facebook and Instagram. One AI every inbox.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Qualifies the lead. Asks what you would ask.",
+  "spoken": "Qualifies the lead. Asks what you would ask.",
+  "heard": "Qualifies the lead. Ask what you would ask.",
+  "match": 0.986,
+  "ok": true,
+  "diffs": [
+   "asks -> ask"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Books or hands off. Your team steps in when it counts.",
+  "spoken": "Books or hands off. Your team steps in when it counts.",
+  "heard": "books or hands off. Your team steps in when it counts.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Set up with a simple flow. No coding needed.",
+  "spoken": "Set up with a simple flow. No coding needed.",
+  "heard": "Set up with a simple flow. No coating needed.",
+  "match": 0.957,
+  "ok": true,
+  "diffs": [
+   "coding -> coating"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "How fast do you reply right now? Link in the caption. Book a call at lewismarketingoc.com.",
+  "spoken": "How fast do you reply right now? Link in the caption. Book a call at Lewis Marketing O.C. dot com.",
+  "heard": "How fast do you reply right now? Link in the caption. Book a call at LewisMarketingOC .com",
+  "match": 0.979,
+  "ok": true,
+  "diffs": [
+   "lewis marketing oc dot -> lewismarketingoc"
+  ]
+ }
+]

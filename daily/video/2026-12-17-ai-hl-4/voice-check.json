@@ -1,0 +1,60 @@
+[
+ {
+  "scene": 0,
+  "text": "Last one. Here's the AI assistant built right into HighLevel.",
+  "spoken": "Last one. Here's the A.I. assistant built right into High Level.",
+  "heard": "Last one. Here's the AI assistant built right into high level.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Builds workflows from a sentence. Describe it, AI builds it.",
+  "spoken": "Builds workflows from a sentence. Describe it, A.I. builds it.",
+  "heard": "Builds workflows from a sentence. Describe it AI builds it.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Builds landing pages. A working draft in minutes.",
+  "spoken": "Builds landing pages. A working draft in minutes.",
+  "heard": "builds landing pages, a working draft in minutes.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Writes and reads documents. Ask AI drafts and sums them up.",
+  "spoken": "Writes and reads documents. Ask A.I. drafts and sums them up.",
+  "heard": "writes and reads documents. SKI drafts and sums them up.",
+  "match": 0.978,
+  "ok": true,
+  "diffs": [
+   "ask ai -> ski"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Works from your phone. Talk to it in the mobile app.",
+  "spoken": "Works from your phone. Talk to it in the mobile app.",
+  "heard": "Works from your phone. Talk to it in the mobile app.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "Which one would save you the most time? Link in the caption. Book a call at lewismarketingoc.com.",
+  "spoken": "Which one would save you the most time? Link in the caption. Book a call at Lewis Marketing O.C. dot com.",
+  "heard": "which one would save you the most time. Link in the caption. Book a call at LewisMarketingOC .com.",
+  "match": 0.981,
+  "ok": true,
+  "diffs": [
+   "lewis marketing oc dot -> lewismarketingoc"
+  ]
+ }
+]
