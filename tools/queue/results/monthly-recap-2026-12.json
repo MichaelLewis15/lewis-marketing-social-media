@@ -1,0 +1,54 @@
+{
+ "name": "monthly-recap-2026-12",
+ "at": "2026-12-01T12:58:52.743558Z",
+ "results": [
+  {
+   "key": "mr-2026-12",
+   "ch": "facebook",
+   "postId": "6b0ec487cf2a2855cc944fba",
+   "when": "2026-12-01T19:30:00.000Z"
+  },
+  {
+   "key": "mr-2026-12",
+   "ch": "instagram",
+   "postId": "6b0ec48824fec17952e55581",
+   "when": "2026-12-01T19:30:00.000Z"
+  },
+  {
+   "key": "mr-2026-12",
+   "ch": "threads",
+   "postId": "6b0ec488ccb6d9d26d0c5578",
+   "when": "2026-12-01T19:30:00.000Z"
+  },
+  {
+   "key": "mr-2026-12",
+   "ch": "linkedin",
+   "postId": "6b0ec489ffd8fb23482c5d50",
+   "when": "2026-12-01T19:30:00.000Z"
+  },
+  {
+   "key": "mr-2026-12",
+   "ch": "bluesky",
+   "postId": "6b0ec48aa8d547d9ff4c7696",
+   "when": "2026-12-01T19:30:00.000Z"
+  },
+  {
+   "key": "mr-2026-12",
+   "ch": "gbp",
+   "postId": "6b0ec48aebe4e9c5b7114613",
+   "when": "2026-12-01T19:30:00.000Z"
+  },
+  {
+   "key": "mr-2026-12",
+   "ch": "youtube",
+   "postId": "6b0ec48b1b88846370a64d3c",
+   "when": "2026-12-01T19:30:00.000Z"
+  },
+  {
+   "key": "mr-2026-12",
+   "ch": "tiktok",
+   "postId": "6b0ec48ce265d5981c308024",
+   "when": "2026-12-01T19:30:00.000Z"
+  }
+ ]
+}
