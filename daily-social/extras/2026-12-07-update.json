@@ -1,0 +1,11 @@
+{"id": "2026-12-07-update", "theme": "update", "eyebrow": "WHAT CHANGED", "tag": "GOOGLE SEARCH",
+ "date_line": "Announced Nov 24, 2026 by Google Search",
+ "head": [["GOOGLE HAS", "ink"], ["ANOTHER CORE", "ink"], ["UPDATE COMING.", "blue"]],
+ "sub": "Google says a December 2026 core update is scheduled, right after November's finished.",
+ "slides": [
+  {"title": "What changed", "body": "On Nov 24, Google posted on its Search Status Dashboard that a December 2026 core update is scheduled.\nGoogle has not given a start date. It applies to all locations and languages.", "tip": "Google posts the start and the finish on the same dashboard."},
+  {"title": "Who it affects", "body": "Any business that gets customers from Google search.\nEspecially sites whose rankings moved during the November update."},
+  {"title": "What to do this week", "body": "Write down this week's Search Console clicks and top pages.\nFinish real fixes like holiday hours and service pages instead of chasing rankings.", "tip": "After it finishes, compare a full week to your notes before you change anything."}
+ ],
+ "cta": {"head": "Questions about this change?", "sub": "Google's own guidance is linked in the first comment.", "button": "lewismarketingoc.com"},
+ "sources": ["Google Search Status Dashboard: December 2026 core update, Nov 24, 2026", "Google Search Central: Core updates guidance"]}
