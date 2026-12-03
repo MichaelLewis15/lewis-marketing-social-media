@@ -1,0 +1,63 @@
+[
+ {
+  "scene": 0,
+  "text": "On December 20th, your LinkedIn connections download gets smaller. Here's how to save yours first.",
+  "spoken": "On December 20th, your LinkedIn connections download gets smaller. Here's how to save yours first.",
+  "heard": "On December 20, your linked in connections download gets smaller. Here's how to save yours first.",
+  "match": 0.987,
+  "ok": true,
+  "diffs": [
+   "20th -> 20",
+   "linkedin -> linked in"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Open Data privacy. Tap Me, then Settings and Privacy, then Data privacy.",
+  "spoken": "Open Data privacy. Tap Me, then Settings and Privacy, then Data privacy.",
+  "heard": "Open Data Privacy. Tap Me Then Settings and Privacy, then Data Privacy.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Pick Connections. Choose Get a copy of your data, then check Connections.",
+  "spoken": "Pick Connections. Choose Get a copy of your data, then check Connections.",
+  "heard": "Pick connections. Choose get a copy of your data, then check connections.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Request the archive. LinkedIn emails you when the file is ready.",
+  "spoken": "Request the archive. LinkedIn emails you when the file is ready.",
+  "heard": "Request the archive. Linked in emails you when the file is ready.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "linkedin -> linked in"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Do it before December 20th. After that, the file drops emails, companies, and job titles.",
+  "spoken": "Do it before December 20th. After that, the file drops emails, companies, and job titles.",
+  "heard": "Do it before December 20, after that the file drops emails, companies, and job titles.",
+  "match": 0.986,
+  "ok": true,
+  "diffs": [
+   "20th -> 20"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Send this to whoever runs your sales follow-up. Four steps, before December 20th.",
+  "spoken": "Send this to whoever runs your sales follow-up. Four steps, before December 20th.",
+  "heard": "Send this to whoever runs your sales follow -up. Four steps before December 20th.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

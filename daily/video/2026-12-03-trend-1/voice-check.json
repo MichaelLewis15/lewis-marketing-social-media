@@ -1,0 +1,56 @@
+[
+ {
+  "scene": 0,
+  "text": "Using AI images in your posts? Meta just changed the rules.",
+  "spoken": "Using A.I. images in your posts? Meta just changed the rules.",
+  "heard": "using AI images in your posts. Matter just changed the rules.",
+  "match": 0.938,
+  "ok": true,
+  "diffs": [
+   "meta -> matter"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Myth: nobody checks whether a photo was made with AI. Fact: Facebook and Instagram now pull unlabeled realistic AI images and video out of recommendations.",
+  "spoken": "Myth: nobody checks whether a photo was made with A.I. Fact: Facebook and Instagram now pull unlabeled realistic A.I. images and video out of recommendations.",
+  "heard": "Myth. Nobody checks whether a photo was made with AI. Vagged. Facebook and Instagram now pull unlabeled realistic AI, images and video out of recommendations.",
+  "match": 0.969,
+  "ok": true,
+  "diffs": [
+   "fact -> vagged"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Myth: once a post gets flagged, its reach is gone for good. Fact: add the AI label, or request a review, and it can be recommended again.",
+  "spoken": "Myth: once a post gets flagged, its reach is gone for good. Fact: add the A.I. label, or request a review, and it can be recommended again.",
+  "heard": "Myth. Once a post gets flagged, it's reach is gone for good. Vagged. Add the AI, label or request a review and it can be recommended again.",
+  "match": 0.962,
+  "ok": true,
+  "diffs": [
+   "its -> it s",
+   "fact -> vagged"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Myth: it only affects that one post. Fact: Meta says Pages that keep skipping the label can see reach limited across the whole Page.",
+  "spoken": "Myth: it only affects that one post. Fact: Meta says Pages that keep skipping the label can see reach limited across the whole Page.",
+  "heard": "Myth, it only affects that one post. Fact. Madison's pages that keep skipping the label can see reach limited across the whole page.",
+  "match": 0.962,
+  "ok": true,
+  "diffs": [
+   "meta says -> madison s"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Send this to whoever makes your graphics. Label it, and keep your reach.",
+  "spoken": "Send this to whoever makes your graphics. Label it, and keep your reach.",
+  "heard": "Send this to whoever makes your graphics. Label it and keep your reach.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
