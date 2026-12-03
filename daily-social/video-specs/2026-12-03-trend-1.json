@@ -1,0 +1,39 @@
+{
+ "format": "myth",
+ "style": "holiday",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "button": "",
+ "music": 1,
+ "eyebrow": "META AI LABELS",
+ "head1": "Using AI images?",
+ "head2": "Meta just changed the rules.",
+ "items": [
+  {
+   "myth": "Nobody checks whether a photo was made with AI.",
+   "fact": "Facebook and Instagram now pull unlabeled realistic AI images and video out of recommendations.",
+   "vo": "Myth: nobody checks whether a photo was made with AI. Fact: Facebook and Instagram now pull *unlabeled* realistic AI images and video out of recommendations."
+  },
+  {
+   "myth": "Once a post gets flagged, its reach is gone for good.",
+   "fact": "Add the AI label or request a review, and it can be recommended again.",
+   "vo": "Myth: once a post gets flagged, its reach is gone for good. Fact: add the AI label, or request a review, and it can be recommended *again*."
+  },
+  {
+   "myth": "It only affects that one post.",
+   "fact": "Meta says Pages that keep skipping the label can see reach limited across the whole Page.",
+   "vo": "Myth: it only affects that one post. Fact: Meta says Pages that keep skipping the label can see reach limited across the *whole* Page."
+  }
+ ],
+ "cta": "Send this to whoever makes your graphics.",
+ "cta2": "Label it. Keep your reach.",
+ "vo": {
+  "intro": "Using AI images in your posts? Meta just changed the *rules*.",
+  "outro": "Send this to whoever makes your graphics. Label it, and keep your reach."
+ },
+ "gbpTitle": "Meta now limits unlabeled AI images",
+ "sizes": ["916", "169", "45", "11"],
+ "out": "daily/video/2026-12-03-trend-1",
+ "note": "Trend radar 2026-12-03, idea 4. Sources: Meta creator blogs Dec 2 2026 (Instagram https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content and Facebook https://creators.facebook.com/blog/evolving-our-approach-to-labeling-ai-generated-content), reported by Social Media Today. Posts Tue Dec 8, 7 PM."
+}

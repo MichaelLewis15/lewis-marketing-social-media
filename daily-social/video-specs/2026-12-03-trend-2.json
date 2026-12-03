@@ -1,0 +1,54 @@
+{
+ "format": "list",
+ "style": "bold",
+ "itemWord": "STEP",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "button": "",
+ "music": 3,
+ "eyebrow": "LINKEDIN CHANGE ON DEC 20",
+ "head1": "Save your LinkedIn contacts",
+ "head2": "before December 20.",
+ "week": "4 steps, about 5 minutes",
+ "items": [
+  {
+   "title": "Open Data privacy",
+   "why": "Tap Me, then Settings and Privacy, then Data privacy.",
+   "tag": "SETTINGS",
+   "short": "Data privacy",
+   "vo": "Open *Data privacy*. Tap Me, then Settings and Privacy, then Data privacy."
+  },
+  {
+   "title": "Pick Connections",
+   "why": "Choose Get a copy of your data, then check Connections.",
+   "tag": "EXPORT",
+   "short": "Connections",
+   "vo": "Pick *Connections*. Choose Get a copy of your data, then check Connections."
+  },
+  {
+   "title": "Request the archive",
+   "why": "LinkedIn emails you when the file is ready to download.",
+   "tag": "DOWNLOAD",
+   "short": "Request",
+   "vo": "Request the archive. LinkedIn emails you when the file is ready."
+  },
+  {
+   "title": "Do it before Dec 20",
+   "why": "After that, the file drops emails, companies and job titles.",
+   "tag": "DEC 20",
+   "short": "Before Dec 20",
+   "vo": "Do it before December *20th*. After that, the file drops emails, companies, and job titles."
+  }
+ ],
+ "cta": "Send this to whoever runs your sales follow-up.",
+ "cta2": "Four steps. Before Dec 20.",
+ "vo": {
+  "intro": "On December 20th, your LinkedIn connections download gets *smaller*. Here's how to save yours first.",
+  "outro": "Send this to whoever runs your sales follow-up. Four steps, before December 20th."
+ },
+ "gbpTitle": "Save your LinkedIn contacts before Dec 20",
+ "sizes": ["916", "169", "45", "11"],
+ "out": "daily/video/2026-12-03-trend-2",
+ "note": "Trend radar 2026-12-03, idea 5. Source: Social Media Today Nov 30 2026 https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/ (from Dec 20 the connections export keeps names, profile URLs and connection dates but drops email address, current company and title). Posts Thu Dec 10, 7 PM."
+}
