@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-12-playbook",
+ "theme": "playbook",
+ "eyebrow": "INDUSTRY PLAYBOOK",
+ "tag": "CHURCHES AND FAITH ORGANIZATIONS",
+ "head": [
+  ["FOUND BEFORE", "ink"],
+  ["THEY WALK", "ink"],
+  ["THROUGH THE DOOR", "blue"]
+ ],
+ "sub": "Five moves that help churches and faith organizations welcome first-time guests this Christmas and all year.",
+ "slides": [
+  {
+   "title": "Make Google your welcome desk",
+   "body": "Before a first visit, people often look you up on Google.\nClaim your Google Business Profile, list service times, and add real photos of your entrance, parking and kids' area.",
+   "tip": "Search church plus your town. What does a newcomer see first?"
+  },
+  {
+   "title": "Post Christmas times as special hours",
+   "body": "Google says to confirm holiday hours, even when they match your regular hours.\nAdd Christmas Eve and Christmas Day under Special hours so your profile shows the right times.",
+   "tip": "Profile > Edit profile > Hours > Special hours. Do it this week."
+  },
+  {
+   "title": "Give your people something to share",
+   "body": "56% of Americans say they'd likely attend a Christmas service if someone they know invited them (Lifeway Research).\nPost one clear invite with the times and address, and make it a Facebook event.",
+   "tip": "Ask members to share the event to their own page."
+  },
+  {
+   "title": "Boost by location, not by faith",
+   "body": "Meta removed ad targeting options tied to religious practices and groups in 2022.\nTarget people near your building and let a warm, specific invite do the work.",
+   "tip": "Use a short video of your building and a real welcome."
+  },
+  {
+   "title": "Plan the visit, then track it",
+   "body": "Answer first-timer questions on one Plan Your Visit page: service length, parking, kids, which door.\nThen track visit requests, first-time guests and how they heard about you.",
+   "tip": "Follow up with every first-time guest within the week."
+  }
+ ],
+ "cta": {
+  "head": "Want more first-time guests?",
+  "sub": "We help Northwest Iowa churches and ministries get found and make visiting easy.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "Lifeway Research, Dec 2024; Google Business Profile Help (Special hours); Meta, Dec 2021"
+ ]
+}

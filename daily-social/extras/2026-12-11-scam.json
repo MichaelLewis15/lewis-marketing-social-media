@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-11-scam",
+ "theme": "alert",
+ "eyebrow": "SCAM ALERT",
+ "tag": "LOCAL BUSINESSES AND CUSTOMERS",
+ "head": [
+  ["THAT'S NOT", "ink"],
+  ["YOUR LOCAL", "ink"],
+  ["STORE", "blue"]
+ ],
+ "sub": "The FTC warns that scammers are posing as real small businesses to take people's money.",
+ "slides": [
+  {
+   "title": "What it looks like",
+   "body": "Scammers copy a real local business. The FTC has seen fake websites copying local car dealerships and scammers posing as farm equipment businesses to target farmers.\nSome buy paid search ads that look like the real business but list the scammer's own contact information."
+  },
+  {
+   "title": "The red flags",
+   "body": "A paid search ad with contact details you can't match to the real business.\nA store you haven't used before, with unclear return or exchange terms.\nA demand to pay only by wire transfer, gift card, cryptocurrency or payment app.",
+   "tip": "The FTC says that money is almost impossible to get back."
+  },
+  {
+   "title": "What to do",
+   "body": "Search the company name plus scam or complaint, and read reviews before you buy.\nScroll past the paid results and use the regular search results to find the real website or phone number.\nNever send money to anyone who insists on those payment methods."
+  },
+  {
+   "title": "Report it",
+   "body": "If you spot a small business impersonator, report it to the FTC at ReportFraud.ftc.gov.",
+   "tip": "Send this to your customers, and to anyone shopping for the holidays."
+  }
+ ],
+ "cta": {
+  "head": "Share this with your customers",
+  "sub": "Scam alerts from Lewis Marketing, whenever one is hitting local businesses and their customers.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "FTC Consumer Alert, Nov 2026: Buy from small businesses, not scammers, this Saturday (consumer.ftc.gov)"
+ ]
+}
