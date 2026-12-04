@@ -1,0 +1,81 @@
+[
+ {
+  "scene": 0,
+  "text": "Five HighLevel updates from this week. And three of them are for your phones.",
+  "spoken": "Five High Level updates from this week. And three of them are for your phones.",
+  "heard": "5 high level updates from this week, and 3 of them are for your phones.",
+  "match": 0.906,
+  "ok": true,
+  "diffs": [
+   "five -> 5",
+   "three -> 3"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Meetings that record themselves. Set Meeting Room defaults once: automatic recording and transcription, co-hosts, a waiting room and alerts.",
+  "spoken": "Meetings that record themselves. Set Meeting Room defaults once: automatic recording and transcription, co-hosts, a waiting room and alerts.",
+  "heard": "meetings that record themselves, set meeting room defaults once, automatic recording and transcription co -hosts awaiting room and alerts.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "a waiting -> awaiting"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Create a username for each WhatsApp number, right inside HighLevel. Meta approves it first.",
+  "spoken": "Create a username for each WhatsApp number, right inside High Level. Meta approves it first.",
+  "heard": "Create a username for each WhatsApp number, right inside high level. Mano approves it first.",
+  "match": 0.973,
+  "ok": true,
+  "diffs": [
+   "meta -> mano"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Desk phones now show who is calling. When an incoming call matches a contact, the desk phone shows their name. Direct, team and IVR calls.",
+  "spoken": "Desk phones now show who is calling. When an incoming call matches a contact, the desk phone shows their name. Direct, team and IVR calls.",
+  "heard": "Deskphones now show who is calling. When an incoming call matches a contact, the desk phone shows their name. Direct team and IVR calls.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "desk phones -> deskphones"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Know when a call is about to go wrong. The dialer shows if it is ready, reconnecting or offline, and warns you about weak internet or a quiet mic.",
+  "spoken": "Know when a call is about to go wrong. The dialer shows if it is ready, reconnecting or offline, and warns you about weak internet or a quiet mic.",
+  "heard": "No one to call is about to go wrong. The dialer shows if it is ready, reconnecting or offline and warns you about weak internet or a quiet mic.",
+  "match": 0.956,
+  "ok": true,
+  "diffs": [
+   "know when a -> no one to"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Keep your numbers out of spam. Best choice spreads outbound calls across your numbers with a daily limit per number. A Labs feature.",
+  "spoken": "Keep your numbers out of spam. Best choice spreads outbound calls across your numbers with a daily limit per number. A Labs feature.",
+  "heard": "Keep your numbers out spam. Best choice spreads outbound calls across your numbers with a daily limit per number. Alabs feature.",
+  "match": 0.991,
+  "ok": true,
+  "diffs": [
+   "of -> ",
+   "a labs -> alabs"
+  ]
+ },
+ {
+  "scene": 6,
+  "text": "Want these set up in your account? The link is in the comments.",
+  "spoken": "Want these set up in your account? The link is in the comments.",
+  "heard": "Want the setup in your account? The link is in the comments.",
+  "match": 0.979,
+  "ok": true,
+  "diffs": [
+   "these set up -> the setup"
+  ]
+ }
+]
