@@ -1,0 +1,35 @@
+{
+ "week": "Nov 30-Dec 4, 2026",
+ "format": "list",
+ "style": "holiday",
+ "music": 1,
+ "voice": true,
+ "howie": true,
+ "out": "daily/hl-weekly/2026-12-04",
+ "eyebrow": "NEW IN HIGHLEVEL",
+ "head1": "5 HighLevel updates",
+ "head2": "3 are for your phones",
+ "items": [
+  {"title": "Meetings that record themselves", "short": "Meetings", "why": "Set Meeting Room defaults once: automatic recording and transcription, co-hosts, a waiting room and alerts.", "tag": "New"},
+  {"title": "WhatsApp usernames for your business", "short": "WhatsApp", "why": "Create a username for each WhatsApp number inside HighLevel. Meta approves it first.", "tag": "New",
+   "vo": "Create a *username* for each WhatsApp number, right inside HighLevel. Meta approves it first."},
+  {"title": "Desk phones now show who is calling", "short": "Caller names", "why": "When an incoming call matches a contact, the desk phone shows their name. Direct, team and IVR calls.", "tag": "Update"},
+  {"title": "Know when a call is about to go wrong", "short": "Call alerts", "why": "The dialer shows if it is ready, reconnecting or offline, and warns you about weak internet or a quiet mic.", "tag": "Update"},
+  {"title": "Keep your numbers out of spam", "short": "Spam", "why": "Best choice spreads outbound calls across your numbers with a daily limit per number. A Labs feature.", "tag": "New"}
+ ],
+ "cta": "Want these set up in your account?",
+ "cta2": "Link in the comments.",
+ "vo": {
+  "intro": "Five HighLevel updates from this week. And three of them are for your *phones*.",
+  "outro": "Want these set up in your account? The link is in the comments."
+ },
+ "variants": {
+  "b": {
+   "head1": "Calls marked as spam?",
+   "head2": "HighLevel just added help",
+   "vo": {"intro": "Are your sales calls getting marked as *spam*? HighLevel just added a way to help. Here is what shipped this week."}
+  }
+ },
+ "gbpTitle": "What's new in HighLevel this week",
+ "note": "Holiday look (Dec 1-24 window). Hook test: A number (double hook), B question; brand accounts get B (Nov 20 test gave brand A)."
+}

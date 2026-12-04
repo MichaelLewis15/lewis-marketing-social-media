@@ -495,6 +495,7 @@ class Style:
         s = sc[si]
         if not s["body"] or s["n"] < 2: return
         L = self.L; n = s["n"]
+        if not L.v and getattr(L, "tracker", False): return  # 16:9: the tracker already shows progress and the dots would sit on its last line
         for j in range(n):
             cx = (L.W / 2 - (n - 1) * 18 + j * 36) if L.v else (L.x0 + j * 30 + 8); cy = L.prog if L.v else L.foot - 120
             d.ellipse((cx - 7, cy - 7, cx + 7, cy + 7), fill=on if j == s["i"] else off)
@@ -696,7 +697,7 @@ def paste_logo(im, x, y, h, kind, anchor="l"):
 # ------------------------------------------------------------------ frame rendering
 class Renderer:
     def __init__(self, spec, sc, key, howie, captions):
-        self.spec = spec; self.sc = sc; self.L = Layout(key, howie, captions); self.st = STYLES[spec.get("style", "navy")](self.L)
+        self.spec = spec; self.sc = sc; self.L = Layout(key, howie, captions); self.L.tracker = _tracker_on(spec); self.st = STYLES[spec.get("style", "navy")](self.L)
         self.starts = np.cumsum([0] + [s["dur"] for s in sc])[:-1]; self.total = sum(s["dur"] for s in sc); self._fit = {}
 
     def ctx(self, si, t):
