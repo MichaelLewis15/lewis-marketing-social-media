@@ -77,3 +77,6 @@ From an Extreme Marketing reel on the "open danger loop": start an unfinished, t
 Engine: `"loop": {"type": "toss" | "domino", "tease": "Wait for it...", "payoff": "Nothing but net."}` adds a ~1.9 s cold open (ball in the air / dominoes falling, frozen with a "Wait for it..." pill) before the intro and a 2.4 s payoff scene before the end card (Howie cheers, the narrator says the payoff line). The cover still comes from the intro.
 Frequency: every once in a while, not all the time. About 1 in 6 Lewis Marketing engine videos, never on back-to-back videos, alternate toss and domino, and not on HighLevel Weekly, Client Results, podcast clips or scam alerts. First used on 2026-12-10-tips-2027.
 For real footage (Behind the Storefront, Michael on camera): same idea as a filming note, e.g. start a toss, a pour or a trust fall, cut to the message, show the landing last.
+
+## Realistic Howie (Michael approved Dec 6, 2026)
+Graphics now use the Blender-rendered realistic Howie in daily-social/engine/howie-real/ (same design as the site, darker studio lighting, exposure -1.2). Videos still use the fast animated Howie until the engine moves to that renderer. See howie-real/README.md.

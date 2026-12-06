@@ -21,9 +21,14 @@ from graphics2 import P, W, H, INK, TEXT, WHITE, HEAD, BODY, SEMI, wrap, card
 from layouts import canvas, radial, dots, logo, pill, finish, NAVY, SUN, SKY
 
 
-def _howie(size):
-    # 3D Howie (Michael's rule, Nov 21, 2026)
-    hi = Image.open(os.path.join(HERE, "howie3d", "howie-cheer.png")).convert("RGBA"); hi = hi.crop(hi.getbbox())
+def _howie(size, pose="cheer"):
+    # Realistic Howie (Michael approved Dec 6, 2026): Blender render in howie-real/, same design as the site's 3D Howie.
+    hi = Image.open(os.path.join(HERE, "howie-real", f"howie-real-{pose}.png")).convert("RGBA")
+    bb = hi.split()[-1].point(lambda v: 255 if v > 200 else 0).getbbox(); hi = hi.crop((bb[0] - 40, bb[1], bb[2] + 40, min(hi.height, bb[3] + 30)))  # trim to Howie plus a little floor shadow
+    import numpy as np  # fade the soft shadow out toward the crop edges so it never shows a hard edge
+    a = np.asarray(hi.split()[-1], np.float32); h_, w_ = a.shape; x = np.arange(w_); y = np.arange(h_)
+    fx = np.clip(np.minimum(x, w_ - 1 - x) / 60, 0, 1)[None, :]; fy = np.clip((h_ - 1 - y) / 30, 0, 1)[:, None]
+    a = np.where(a > 200, a, a * fx * fy); hi.putalpha(Image.fromarray(a.astype(np.uint8)))
     hh = P(size); return hi.resize((int(hi.width * hh / hi.height), hh), Image.LANCZOS)
 
 
