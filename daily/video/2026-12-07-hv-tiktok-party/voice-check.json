@@ -1,0 +1,50 @@
+[
+ {
+  "scene": 0,
+  "text": "Everyone goes partying. Except me.",
+  "spoken": "Everyone goes partying. Except me.",
+  "heard": "Everyone goes partying. Except me.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Everyone's at the Christmas party. Me? Calling back leads. Huss. Huss. Huss.",
+  "spoken": "Everyone's at the Christmas party. Me? Calling back leads. Huss. Huss. Huss.",
+  "heard": "Everyone's at the Christmas party. May. Calling back leads. Huzz. Huzz. Huzz.",
+  "match": 0.872,
+  "ok": false,
+  "diffs": [
+   "me -> may",
+   "huss huss huss -> huzz huzz huzz"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Because businesses that call a lead back within an hour are nearly seven times as likely to qualify it. Harvard Business Review.",
+  "spoken": "Because businesses that call a lead back within an hour are nearly seven times as likely to qualify it. Harvard Business Review.",
+  "heard": "Because businesses that call a lead back within an hour are nearly seven times as likely to qualify it. Harvard Business Review.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Worth skipping the eggnog.",
+  "spoken": "Worth skipping the eggnog.",
+  "heard": "worth skipping the eggnog.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Would you skip the party for a lead? Yes or no, in the comments.",
+  "spoken": "Would you skip the party for a lead? Yes or no, in the comments.",
+  "heard": "Would you skip the party for a lead? Yes or no in the comments?",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

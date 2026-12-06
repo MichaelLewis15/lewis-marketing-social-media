@@ -1,0 +1,36 @@
+{
+ "spec": "daily-social/video-specs/2026-12-07-hv-tiktok-party.json",
+ "out": "daily/video/2026-12-07-hv-tiktok-party",
+ "ok": true,
+ "at": "2026-12-06T22:54:58.818401Z",
+ "seconds": 26.6,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover916.jpg": "7f807dd4a0",
+  "gbp.png": "acaa2523da",
+  "qc.json": "71ed98afbe",
+  "v916.mp4": "2b6fcb65ba",
+  "voice-check.json": "7da06fe5b5"
+ },
+ "voiceCheck": {
+  "ok": false,
+  "flagged": [
+   {
+    "scene": 1,
+    "text": "Everyone's at the Christmas party. Me? Calling back leads. Huss. Huss. Huss.",
+    "spoken": "Everyone's at the Christmas party. Me? Calling back leads. Huss. Huss. Huss.",
+    "heard": "Everyone's at the Christmas party. May. Calling back leads. Huzz. Huzz. Huzz.",
+    "match": 0.872,
+    "ok": false,
+    "diffs": [
+     "me -> may",
+     "huss huss huss -> huzz huzz huzz"
+    ]
+   }
+  ]
+ }
+}
