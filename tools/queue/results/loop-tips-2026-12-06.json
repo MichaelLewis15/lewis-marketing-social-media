@@ -1,0 +1,48 @@
+{
+ "name": "loop-tips-2026-12-06",
+ "at": "2026-12-06T18:22:13.132732Z",
+ "results": [
+  {
+   "key": "2026-12-10-tips-2027",
+   "ch": "facebook",
+   "postId": "6af1356913c74e91961b8f2e",
+   "when": "2026-12-10T14:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "2026-12-10-tips-2027",
+   "ch": "bluesky",
+   "postId": "6af1356babb5e4b629bc6357",
+   "when": "2026-12-10T14:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "2026-12-10-tips-2027",
+   "ch": "instagram",
+   "postId": "6af1356a6b311a7f8a2904bb",
+   "when": "2026-12-10T15:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "2026-12-10-tips-2027",
+   "ch": "threads",
+   "postId": "6af1356a500565d7892a4847",
+   "when": "2026-12-10T15:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "2026-12-10-tips-2027",
+   "ch": "linkedin",
+   "postId": "6af1356bf13811d03c10564a",
+   "when": "2026-12-10T17:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "2026-12-10-tips-2027",
+   "ch": "youtube",
+   "postId": "6af1356dc262dede210b9bd3",
+   "when": "2026-12-10T18:00:00.000Z",
+   "edited": true
+  }
+ ]
+}
