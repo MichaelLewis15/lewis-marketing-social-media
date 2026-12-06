@@ -4,23 +4,20 @@
   "scene": 1,
   "text": "The best gift for your business this year? More five-star reviews.",
   "spoken": "The best gift for your business this year? More five-star reviews.",
-  "heard": "The best gift for your business this year. More 5 -star reviews.",
-  "match": 0.951,
+  "heard": "The best gift for your business this year. More five -star reviews.",
+  "match": 1.0,
   "ok": true,
-  "diffs": [
-   "five -> 5"
-  ]
+  "diffs": []
  },
  {
   "scene": 2,
-  "text": "A product with just five reviews is two hundred and seventy percent more likely to be bought than one with none. That's from Northwestern's Spiegel Research Center.",
-  "spoken": "A product with just five reviews is two hundred and seventy percent more likely to be bought than one with none. That's from Northwestern's Spiegel Research Center.",
-  "heard": "A product with just five reviews is 270 % more likely to be bought than one with none. That's from Northwestern's Speedial Research Center.",
-  "match": 0.849,
-  "ok": false,
+  "text": "A product with just five reviews is 270 percent more likely to be bought than one with none. That is from research at Northwestern University.",
+  "spoken": "A product with just five reviews is 270 percent more likely to be bought than one with none. That is from research at Northwestern University.",
+  "heard": "A product with just five reviews is 270 % more likely to be bought than one with none. That is from research at Northwestern University.",
+  "match": 0.969,
+  "ok": true,
   "diffs": [
-   "two hundred and seventy percent -> 270",
-   "spiegel -> speedial"
+   "percent -> "
   ]
  },
  {
