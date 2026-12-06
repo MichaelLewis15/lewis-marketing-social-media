@@ -21,10 +21,10 @@
    "vo": "One star. Too helpful. Answered my call at two A.M. The lesson: reply anyway. Thank them, and keep it short."
   },
   {
-   "title": "\u201cNever takes a day off. Suspicious.\u201d",
+   "title": "\u201cNever takes a day off. Fishy.\u201d",
    "why": "Lesson: reply within a day or two.",
-   "short": "Suspicious",
-   "vo": "One star. Never takes a day off. Suspicious. The lesson: reply within a day or two."
+   "short": "Fishy",
+   "vo": "One star. Never takes a day off. Seems fishy. The lesson: reply within a day or two."
   },
   {
    "title": "\u201cSmiled the whole time. Unsettling.\u201d",
@@ -38,5 +38,8 @@
  "button": "",
  "out": "daily/video/2026-12-23-hv-reviews",
  "idea": "reviews",
- "itemWord": "REVIEW"
+ "itemWord": "REVIEW",
+ "vo": {
+  "intro": "Time for me to read my one-star reviews. They're fake. The lessons are real."
+ }
 }
