@@ -1,48 +1,46 @@
 [
  {
   "scene": 0,
-  "text": "Howie reads his 1-star reviews. ",
-  "spoken": "Howie reads his 1-star reviews.",
-  "heard": "How he reads his one -star reviews.",
-  "match": 0.885,
-  "ok": false,
-  "diffs": [
-   "howie -> how he",
-   "1 -> one"
-  ]
+  "text": "Time for me to read my one-star reviews. They're fake. The lessons are real.",
+  "spoken": "Time for me to read my one-star reviews. They're fake. The lessons are real.",
+  "heard": "Time for me to read my one -star reviews. They're fake. The lessons are real.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
  },
  {
   "scene": 1,
   "text": "One star. Too helpful. Answered my call at two A.M. The lesson: reply anyway. Thank them, and keep it short.",
   "spoken": "One star. Too helpful. Answered my call at two A.M. The lesson: reply anyway. Thank them, and keep it short.",
-  "heard": "One star. Two helpful. Insert my call at 2 a .m. The lesson. Reply anyway. Thank them and keep it short.",
+  "heard": "One star. Two helpful. Insert my call at 2 AM. The lesson. Reply anyway. Thank them and keep it short.",
   "match": 0.924,
   "ok": true,
   "diffs": [
    "too -> two",
    "answered -> insert",
-   "two am -> 2 a m"
+   "two -> 2"
   ]
  },
  {
   "scene": 2,
-  "text": "One star. Never takes a day off. Suspicious. The lesson: reply within a day or two.",
-  "spoken": "One star. Never takes a day off. Suspicious. The lesson: reply within a day or two.",
-  "heard": "One star. Never takes a day off. This is Bishops. The lesson. Reply within a day or two.",
-  "match": 0.884,
-  "ok": false,
-  "diffs": [
-   "suspicious -> this is bishops"
-  ]
+  "text": "One star. Never takes a day off. Seems fishy. The lesson: reply within a day or two.",
+  "spoken": "One star. Never takes a day off. Seems fishy. The lesson: reply within a day or two.",
+  "heard": "one star. Never takes a day off. Seems fishy. The lesson. Reply within a day or two.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
  },
  {
   "scene": 3,
   "text": "One star. Smiled the whole time. Unsettling. The lesson: never argue in public. Offer to talk offline.",
   "spoken": "One star. Smiled the whole time. Unsettling. The lesson: never argue in public. Offer to talk offline.",
-  "heard": "One star. Smiled the whole time. Unsettling. The lesson. Never argue in public. Offer to talk offline.",
-  "match": 1.0,
+  "heard": "One star, smiled the whole time, unsettling, the lesson, never argued in public, offered to talk offline.",
+  "match": 0.982,
   "ok": true,
-  "diffs": []
+  "diffs": [
+   "argue -> argued",
+   "offer -> offered"
+  ]
  },
  {
   "scene": 4,
