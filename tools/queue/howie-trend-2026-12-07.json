@@ -1,0 +1,321 @@
+{
+ "name": "howie-trend-2026-12-07",
+ "requests": [
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "reel",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring.\n\nBusinesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review.\n\nHow fast do you call new leads back? Be honest. Comment your time.\n\n#SpeedToLead #SmallBusinessTips #NWIowa",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v916.mp4?v=518937fa",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Never let a lead ring out again: missed-call text back and instant follow-up, set up for you: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=ptrend-phone  Source: https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+    "facebookPostDetails": {
+     "type": "reel"
+    }
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "reel",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring.\n\nBusinesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review.\n\nHow fast do you call new leads back? Be honest. Comment your time.\n\n#SpeedToLead #SmallBusinessTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v916.mp4?v=518937fa",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Never let a lead ring out again: missed-call text back and instant follow-up, set up for you: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=ptrend-phone  Source: https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "instagram-b",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "reel",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring.\n\nBusinesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review.\n\nHow fast do you call new leads back? Be honest. Comment your time.\n\n#SpeedToLead #SmallBusinessTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v916.mp4?v=518937fa",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Never let a lead ring out again: missed-call text back and instant follow-up, set up for you: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=ptrend-phone  Source: https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring. Responding within an hour makes a lead nearly 7x as likely to qualify (Harvard Business Review).\n\nHow fast do you call new leads back? Be honest. Comment your time. #SmallBusiness",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v916.mp4?v=518937fa",
+      "type": "video/mp4"
+     }
+    ]
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "threads-b",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring. Responding within an hour makes a lead nearly 7x as likely to qualify (Harvard Business Review).\n\nHow fast do you call new leads back? Be honest. Comment your time. #SmallBusiness",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v916.mp4?v=518937fa",
+      "type": "video/mp4"
+     }
+    ]
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "linkedin",
+   "body": {
+    "accountIds": [
+     "6675e2e22123b7a466b82e33_Auzaxxusb4MezZd78QIC_98983841_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring.\n\nBusinesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review.\n\nThe fix is simple: answer fast, or have a system that answers for you. Missed-call text back and instant follow-up cover the gaps.\n\nHow fast do you call new leads back? Be honest. Comment your time.\n\n#SmallBusiness #Sales #NWIowa",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v169.mp4?v=fa54ff66",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Never let a lead ring out again: missed-call text back and instant follow-up, set up for you: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=ptrend-phone  Source: https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "linkedin-b",
+   "body": {
+    "accountIds": [
+     "6675e2e22123b7a466b82e33_Auzaxxusb4MezZd78QIC_hn49b7zgrI_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring.\n\nBusinesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review.\n\nThe fix is simple: answer fast, or have a system that answers for you. Missed-call text back and instant follow-up cover the gaps.\n\nHow fast do you call new leads back? Be honest. Comment your time.\n\n#SmallBusiness #Sales #NWIowa",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v169.mp4?v=fa54ff66",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Never let a lead ring out again: missed-call text back and instant follow-up, set up for you: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=ptrend-phone  Source: https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "My phone sounded weird this morning... It was a new customer. I let it ring. Respond within an hour and a lead is nearly 7x as likely to qualify (HBR).",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v169.mp4?v=fa54ff66",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Source: https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "youtube",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring.\n\nBusinesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review.\n\nHow fast do you call new leads back? Be honest. Comment your time.\n\nSource: https://hbr.org/2011/03/the-short-life-of-online-sales-leads\nNever let a lead ring out again: https://www.lewismarketingoc.com/crm-integration/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=ptrend-phone",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v916.mp4?v=518937fa",
+      "type": "video/mp4"
+     }
+    ],
+    "youtubePostDetails": {
+     "title": "My Phone Sounded Weird This Morning (It Was a New Customer)",
+     "privacyLevel": "public",
+     "type": "short"
+    }
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "youtube-b",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "My phone sounded weird this morning...\n\nIt was a new customer. I let it ring.\n\nBusinesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review.\n\nHow fast do you call new leads back? Be honest. Comment your time.\n\nSource: https://hbr.org/2011/03/the-short-life-of-online-sales-leads\nNever let a lead ring out again: https://www.lewismarketingoc.com/crm-integration/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=ptrend-phone",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/v916.mp4?v=518937fa",
+      "type": "video/mp4"
+     }
+    ],
+    "youtubePostDetails": {
+     "title": "My Phone Sounded Weird This Morning (It Was a New Customer)",
+     "privacyLevel": "public",
+     "type": "short"
+    }
+   }
+  },
+  {
+   "key": "2026-12-17-hv-weird-sound",
+   "ch": "gbp",
+   "body": {
+    "accountIds": [
+     "667a3352ceefda726b068695_Auzaxxusb4MezZd78QIC_16686709381460546882"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Missed a call from a new customer? Call back fast: businesses that respond to a lead within an hour are nearly 7 times as likely to qualify it, according to Harvard Business Review. Lewis Marketing sets up missed-call text back and instant follow-up for Northwest Iowa businesses.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-hv-weird-sound/gbp.png?v=a6a9de2c",
+      "type": "image/png",
+      "altText": "Howie, the Lewis Marketing robot: It was a new customer. I let it ring. Responding to a lead within an hour makes it nearly 7 times as likely to qualify, per Harvard Business Review."
+     }
+    ],
+    "gmbPostDetails": {
+     "gmbEventType": "STANDARD",
+     "actionType": "learn_more",
+     "url": "https://www.lewismarketingoc.com/crm-integration/?utm_source=google&utm_medium=organic&utm_campaign=howie-series&utm_content=ptrend-phone"
+    }
+   }
+  },
+  {
+   "key": "2026-12-07-hv-tiktok-party",
+   "ch": "tiktok",
+   "body": {
+    "accountIds": [
+     "67a286f2eaec938fc59d4a1f_Auzaxxusb4MezZd78QIC_000AlqRhqEhuK7uXTtFJEtx0AUKzfrGtGc_business"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Everyone goes partying except me... because a lead called back within an hour is nearly 7x as likely to qualify (Harvard Business Review).\n\nWould you skip the party for a lead? Yes or no.\n\n#husshusshuss #smallbusinesstips #smallbusinessowner #salestips",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-07-hv-tiktok-party/v916.mp4?v=d9bc10ec",
+      "type": "video/mp4"
+     }
+    ],
+    "tiktokPostDetails": {
+     "privacyLevel": "PUBLIC_TO_EVERYONE",
+     "enableComment": true,
+     "enableDuet": true,
+     "enableStitch": true,
+     "videoDisclosure": false,
+     "promoteOtherBrand": false,
+     "promoteYourBrand": false
+    }
+   }
+  },
+  {
+   "key": "2026-12-07-hv-tiktok-party",
+   "ch": "tiktok-b",
+   "body": {
+    "accountIds": [
+     "6aec9b753618c2977d914b21_Auzaxxusb4MezZd78QIC_000T0vo8yqq166O6aGY1qWWS5wHosmUap_business"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-08T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Everyone goes partying except me... because a lead called back within an hour is nearly 7x as likely to qualify (Harvard Business Review).\n\nWould you skip the party for a lead? Yes or no.\n\n#husshusshuss #smallbusinesstips #smallbusinessowner #salestips",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-07-hv-tiktok-party/v916.mp4?v=d9bc10ec",
+      "type": "video/mp4"
+     }
+    ],
+    "tiktokPostDetails": {
+     "privacyLevel": "PUBLIC_TO_EVERYONE",
+     "enableComment": true,
+     "enableDuet": true,
+     "enableStitch": true,
+     "videoDisclosure": false,
+     "promoteOtherBrand": false,
+     "promoteYourBrand": false
+    }
+   }
+  }
+ ]
+}
