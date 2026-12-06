@@ -10,15 +10,12 @@
  },
  {
   "scene": 1,
-  "text": "Everyone's at the Christmas party. Me? Calling back leads. Huss. Huss. Huss.",
-  "spoken": "Everyone's at the Christmas party. Me? Calling back leads. Huss. Huss. Huss.",
-  "heard": "Everyone's at the Christmas party. May. Calling back leads. Huzz. Huzz. Huzz.",
-  "match": 0.872,
-  "ok": false,
-  "diffs": [
-   "me -> may",
-   "huss huss huss -> huzz huzz huzz"
-  ]
+  "text": "Everyone's at the Christmas party. And me? I'm calling back leads.",
+  "spoken": "Everyone's at the Christmas party. And me? I'm calling back leads.",
+  "heard": "Everyone's at the Christmas party. And me, I'm calling back leads.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
  },
  {
   "scene": 2,
