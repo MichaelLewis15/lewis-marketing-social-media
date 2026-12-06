@@ -1,0 +1,36 @@
+{
+ "spec": "daily-social/video-specs/2026-12-09-hv-gift-burst.json",
+ "out": "daily/video/2026-12-09-hv-gift-burst",
+ "ok": true,
+ "at": "2026-12-06T23:07:32.034831Z",
+ "seconds": 22.6,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover916.jpg": "f9e42c81e8",
+  "gbp.png": "23007b08dc",
+  "qc.json": "71ed98afbe",
+  "v916.mp4": "85e4b0cf96",
+  "voice-check.json": "c973c1c0ec"
+ },
+ "voiceCheck": {
+  "ok": false,
+  "flagged": [
+   {
+    "scene": 2,
+    "text": "A product with just five reviews is two hundred and seventy percent more likely to be bought than one with none. That's from Northwestern's Spiegel Research Center.",
+    "spoken": "A product with just five reviews is two hundred and seventy percent more likely to be bought than one with none. That's from Northwestern's Spiegel Research Center.",
+    "heard": "A product with just five reviews is 270 % more likely to be bought than one with none. That's from Northwestern's Speedial Research Center.",
+    "match": 0.849,
+    "ok": false,
+    "diffs": [
+     "two hundred and seventy percent -> 270",
+     "spiegel -> speedial"
+    ]
+   }
+  ]
+ }
+}
