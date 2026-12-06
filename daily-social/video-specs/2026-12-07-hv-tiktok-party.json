@@ -1,0 +1,45 @@
+{
+ "format": "stat",
+ "style": "bold",
+ "music": 3,
+ "series": "howie-viral",
+ "idea": "trend-tiktok",
+ "trend": "huss huss huss (TikTok trend, NapoleonCat Dec 2026): everyone goes partying except me",
+ "eyebrow": "EVERYONE ELSE IS PARTYING",
+ "head1": "Everyone's at the Christmas party.",
+ "head2": "Me? Calling back leads.",
+ "week": "Huss. Huss. Huss.",
+ "itemWord": "WHY I SKIP THE PARTY",
+ "stats": [
+  {
+   "value": "7x",
+   "label": "more likely to qualify a lead when you respond within an hour",
+   "source": "Harvard Business Review, 2011",
+   "url": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+   "vo": "Because businesses that call a lead back within an hour are nearly *seven* times as likely to qualify it. Harvard Business Review."
+  }
+ ],
+ "loop": {
+  "type": "phone",
+  "tease": "Everyone goes partying except me...",
+  "teaseVo": "Everyone goes partying. Except me.",
+  "payoff": "Worth skipping the eggnog.",
+  "payoffVo": "Worth skipping the eggnog.",
+  "caller": "New lead",
+  "missed": "New lead \u00b7 4 minutes",
+  "callback": true
+ },
+ "vo": {
+  "intro": "Everyone's at the Christmas party. Me? Calling back leads. Huss. Huss. Huss.",
+  "outro": "Would you skip the party for a lead? Yes or no, in the comments."
+ },
+ "cta": "Would you skip the party for a lead?",
+ "cta2": "Yes or no. Comment below.",
+ "button": "",
+ "voice": true,
+ "pace": 0.9,
+ "sizes": [
+  "916"
+ ],
+ "out": "daily/video/2026-12-07-hv-tiktok-party"
+}

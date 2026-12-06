@@ -209,7 +209,7 @@ def _head(d, x, y, w, F, p, c, label=None):
             t = tag.upper(); pill(d, x + r * 2 + 24 * F.s, y + r - F.pill.size / 2 - 11, t, F.pill, *(p["tagnew"] if t == "NEW" else p["tagother"]))
         d.text((x + w, y + r), label or f"{i + 1} of {n}", font=F.small, fill=p["ink2"], anchor="rm")
         return r * 2 + 44 * F.s
-    head = (label or f"{c.get('word') or 'UPDATE'} {i + 1} OF {n}").upper()
+    head = (label or (f"{c.get('word') or 'UPDATE'}" if n == 1 else f"{c.get('word') or 'UPDATE'} {i + 1} OF {n}")).upper()
     d.text((x, y), head, font=F.small, fill=p["ink2"])
     if tag: pill(d, x + d.textlength(head, font=F.small) + 26, y - 10, tag.upper(), F.pill, None, p["tagline"] or p["ink"], outline=p["tagline"] or p["ink"])
     return F.small.size * 2.6
@@ -471,8 +471,9 @@ def _phone(d, x, y, w, H0, p, lt, cold, lp):
         d.text((cx, sy0 + ph * 0.1), "9:41", font=O(800, pw * 0.16), fill=WHITE, anchor="mm")
         cy = sy0 + ph * 0.3; a = ease(lt / 0.4)
         d.rounded_rectangle((sx0 + 10, cy, sx1 - 10, cy + ph * 0.16), radius=16, fill=(250, 250, 252, int(240 * a)))
-        d.ellipse((sx0 + 22, cy + ph * 0.04, sx0 + 22 + ph * 0.08, cy + ph * 0.12), fill=(232, 64, 64))
-        d.text((sx0 + 34 + ph * 0.08, cy + ph * 0.055), "Missed call", font=O(800, pw * 0.07), fill=(232, 64, 64), anchor="lm")
+        ok = bool(lp.get("callback")); col = (40, 170, 70) if ok else (232, 64, 64)  # callback: the happy ending
+        d.ellipse((sx0 + 22, cy + ph * 0.04, sx0 + 22 + ph * 0.08, cy + ph * 0.12), fill=col)
+        d.text((sx0 + 34 + ph * 0.08, cy + ph * 0.055), "Called back" if ok else "Missed call", font=O(800, pw * 0.07), fill=col, anchor="lm")
         d.text((sx0 + 34 + ph * 0.08, cy + ph * 0.11), lp.get("missed", "New customer \u00b7 yesterday"), font=S(600, pw * 0.05), fill=SLATE, anchor="lm")
 
 
@@ -498,7 +499,7 @@ def draw_loop(d, x, y, w, F, p, lt, c):
     if cold and (lt > tf - 0.15 or kind == "phone"):
         pill(d, x, ty, lp["tease"], O(800, F.small.size * 1.3), p["hi"], p["onacc"] if p["hi"] != p["onacc"] else NAVY)
     if not cold and lt > {"toss": 0.85, "domino": 0.95, "phone": 0.6}[kind]:
-        d.text((x, ty), lp["payoff"], font=F.title, fill=p["head2"])
+        for ln in wrap(d, lp["payoff"], F.title, w)[:2]: d.text((x, ty), ln, font=F.title, fill=p["head2"]); ty += F.title.size * 1.1
     return H0 + F.title.size * 1.6
 
 
