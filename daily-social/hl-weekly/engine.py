@@ -383,7 +383,7 @@ def draw_details(d, x, y, w, F, p, lt, c):
 # Start an unfinished action in the first seconds, cut away right before it lands, deliver the message, pay it off at the end.
 # Use now and then (about 1 in 6 Lewis Marketing videos, never two in a row), not on every video.
 # spec "loop": {"type": "toss" | "domino", "tease": "Wait for it...", "payoff": "Nothing but net."}
-LOOP_TYPES = ("toss", "domino")
+LOOP_TYPES = ("toss", "domino", "phone")
 
 
 def _loop_spec(spec):
@@ -392,7 +392,7 @@ def _loop_spec(spec):
     lp = dict(lp) if isinstance(lp, dict) else {"type": str(lp)}
     lp.setdefault("type", "toss"); assert lp["type"] in LOOP_TYPES, f"loop type must be one of {LOOP_TYPES}"
     lp.setdefault("tease", "Wait for it...")
-    lp.setdefault("payoff", {"toss": "Nothing but net.", "domino": "Every last one."}[lp["type"]])
+    lp.setdefault("payoff", {"toss": "Nothing but net.", "domino": "Every last one.", "phone": "Call them back. Today."}[lp["type"]])
     return lp
 
 
@@ -448,13 +448,41 @@ def _domino(d, x, y, w, H0, p, tt):
     d.line((x, base + 4, x + w, base + 4), fill=p["ink2"], width=4)
 
 
+def _phone(d, x, y, w, H0, p, lt, cold, lp):
+    """phone ringing (cold open) / the same call, now missed (payoff)"""
+    pw, ph = H0 * 0.52, H0; px = x + w * 0.5 - pw / 2 + (math.sin(lt * 70) * 7 if cold else 0); py = y
+    d.rounded_rectangle((px, py, px + pw, py + ph), radius=int(pw * 0.14), fill=(18, 22, 30), outline=(120, 132, 150), width=4)
+    sx0, sy0, sx1, sy1 = px + pw * 0.06, py + pw * 0.06, px + pw * 0.94, py + ph - pw * 0.06
+    d.rounded_rectangle((sx0, sy0, sx1, sy1), radius=int(pw * 0.1), fill=(16, 38, 78) if cold else (34, 38, 48))
+    d.rounded_rectangle((px + pw * 0.38, sy0 + 8, px + pw * 0.62, sy0 + 22), radius=7, fill=(18, 22, 30))
+    cx = (sx0 + sx1) / 2; f1 = O(800, pw * 0.085); f2 = S(600, pw * 0.06)
+    if cold:
+        d.text((cx, sy0 + ph * 0.16), lp.get("caller", "New customer"), font=f1, fill=WHITE, anchor="mm")
+        d.text((cx, sy0 + ph * 0.24), "incoming call...", font=f2, fill=MIST, anchor="mm")
+        r = pw * 0.14 * (1 + 0.12 * math.sin(lt * 12))
+        for k, (col, xx) in enumerate((((232, 64, 64), sx0 + (sx1 - sx0) * 0.27), ((40, 200, 64), sx0 + (sx1 - sx0) * 0.73))):
+            rr = r if k == 1 else pw * 0.14
+            d.ellipse((xx - rr, sy1 - ph * 0.2 - rr, xx + rr, sy1 - ph * 0.2 + rr), fill=col)
+        for k in range(3):  # buzz lines
+            a = (lt * 3 + k / 3) % 1; off = pw * (0.62 + a * 0.35)
+            col = p["hi"] + (int(255 * (1 - a)),) if len(p["hi"]) == 3 else p["hi"]
+            for sgn in (-1, 1): d.arc((cx - off, py + ph * 0.3 - off * 0.6, cx + off, py + ph * 0.3 + off * 0.6), 160 if sgn < 0 else -20, 200 if sgn < 0 else 20, fill=col, width=5)
+    else:
+        d.text((cx, sy0 + ph * 0.1), "9:41", font=O(800, pw * 0.16), fill=WHITE, anchor="mm")
+        cy = sy0 + ph * 0.3; a = ease(lt / 0.4)
+        d.rounded_rectangle((sx0 + 10, cy, sx1 - 10, cy + ph * 0.16), radius=16, fill=(250, 250, 252, int(240 * a)))
+        d.ellipse((sx0 + 22, cy + ph * 0.04, sx0 + 22 + ph * 0.08, cy + ph * 0.12), fill=(232, 64, 64))
+        d.text((sx0 + 34 + ph * 0.08, cy + ph * 0.055), "Missed call", font=O(800, pw * 0.07), fill=(232, 64, 64), anchor="lm")
+        d.text((sx0 + 34 + ph * 0.08, cy + ph * 0.11), lp.get("missed", "New customer \u00b7 yesterday"), font=S(600, pw * 0.05), fill=SLATE, anchor="lm")
+
+
 def _loop_timing(kind):
     # (seconds of setup shown, freeze point) for the cold open; the payoff resumes from the freeze
-    return {"toss": 1.35, "domino": 0.2 + 4 * 0.2 + 0.13}[kind]
+    return {"toss": 1.35, "domino": 0.2 + 4 * 0.2 + 0.13, "phone": 1.9}[kind]
 
 
 def draw_loop(d, x, y, w, F, p, lt, c):
-    lp = c["loop"]; H0 = 360 * F.s; cold = c["phase"] == "cold"; kind = lp["type"]; tf = _loop_timing(kind)
+    lp = c["loop"]; kind = lp["type"]; H0 = (470 if kind == "phone" else 360) * F.s; cold = c["phase"] == "cold"; tf = _loop_timing(kind)
     if lt > 50:  # fit probe
         return H0 + F.title.size * 1.6
     ty = y + H0 + F.title.size * 0.5
@@ -463,11 +491,13 @@ def draw_loop(d, x, y, w, F, p, lt, c):
         else:
             u = 0.5 + 0.5 * ease(lt / 0.55); drop = ease((lt - 0.55) / 0.35); sw = (lt - 0.6) / 0.8
         _toss(d, x, y, w, H0, p, u, drop, sw)
+    elif kind == "phone":
+        _phone(d, x, y, w, H0, p, lt, cold, lp)
     else:
         _domino(d, x, y, w, H0, p, min(lt, tf) if cold else tf + lt * 1.0)
-    if cold and lt > tf - 0.15:
+    if cold and (lt > tf - 0.15 or kind == "phone"):
         pill(d, x, ty, lp["tease"], O(800, F.small.size * 1.3), p["hi"], p["onacc"] if p["hi"] != p["onacc"] else NAVY)
-    if not cold and lt > (0.85 if kind == "toss" else 0.95):
+    if not cold and lt > {"toss": 0.85, "domino": 0.95, "phone": 0.6}[kind]:
         d.text((x, ty), lp["payoff"], font=F.title, fill=p["head2"])
     return H0 + F.title.size * 1.6
 
@@ -568,7 +598,7 @@ def build_scenes(spec):
         if fmt == "results": foot = spec.get("footnote") or f"Combined results across Lewis Marketing clients, {spec.get('month', '')}".strip(", ")
         for it in spec["stats"]:
             if fmt == "stat": assert it.get("source"), "every stat needs a credible source"
-            add(draw_stat, 5.0, it, footnote=foot, word="RESULT" if fmt == "results" else "STAT",
+            add(draw_stat, 5.0, it, footnote=foot, word="RESULT" if fmt == "results" else spec.get("itemWord", "STAT"),
                 vo=it.get("vo") or f"{it['value']} {it['label']}." + (f" Source: {it['source']}." if it.get("source") else ""))
     elif fmt == "review":
         for it in spec["reviews"]:
@@ -596,7 +626,7 @@ def build_scenes(spec):
     lp = _loop_spec(spec)
     if lp:  # open loop: cold open before the intro, payoff right before the end card
         tf = _loop_timing(lp["type"])
-        sc.insert(0, dict(kind="cold", draw=draw_loop, dur=round(tf + 0.75, 2), body=False, loop=lp, phase="cold", vo=None))
+        sc.insert(0, dict(kind="cold", draw=draw_loop, dur=round(tf + 0.75, 2), body=False, loop=lp, phase="cold", vo=lp.get("teaseVo")))
         sc.insert(len(sc) - 1, dict(kind="payoff", draw=draw_loop, dur=2.4, body=False, loop=lp, phase="payoff", vo=lp.get("payoffVo", lp["payoff"])))
     return sc
 

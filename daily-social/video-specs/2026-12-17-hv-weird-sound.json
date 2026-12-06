@@ -1,0 +1,45 @@
+{
+ "format": "stat",
+ "style": "navy",
+ "music": 2,
+ "series": "howie-viral",
+ "idea": "trend-stitch",
+ "trend": "My Coffee Sounded Weird This Morning (Reels trend, New Engen tracker Dec 4, 2026)",
+ "eyebrow": "SPEED TO LEAD",
+ "head1": "It was a new customer.",
+ "head2": "I let it ring.",
+ "week": "Don't be me.",
+ "stats": [
+  {
+   "value": "7x",
+   "label": "more likely to qualify a lead when you respond within an hour",
+   "source": "Harvard Business Review, 2011",
+   "url": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+   "vo": "Businesses that respond to a lead within an hour are nearly *seven* times as likely to qualify it. That's from Harvard Business Review."
+  }
+ ],
+ "loop": {
+  "type": "phone",
+  "tease": "My phone sounded weird this morning...",
+  "teaseVo": "My phone sounded weird this morning.",
+  "payoff": "Call them back. Today.",
+  "payoffVo": "So call them back. Today.",
+  "caller": "New customer",
+  "missed": "New customer \u00b7 yesterday"
+ },
+ "vo": {
+  "intro": "It was a new customer. And I let it ring.",
+  "outro": "How fast do you call new leads back? Be honest. Comment your time."
+ },
+ "cta": "How fast do you call leads back?",
+ "cta2": "Be honest. Comment your time.",
+ "button": "",
+ "voice": true,
+ "pace": 0.9,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "out": "daily/video/2026-12-17-hv-weird-sound",
+ "itemWord": "THE RESEARCH"
+}
