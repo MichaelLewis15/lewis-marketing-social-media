@@ -11,17 +11,30 @@
  "week": "No wrapping required.",
  "itemWord": "THE RESEARCH",
  "stats": [
-  {"value": "270%", "label": "more likely to be bought: a product with 5 reviews vs. one with none", "source": "Spiegel Research Center, Northwestern University",
+  {
+   "value": "270%",
+   "label": "more likely to be bought: a product with 5 reviews vs. one with none",
+   "source": "Spiegel Research Center, Northwestern University",
    "url": "https://spiegel.medill.northwestern.edu/How-Online-Reviews-Influence-Sales",
-   "vo": "A product with just five reviews is two hundred and seventy percent more likely to be bought than one with none. That's from Northwestern's Spiegel Research Center."}
+   "vo": "A product with just five reviews is *270 percent* more likely to be bought than one with none. That is from research at Northwestern University."
+  }
  ],
- "loop": {"type": "burst", "tease": "Special delivery...", "teaseVo": null},
- "vo": {"intro": "The best gift for your business this year? More five-star reviews.", "outro": "Ask one happy customer for a review this week. Who's getting the ask? Tag them."},
+ "loop": {
+  "type": "burst",
+  "tease": "Special delivery...",
+  "teaseVo": null
+ },
+ "vo": {
+  "intro": "The best gift for your business this year? More five-star reviews.",
+  "outro": "Ask one happy customer for a review this week. Who's getting the ask? Tag them."
+ },
  "cta": "Ask one happy customer this week.",
  "cta2": "Who's getting the ask? Tag them.",
  "button": "",
  "voice": true,
  "pace": 0.9,
- "sizes": ["916"],
+ "sizes": [
+  "916"
+ ],
  "out": "daily/video/2026-12-09-hv-gift-burst"
 }
