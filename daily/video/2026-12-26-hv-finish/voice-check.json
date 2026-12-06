@@ -1,0 +1,59 @@
+[
+ null,
+ {
+  "scene": 1,
+  "text": "Finish the sentence: The fastest way to lose a lead is. ",
+  "spoken": "Finish the sentence: The fastest way to lose a lead is.",
+  "heard": "Finish the sentence. The fastest way to lose a lead is.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Not this: a bad logo. Nobody leaves over a logo.",
+  "spoken": "Not this: a bad logo. Nobody leaves over a logo.",
+  "heard": "Not this, a bad logo. Nobody leaves over a logo.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Not this: no TikTok. Close, but no.",
+  "spoken": "Not this: no TikTok. Close, but no.",
+  "heard": "Not this. No TikTok. Close but no.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "It's this: never calling back. Every missed call is a customer who may call someone else next.",
+  "spoken": "It's this: never calling back. Every missed call is a customer who may call someone else next.",
+  "heard": "It's this. Never calling back. Every missed call is a customer who may call someone else next.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "Don't let leads fall.",
+  "spoken": "Don't let leads fall.",
+  "heard": "Don't let Leeds fall.",
+  "match": 0.938,
+  "ok": true,
+  "diffs": [
+   "leads -> leeds"
+  ]
+ },
+ {
+  "scene": 6,
+  "text": "What would you have said? Comment your answer.",
+  "spoken": "What would you have said? Comment your answer.",
+  "heard": "What would you have said? Comment your answer.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

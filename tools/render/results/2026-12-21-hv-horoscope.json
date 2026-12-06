@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-21-hv-horoscope.json",
+ "out": "daily/video/2026-12-21-hv-horoscope",
+ "ok": true,
+ "at": "2026-12-06T21:09:27.829890Z",
+ "seconds": 36.7,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "477015e597",
+  "cover916.jpg": "1b91235205",
+  "gbp.png": "6e515a86e4",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "67574b9198",
+  "v916.mp4": "1e8ce62672",
+  "voice-check.json": "aa35359b96"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

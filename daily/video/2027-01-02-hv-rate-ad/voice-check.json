@@ -1,0 +1,38 @@
+[
+ {
+  "scene": 0,
+  "text": "Rate this ad from 1 to 10. ",
+  "spoken": "Rate this ad from 1 to 10.",
+  "heard": "Rate this ad from 1 to 10.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Before. \u201cBest service in town! Call now!\u201d. Every business says best. No offer. No reason to call today.",
+  "spoken": "Before. \u201cBest service in town! Call now!\u201d. Every business says best. No offer. No reason to call today.",
+  "heard": "Before, best service in town. Call now. Every business says best. No offer. No reason to call today.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "After. \u201cFurnace tune-up, this week only\u201d. Names the service. A clear offer. A reason to act now.",
+  "spoken": "After. \u201cFurnace tune-up, this week only\u201d. Names the service. A clear offer. A reason to act now.",
+  "heard": "After, furnace tune up this week only, names the service, a clear offer, a reason to act now.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "What would you rate the first one? Comment 1 to 10.",
+  "spoken": "What would you rate the first one? Comment 1 to 10.",
+  "heard": "What would you rate the first one? Comment 1 to 10.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

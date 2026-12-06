@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2027-01-02-hv-rate-ad.json",
+ "out": "daily/video/2027-01-02-hv-rate-ad",
+ "ok": true,
+ "at": "2026-12-06T21:23:21.575744Z",
+ "seconds": 24.8,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "2f9b2e0bee",
+  "cover916.jpg": "f623505b2b",
+  "gbp.png": "56275e358e",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "180d6c540f",
+  "v916.mp4": "f9a68f78c9",
+  "voice-check.json": "5ef5d8f38e"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

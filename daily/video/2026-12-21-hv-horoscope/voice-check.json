@@ -1,0 +1,64 @@
+[
+ {
+  "scene": 0,
+  "text": "Your business horoscope for Christmas week. ",
+  "spoken": "Your business horoscope for Christmas week.",
+  "heard": "Your business horoscope for Christmas week.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Fire signs: Aries, Leo, Sagittarius. A past customer is about to search for you. Check your hours.",
+  "spoken": "Fire signs: Aries, Leo, Sagittarius. A past customer is about to search for you. Check your hours.",
+  "heard": "Fire signs. Aries Leo Sagittarius. Past customer is about to search for you. Check your hours.",
+  "match": 0.993,
+  "ok": true,
+  "diffs": [
+   "a -> "
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Earth signs: Taurus, Virgo, Capricorn. The stars say: ask your best customer for a Google review.",
+  "spoken": "Earth signs: Taurus, Virgo, Capricorn. The stars say: ask your best customer for a Google review.",
+  "heard": "Earth signs, tourist Virgo Capricorn, the stars say, ask your best customer for a Google review.",
+  "match": 0.967,
+  "ok": true,
+  "diffs": [
+   "taurus -> tourist"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Air signs: Gemini, Libra, Aquarius. Someone just sent you a DM. Answer before the eggnog.",
+  "spoken": "Air signs: Gemini, Libra, Aquarius. Someone just sent you a DM. Answer before the eggnog.",
+  "heard": "Air signs. Gemini Library Aquarius. Someone just sent you a DM. Answer before the eggnog.",
+  "match": 0.986,
+  "ok": true,
+  "diffs": [
+   "libra -> library"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Water signs: Cancer, Scorpio, Pisces. Plan one January post today. Future you says thanks.",
+  "spoken": "Water signs: Cancer, Scorpio, Pisces. Plan one January post today. Future you says thanks.",
+  "heard": "Water signs. Cancer Scorpio Pisces. Plan 1 January post today. Future you says thanks.",
+  "match": 0.971,
+  "ok": true,
+  "diffs": [
+   "one -> 1"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "What's your sign? Tag a business owner with theirs.",
+  "spoken": "What's your sign? Tag a business owner with theirs.",
+  "heard": "What's your sign? Tag a business owner with theirs.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

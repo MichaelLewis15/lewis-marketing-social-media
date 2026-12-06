@@ -1,0 +1,28 @@
+{
+ "spec": "daily-social/video-specs/2026-12-19-hv-prompt.json",
+ "out": "daily/video/2026-12-19-hv-prompt",
+ "ok": true,
+ "at": "2026-12-06T21:05:59.962996Z",
+ "seconds": 24.3,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   "v169.mp4: true peak 1.5 dB, may clip",
+   "v916.mp4: true peak 1.5 dB, may clip"
+  ]
+ },
+ "files": {
+  "cover169.jpg": "c1839f4d34",
+  "cover916.jpg": "306707e4b7",
+  "gbp.png": "b564b1f27a",
+  "qc.json": "978486c04d",
+  "v169.mp4": "d2d81f6e34",
+  "v916.mp4": "a07afd60a4",
+  "voice-check.json": "41089e296e"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

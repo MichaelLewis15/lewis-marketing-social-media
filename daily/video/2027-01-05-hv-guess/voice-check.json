@@ -1,0 +1,63 @@
+[
+ {
+  "scene": 0,
+  "text": "Guess the business from its Google listing. ",
+  "spoken": "Guess the business from its Google listing.",
+  "heard": "Guess the business from its Google listing.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Opens at 6 AM, closed Sundays. Earlier than most of town.",
+  "spoken": "Opens at 6 AM, closed Sundays. Earlier than most of town.",
+  "heard": "Opens at 6 a .m. closed Sundays. Earlier the most of town.",
+  "match": 0.966,
+  "ok": true,
+  "diffs": [
+   "am -> a m",
+   "than -> the"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Photos of vans and ladders. Lots of before and after shots.",
+  "spoken": "Photos of vans and ladders. Lots of before and after shots.",
+  "heard": "photos of vans and ladders. Lots of before and after shots.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Reviews say: fixed the leak fast. Five stars, every one.",
+  "spoken": "Reviews say: fixed the leak fast. Five stars, every one.",
+  "heard": "Review, say. Fix the leak fast. Five stars, everyone.",
+  "match": 0.964,
+  "ok": true,
+  "diffs": [
+   "reviews -> review",
+   "fixed -> fix",
+   "every one -> everyone"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "It's a plumber. Your listing tells your story before you say a word.",
+  "spoken": "It's a plumber. Your listing tells your story before you say a word.",
+  "heard": "It's a plumber. Your listing tells your story before you say a word.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "How many clues did you need? Comment 1, 2 or 3.",
+  "spoken": "How many clues did you need? Comment 1, 2 or 3.",
+  "heard": "How many clues did you need? Comment 1, 2 or 3.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

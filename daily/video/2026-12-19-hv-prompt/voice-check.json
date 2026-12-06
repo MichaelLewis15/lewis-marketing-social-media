@@ -1,0 +1,53 @@
+[
+ {
+  "scene": 0,
+  "text": "Steal Howie's prompt for next week's posts. ",
+  "spoken": "Steal Howie's prompt for next week's posts.",
+  "heard": "steal how he's prompt for next week's posts.",
+  "match": 0.971,
+  "ok": true,
+  "diffs": [
+   "howie -> how he"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Copy this prompt. Write five social post ideas for my business, in my town, for the week before Christmas. Useful, not salesy.",
+  "spoken": "Copy this prompt. Write five social post ideas for my business, in my town, for the week before Christmas. Useful, not salesy.",
+  "heard": "Copy this prompt. Write five social post ideas for my business in my town for the week before Christmas. Useful not to say I'll see.",
+  "match": 0.956,
+  "ok": true,
+  "diffs": [
+   "salesy -> to say i ll see"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Fill in the blanks. Your business type and your town.",
+  "spoken": "Fill in the blanks. Your business type and your town.",
+  "heard": "Fill in the blanks. Your business type in your town.",
+  "match": 0.964,
+  "ok": true,
+  "diffs": [
+   "and -> in"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Pick one and add your own photo. Real photos beat stock photos.",
+  "spoken": "Pick one and add your own photo. Real photos beat stock photos.",
+  "heard": "Pick one and add your own photo. Real photos, beat stock photos.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Save this for Monday. Full prompt in the caption.",
+  "spoken": "Save this for Monday. Full prompt in the caption.",
+  "heard": "Save this for Monday. Full prompt in the caption.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

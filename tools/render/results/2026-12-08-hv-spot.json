@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-08-hv-spot.json",
+ "out": "daily/video/2026-12-08-hv-spot",
+ "ok": true,
+ "at": "2026-12-06T20:54:12.158749Z",
+ "seconds": 28.1,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "8c8009083e",
+  "cover916.jpg": "ce666a9891",
+  "gbp.png": "14a7c7b855",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "9b9e79704e",
+  "v916.mp4": "73d641ea99",
+  "voice-check.json": "2f99deaa2e"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

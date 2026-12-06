@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-29-hv-glowup.json",
+ "out": "daily/video/2026-12-29-hv-glowup",
+ "ok": true,
+ "at": "2026-12-06T21:17:57.565311Z",
+ "seconds": 26.7,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "778484d7f2",
+  "cover916.jpg": "b8ad30a358",
+  "gbp.png": "ea23da096a",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "61bbef5405",
+  "v916.mp4": "180e22b5db",
+  "voice-check.json": "d83eb09fcd"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

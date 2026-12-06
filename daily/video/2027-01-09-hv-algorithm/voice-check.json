@@ -1,0 +1,51 @@
+[
+ {
+  "scene": 0,
+  "text": "Howie vs. the algorithm Levels 1 to 3. ",
+  "spoken": "Howie versus the algorithm Levels 1 to 3.",
+  "heard": "Howy versus. The algorithm levels 1 to 3.",
+  "match": 0.954,
+  "ok": true,
+  "diffs": [
+   "howie -> howy"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Level 1: Hook in 2 seconds. Say the point first. Long intros lose people.",
+  "spoken": "Level 1: Hook in 2 seconds. Say the point first. Long intros lose people.",
+  "heard": "Level 1. Hook in 2 seconds. Say the point first. Long intros lose people.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Level 2: Reply to every comment. Conversations keep a post going.",
+  "spoken": "Level 2: Reply to every comment. Conversations keep a post going.",
+  "heard": "Level 2. Reply to every comment. Conversations keep a post going.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Level 3: Post on a schedule. Steady beats random bursts.",
+  "spoken": "Level 3: Post on a schedule. Steady beats random bursts.",
+  "heard": "Level 3. Post on a schedule. Steady beats random bursts.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Want level 4? Comment LEVEL UP.",
+  "spoken": "Want level 4? Comment LEVEL UP.",
+  "heard": "want level four. Comment level up.",
+  "match": 0.902,
+  "ok": true,
+  "diffs": [
+   "4 -> four"
+  ]
+ }
+]

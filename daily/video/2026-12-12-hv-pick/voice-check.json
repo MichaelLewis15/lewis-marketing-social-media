@@ -1,0 +1,71 @@
+[
+ {
+  "scene": 0,
+  "text": "Pick one. Howie already did. ",
+  "spoken": "Pick one. Howie already did.",
+  "heard": "Pick one. How we already did.",
+  "match": 0.955,
+  "ok": true,
+  "diffs": [
+   "howie -> how we"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Fast website or pretty website?. Howie picks fast. A slow page loses people before they see the pretty part.",
+  "spoken": "Fast website or pretty website?. Howie picks fast. A slow page loses people before they see the pretty part.",
+  "heard": "Fast website or pretty website. How we picks fast. A slow page loses people before they see the pretty part.",
+  "match": 0.988,
+  "ok": true,
+  "diffs": [
+   "howie -> how we"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "50 Google reviews or 500 new followers?. Howie picks reviews. They show up right when people are ready to buy.",
+  "spoken": "50 Google reviews or 500 new followers?. Howie picks reviews. They show up right when people are ready to buy.",
+  "heard": "50 Google reviews or 500 new followers. How we pick reviews. They show up right when people are ready to buy.",
+  "match": 0.983,
+  "ok": true,
+  "diffs": [
+   "howie picks -> how we pick"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Reply in 5 minutes or a perfect reply tomorrow?. Howie picks 5 minutes. Fast and friendly beats perfect and late.",
+  "spoken": "Reply in 5 minutes or a perfect reply tomorrow?. Howie picks 5 minutes. Fast and friendly beats perfect and late.",
+  "heard": "Reply in five minutes or a perfect reply tomorrow. How we picks five minutes. Fast and friendly beats perfect in late.",
+  "match": 0.919,
+  "ok": true,
+  "diffs": [
+   "5 -> five",
+   "howie -> how we",
+   "5 -> five",
+   "and -> in"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "One great post a week or seven rushed ones?. Howie picks one great post. Quality keeps people watching.",
+  "spoken": "One great post a week or seven rushed ones?. Howie picks one great post. Quality keeps people watching.",
+  "heard": "One great post a week or seven rushed ones. How he picks one great post. Quality keeps people watching.",
+  "match": 0.988,
+  "ok": true,
+  "diffs": [
+   "howie -> how he"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Which pick would you flip? Tell Howie in the comments.",
+  "spoken": "Which pick would you flip? Tell Howie in the comments.",
+  "heard": "Which pick would you flip? Tell how he in the comments.",
+  "match": 0.977,
+  "ok": true,
+  "diffs": [
+   "howie -> how he"
+  ]
+ }
+]

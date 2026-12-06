@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2027-01-05-hv-guess.json",
+ "out": "daily/video/2027-01-05-hv-guess",
+ "ok": true,
+ "at": "2026-12-06T21:25:48.074891Z",
+ "seconds": 24.9,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "ab1778a016",
+  "cover916.jpg": "1bc5e865a6",
+  "gbp.png": "0fed50ee13",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "3f2c0bd3b0",
+  "v916.mp4": "4446e64a7e",
+  "voice-check.json": "50e1e691f7"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

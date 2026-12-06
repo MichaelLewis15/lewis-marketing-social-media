@@ -1,0 +1,56 @@
+[
+ {
+  "scene": 0,
+  "text": "SEO explained to my grandpa. ",
+  "spoken": "S.E.O. explained to my grandpa.",
+  "heard": "SEO explained to my grandpa.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Google is the librarian. It decides which book to hand people.",
+  "spoken": "Google is the librarian. It decides which book to hand people.",
+  "heard": "Google is the librarian. It decides which book to hand people.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Your website is the book. Clear title, clear chapters, easy to read.",
+  "spoken": "Your website is the book. Clear title, clear chapters, easy to read.",
+  "heard": "Your website is the book. Clear title, clear chapters, easy to read.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Reviews are word of mouth. The librarian listens to what neighbors say.",
+  "spoken": "Reviews are word of mouth. The librarian listens to what neighbors say.",
+  "heard": "Reviews are word of mouth. The librarian listens to what neighbors say.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Fresh content keeps it current. Old books get pushed to the back shelf.",
+  "spoken": "Fresh content keeps it current. Old books get pushed to the back shelf.",
+  "heard": "Fresh content keeps it current. Old books get pushed to the back shelf.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "Send this to someone who asked what SEO is. Now they get it.",
+  "spoken": "Send this to someone who asked what S.E.O. is. Now they get it.",
+  "heard": "Send this to someone who asked what SEO is. Now they get it.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

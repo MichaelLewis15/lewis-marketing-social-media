@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-26-hv-finish.json",
+ "out": "daily/video/2026-12-26-hv-finish",
+ "ok": true,
+ "at": "2026-12-06T21:15:14.772241Z",
+ "seconds": 27.7,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "20b5d03c60",
+  "cover916.jpg": "837c4a8694",
+  "gbp.png": "128c7d683d",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "f1f22826db",
+  "v916.mp4": "c2a7c94503",
+  "voice-check.json": "46f2af336b"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

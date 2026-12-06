@@ -1,0 +1,40 @@
+[
+ {
+  "scene": 0,
+  "text": "Google listing glow-up in 60 seconds. ",
+  "spoken": "Google listing glow-up in 60 seconds.",
+  "heard": "Google listing glow -up in 60 seconds.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Before. Before. No new photos in years. Hours still say summer. Reviews with no replies. No business description.",
+  "spoken": "Before. Before. No new photos in years. Hours still say summer. Reviews with no replies. No business description.",
+  "heard": "Before, before, no new photos in years. Hours still say summer. Reviews with no replies. No business description.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "After. After. Fresh photos of real work. Holiday hours set. Every review answered. A description that says what and where.",
+  "spoken": "After. After. Fresh photos of real work. Holiday hours set. Every review answered. A description that says what and where.",
+  "heard": "After, after, fresh photos of real work, holiday hours set, every review answered, description that says what and where.",
+  "match": 0.995,
+  "ok": true,
+  "diffs": [
+   "a -> "
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Save this for your listing. Do one fix today.",
+  "spoken": "Save this for your listing. Do one fix today.",
+  "heard": "Save this for your listing. Do one fix today.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

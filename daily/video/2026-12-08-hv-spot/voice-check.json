@@ -1,0 +1,68 @@
+[
+ {
+  "scene": 0,
+  "text": "Spot three mistakes on this homepage. You get three seconds.",
+  "spoken": "Spot three mistakes on this homepage. You get three seconds.",
+  "heard": "Spot three mistakes on this home page. You get three seconds.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "homepage -> home page"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Three. Two. One.",
+  "spoken": "Three. Two. One.",
+  "heard": "Three. Two. One.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Mistake one. A headline that says nothing. Say what you sell, and where.",
+  "spoken": "Mistake one. A headline that says nothing. Say what you sell, and where.",
+  "heard": "Mistake one. A headline that says nothing. See what you sell and wear.",
+  "match": 0.937,
+  "ok": true,
+  "diffs": [
+   "say -> see",
+   "where -> wear"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Mistake two. No phone number up top. Put it where thumbs can tap it.",
+  "spoken": "Mistake two. No phone number up top. Put it where thumbs can tap it.",
+  "heard": "Mistake 2. No phone number up top. Put it where thumbs can tap it.",
+  "match": 0.961,
+  "ok": true,
+  "diffs": [
+   "two -> 2"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Mistake three. A button that says, click here. Tell them what happens instead.",
+  "spoken": "Mistake three. A button that says, click here. Tell them what happens instead.",
+  "heard": "Mistake three. Button that says click here. Tell them what happens instead.",
+  "match": 0.992,
+  "ok": true,
+  "diffs": [
+   "a -> "
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "How many did you catch? Comment zero, one, two, or three.",
+  "spoken": "How many did you catch? Comment zero, one, two, or three.",
+  "heard": "How many did you catch? Comment 0, 1, 2 or 3.",
+  "match": 0.74,
+  "ok": true,
+  "diffs": [
+   "zero one two -> 0 1 2",
+   "three -> 3"
+  ]
+ }
+]

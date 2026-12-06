@@ -1,0 +1,62 @@
+[
+ {
+  "scene": 0,
+  "text": "Send this to someone who still. ",
+  "spoken": "Send this to someone who still.",
+  "heard": "Send this to someone who's still.",
+  "match": 0.98,
+  "ok": true,
+  "diffs": [
+   " -> s"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Answers DMs three days later. Set up an instant auto-reply today.",
+  "spoken": "Answers DMs three days later. Set up an instant auto-reply today.",
+  "heard": "Answers DM's three days later. Set up an instant auto reply today.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "dms -> dm s"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Has summer hours on Google. Update them before the holidays.",
+  "spoken": "Has summer hours on Google. Update them before the holidays.",
+  "heard": "his summer hours on Google. Update them before the holidays.",
+  "match": 0.98,
+  "ok": true,
+  "diffs": [
+   "has -> his"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Calls Facebook their website. You don't own Facebook. You own your website.",
+  "spoken": "Calls Facebook their website. You don't own Facebook. You own your website.",
+  "heard": "calls Facebook their website. You don't own Facebook. You own your website.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Has no idea where leads come from. Track every call and form in one CRM.",
+  "spoken": "Has no idea where leads come from. Track every call and form in one C.R.M.",
+  "heard": "has no idea where leads come from. Track every call and form in one CRM.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "Tag them. We won't tell. Or send it to yourself.",
+  "spoken": "Tag them. We won't tell. Or send it to yourself.",
+  "heard": "Tag them. We won't tell. Or send it to yourself.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
