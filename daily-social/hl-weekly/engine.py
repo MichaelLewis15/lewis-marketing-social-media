@@ -27,7 +27,7 @@ opening as v<size>-b.mp4 (and cover<size>-b.jpg, voice-check-b.json).
 """
 import json, os, re, sys, subprocess, tempfile, math, datetime, wave
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.join(HERE, "..", "howie-tools")
@@ -383,7 +383,7 @@ def draw_details(d, x, y, w, F, p, lt, c):
 # Start an unfinished action in the first seconds, cut away right before it lands, deliver the message, pay it off at the end.
 # Use now and then (about 1 in 6 Lewis Marketing videos, never two in a row), not on every video.
 # spec "loop": {"type": "toss" | "domino", "tease": "Wait for it...", "payoff": "Nothing but net."}
-LOOP_TYPES = ("toss", "domino", "phone")
+LOOP_TYPES = ("toss", "domino", "phone", "burst")
 
 
 def _loop_spec(spec):
@@ -392,7 +392,7 @@ def _loop_spec(spec):
     lp = dict(lp) if isinstance(lp, dict) else {"type": str(lp)}
     lp.setdefault("type", "toss"); assert lp["type"] in LOOP_TYPES, f"loop type must be one of {LOOP_TYPES}"
     lp.setdefault("tease", "Wait for it...")
-    lp.setdefault("payoff", {"toss": "Nothing but net.", "domino": "Every last one.", "phone": "Call them back. Today."}[lp["type"]])
+    lp.setdefault("payoff", {"toss": "Nothing but net.", "domino": "Every last one.", "phone": "Call them back. Today.", "burst": None}[lp["type"]])
     return lp
 
 
@@ -477,9 +477,45 @@ def _phone(d, x, y, w, H0, p, lt, cold, lp):
         d.text((sx0 + 34 + ph * 0.08, cy + ph * 0.11), lp.get("missed", "New customer \u00b7 yesterday"), font=S(600, pw * 0.05), fill=SLATE, anchor="lm")
 
 
+BURST = dict(x0=330, x1=750, y0=870, y1=1275, hx=949, hy=1650, hs=2.4)  # 9:16 only: doorway in video px; Howie feet in overlay-page px
+
+
+def _burst(d, p, lt, lp):
+    """trend 'wrapping paper reveal': gift paper taped across a doorway, something pushes, Howie bursts through (Howie is the overlay)"""
+    B = BURST; x0, x1, y0, y1 = B["x0"], B["x1"], B["y0"], B["y1"]; tf = _loop_timing("burst"); cx, cy = (x0 + x1) / 2, (y0 + y1) / 2 + 20
+    d.rectangle((x0 - 26, y0 - 26, x1 + 26, y1), fill=(120, 84, 52)); d.rectangle((x0, y0, x1, y1), fill=(16, 24, 44))
+    d.ellipse((cx - 160, y1 - 60, cx + 160, y1 + 10), fill=(40, 60, 96))  # light spilling in the hallway
+    red, gold = (196, 30, 46), (244, 197, 66)
+    hole = 0 if lt < tf else min(1.0, (lt - tf) / 0.22)
+    sh = (math.sin(lt * 55) * 6 * min(1, lt / 0.6)) if lt < tf else 0
+    paper = Image.new("RGBA", (int(x1 - x0), int(y1 - y0)), red + (255,)); pd = ImageDraw.Draw(paper)
+    for k in range(-8, 14):  # diagonal gold stripes and dots
+        pd.line((k * 60, 0, k * 60 + 420, int(y1 - y0)), fill=gold + (255,), width=10)
+    for i in range(6):
+        for j in range(8): pd.ellipse((i * 72 + 30, j * 52 + 18, i * 72 + 40, j * 52 + 28), fill=(255, 255, 255, 200))
+    if lt < tf:  # bulge: something behind is pushing
+        k = min(1, lt / tf); bx, by = paper.width / 2 + sh, paper.height * 0.62
+        g = Image.new("RGBA", paper.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(g); r = 60 + 90 * k
+        gd.ellipse((bx - r, by - r * 1.2, bx + r, by + r * 1.2), fill=(255, 255, 255, int(70 * k))); g = g.filter(ImageFilter.GaussianBlur(30)); paper.alpha_composite(g)
+    else:  # torn hole with jagged edge
+        m = Image.new("L", paper.size, 255); md = ImageDraw.Draw(m); R = 30 + 165 * ease(hole); pts = []
+        for a in range(0, 360, 12):
+            rr = R * (0.7 + 0.35 * ((a * 37) % 11) / 11); ar = math.radians(a)
+            pts.append((paper.width / 2 + math.cos(ar) * rr * 0.95, paper.height * 0.6 + math.sin(ar) * rr * 1.15))
+        md.polygon(pts, fill=0); paper.putalpha(ImageChops.multiply(paper.split()[-1], m))
+    d._image.alpha_composite(paper, (int(x0 + sh), int(y0))) if hasattr(d, "_image") else None
+    if lt >= tf:  # flying shards
+        q = lt - tf
+        for k in range(10):
+            ang = math.radians(k * 36 + 10); dist = 80 + 520 * q; sx, sy = cx + math.cos(ang) * dist, cy + math.sin(ang) * dist + 300 * q * q
+            if q < 1.0:
+                tri = [(sx, sy), (sx + 34 * math.cos(ang + 1), sy + 34 * math.sin(ang + 1)), (sx + 28 * math.cos(ang - 1.3), sy + 28 * math.sin(ang - 1.3))]
+                d.polygon(tri, fill=(red if k % 2 else gold) + (int(255 * (1 - q)),))
+
+
 def _loop_timing(kind):
     # (seconds of setup shown, freeze point) for the cold open; the payoff resumes from the freeze
-    return {"toss": 1.35, "domino": 0.2 + 4 * 0.2 + 0.13, "phone": 1.9}[kind]
+    return {"toss": 1.35, "domino": 0.2 + 4 * 0.2 + 0.13, "phone": 1.9, "burst": 1.1}[kind]
 
 
 def draw_loop(d, x, y, w, F, p, lt, c):
@@ -494,6 +530,10 @@ def draw_loop(d, x, y, w, F, p, lt, c):
         _toss(d, x, y, w, H0, p, u, drop, sw)
     elif kind == "phone":
         _phone(d, x, y, w, H0, p, lt, cold, lp)
+    elif kind == "burst":
+        _burst(d, p, lt, lp)
+        if lp.get("tease"): pill(d, BURST["x0"] - 26, BURST["y0"] - 120, lp["tease"], O(800, 44), p["hi"], p["onacc"] if p["hi"] != p["onacc"] else NAVY)
+        return H0
     else:
         _domino(d, x, y, w, H0, p, min(lt, tf) if cold else tf + lt * 1.0)
     if cold and (lt > tf - 0.15 or kind == "phone"):
@@ -627,8 +667,8 @@ def build_scenes(spec):
     lp = _loop_spec(spec)
     if lp:  # open loop: cold open before the intro, payoff right before the end card
         tf = _loop_timing(lp["type"])
-        sc.insert(0, dict(kind="cold", draw=draw_loop, dur=round(tf + 0.75, 2), body=False, loop=lp, phase="cold", vo=lp.get("teaseVo")))
-        sc.insert(len(sc) - 1, dict(kind="payoff", draw=draw_loop, dur=2.4, body=False, loop=lp, phase="payoff", vo=lp.get("payoffVo", lp["payoff"])))
+        sc.insert(0, dict(kind="cold", draw=draw_loop, dur=round(tf + (1.9 if lp["type"] == "burst" else 0.75), 2), body=False, loop=lp, phase="cold", vo=lp.get("teaseVo")))
+        if lp.get("payoff"): sc.insert(len(sc) - 1, dict(kind="payoff", draw=draw_loop, dur=2.4, body=False, loop=lp, phase="payoff", vo=lp.get("payoffVo", lp["payoff"])))
     return sc
 
 
@@ -986,8 +1026,14 @@ def howie_frames(sc, total, tmp, page):
     off = sc[0]["dur"] if sc[0].get("kind") == "cold" else 0.0
     PO = [dict(t=0, p="idle"), dict(t=off + 0.9, p="wave"), dict(t=off + 2.6, p="idle")]
     if off: PO = [dict(t=0, p="pointR", a=100), dict(t=off - 0.05, p="idle")] + PO[1:]
-    T["BU"] = [dict(b, t=b["t"] + off) for b in T["BU"]]
     MV = [dict(t=0, x=200, y=1590, s=1.25), dict(t=0.3, x=200, y=1590, s=1.25, d=0.5, h=60)]  # Howie on screen from the first frame
+    lp0 = sc[0].get("loop") if off else None
+    if lp0 and lp0["type"] == "burst":  # hidden behind the paper, bursts through toward the camera, then hops to his usual spot
+        B = BURST; tf = _loop_timing("burst")
+        MV = [dict(t=0, x=B["hx"], y=B["hy"] - 120, s=0.01), dict(t=tf - 0.02, x=B["hx"], y=B["hy"] - 120, s=0.01),
+              dict(t=tf, x=B["hx"], y=B["hy"], s=B["hs"], d=0.35, h=90), dict(t=off - 0.1, x=200, y=1590, s=1.25, d=0.5, h=120)]
+        PO = [dict(t=0, p="idle"), dict(t=tf + 0.05, p="wave"), dict(t=off - 0.1, p="idle")] + PO[3:]
+    T["BU"] = [dict(b, t=b["t"] + off) for b in T["BU"]]
     for k, s in enumerate(sc):
         if not s["body"]: continue
         t0 = float(starts[k]); PO += [dict(t=t0 + 0.5, p="pointR", a=100), dict(t=t0 + 2.4, p="idle")]
