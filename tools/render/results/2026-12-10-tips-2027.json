@@ -2,7 +2,7 @@
  "spec": "daily-social/video-specs/2026-12-10-tips-2027.json",
  "out": "daily/video/2026-12-10-tips-2027",
  "ok": true,
- "at": "2026-12-06T18:11:42.920668Z",
+ "at": "2026-12-06T18:20:23.420046Z",
  "seconds": 35.1,
  "qc": {
   "ok": true,
@@ -14,24 +14,12 @@
   "cover916.jpg": "c10d1e4e8a",
   "gbp.png": "208a108ca3",
   "qc.json": "71ed98afbe",
-  "v169.mp4": "85456a8ff0",
-  "v916.mp4": "f983058a10",
-  "voice-check.json": "83a7d41e74"
+  "v169.mp4": "37333f7208",
+  "v916.mp4": "2663d47ef6",
+  "voice-check.json": "54996cd5fe"
  },
  "voiceCheck": {
-  "ok": false,
-  "flagged": [
-   {
-    "scene": 5,
-    "text": "Let AI write the first draft. Not the final say.",
-    "spoken": "Let A.I. write the first draft. Not the final say.",
-    "heard": "Let me I rate the first draft. Not the final say.",
-    "match": 0.892,
-    "ok": false,
-    "diffs": [
-     "ai write -> me i rate"
-    ]
-   }
-  ]
+  "ok": true,
+  "flagged": []
  }
 }

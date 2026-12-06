@@ -41,14 +41,12 @@
  },
  {
   "scene": 5,
-  "text": "Let AI write the first draft. Not the final say.",
-  "spoken": "Let A.I. write the first draft. Not the final say.",
-  "heard": "Let me I rate the first draft. Not the final say.",
-  "match": 0.892,
-  "ok": false,
-  "diffs": [
-   "ai write -> me i rate"
-  ]
+  "text": "Let A.I. write your first draft. Not the final say.",
+  "spoken": "Let A.I. write your first draft. Not the final say.",
+  "heard": "Let AI write your first draft. Not the final say.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
  },
  {
   "scene": 6,
