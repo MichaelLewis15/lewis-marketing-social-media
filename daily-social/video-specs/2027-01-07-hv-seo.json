@@ -1,0 +1,44 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "light",
+ "music": 3,
+ "eyebrow": "SEO, EXPLAINED SIMPLY",
+ "head1": "SEO explained",
+ "head2": "to my grandpa",
+ "week": "No jargon. Promise.",
+ "items": [
+  {
+   "title": "Google is the librarian",
+   "why": "It decides which book to hand people.",
+   "short": "Librarian"
+  },
+  {
+   "title": "Your website is the book",
+   "why": "Clear title, clear chapters, easy to read.",
+   "short": "Book"
+  },
+  {
+   "title": "Reviews are word of mouth",
+   "why": "The librarian listens to what neighbors say.",
+   "short": "Word of mouth"
+  },
+  {
+   "title": "Fresh content keeps it current",
+   "why": "Old books get pushed to the back shelf.",
+   "short": "Fresh"
+  }
+ ],
+ "cta": "Send this to someone who asked what SEO is.",
+ "cta2": "Now they get it.",
+ "button": "",
+ "out": "daily/video/2027-01-07-hv-seo",
+ "idea": "seo",
+ "itemWord": "ANALOGY"
+}

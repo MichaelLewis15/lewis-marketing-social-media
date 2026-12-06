@@ -1,0 +1,40 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "cards",
+ "music": 0,
+ "eyebrow": "STEAL THIS PROMPT",
+ "head1": "Steal Howie's prompt",
+ "head2": "for next week's posts",
+ "week": "Copy, paste, post",
+ "items": [
+  {
+   "title": "Copy this prompt",
+   "why": "Write 5 social post ideas for my (business) in (town) for the week before Christmas. Useful, not salesy.",
+   "short": "Copy",
+   "vo": "Copy this prompt. Write five social post ideas for my business, in my town, for the week before Christmas. Useful, not salesy."
+  },
+  {
+   "title": "Fill in the blanks",
+   "why": "Your business type and your town.",
+   "short": "Fill in"
+  },
+  {
+   "title": "Pick one and add your own photo",
+   "why": "Real photos beat stock photos.",
+   "short": "Post it"
+  }
+ ],
+ "cta": "Save this for Monday.",
+ "cta2": "Full prompt in the caption.",
+ "button": "",
+ "out": "daily/video/2026-12-19-hv-prompt",
+ "idea": "prompt",
+ "itemWord": "STEP"
+}

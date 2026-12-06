@@ -1,0 +1,39 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "beforeafter",
+ "style": "bold",
+ "music": 1,
+ "eyebrow": "60-SECOND GLOW-UP",
+ "head1": "Google listing glow-up",
+ "head2": "in 60 seconds",
+ "week": "Save this checklist",
+ "before": {
+  "title": "Before",
+  "points": [
+   "No new photos in years",
+   "Hours still say summer",
+   "Reviews with no replies",
+   "No business description"
+  ]
+ },
+ "after": {
+  "title": "After",
+  "points": [
+   "Fresh photos of real work",
+   "Holiday hours set",
+   "Every review answered",
+   "A description that says what and where"
+  ]
+ },
+ "cta": "Save this for your listing.",
+ "cta2": "Do one fix today.",
+ "button": "",
+ "out": "daily/video/2026-12-29-hv-glowup",
+ "idea": "glowup"
+}

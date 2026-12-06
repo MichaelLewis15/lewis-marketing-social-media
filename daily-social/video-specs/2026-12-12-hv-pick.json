@@ -1,0 +1,44 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "light",
+ "music": 1,
+ "eyebrow": "PICK ONE",
+ "head1": "Pick one.",
+ "head2": "Howie already did.",
+ "week": "Agree or disagree?",
+ "items": [
+  {
+   "title": "Fast website or pretty website?",
+   "why": "Howie picks fast. A slow page loses people before they see the pretty part.",
+   "short": "Fast"
+  },
+  {
+   "title": "50 Google reviews or 500 new followers?",
+   "why": "Howie picks reviews. They show up right when people are ready to buy.",
+   "short": "Reviews"
+  },
+  {
+   "title": "Reply in 5 minutes or a perfect reply tomorrow?",
+   "why": "Howie picks 5 minutes. Fast and friendly beats perfect and late.",
+   "short": "5 minutes"
+  },
+  {
+   "title": "One great post a week or seven rushed ones?",
+   "why": "Howie picks one great post. Quality keeps people watching.",
+   "short": "One great post"
+  }
+ ],
+ "cta": "Which pick would you flip?",
+ "cta2": "Tell Howie in the comments.",
+ "button": "",
+ "out": "daily/video/2026-12-12-hv-pick",
+ "idea": "pick",
+ "itemWord": "PICK"
+}

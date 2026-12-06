@@ -1,0 +1,44 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "holiday",
+ "music": 3,
+ "eyebrow": "BUSINESS HOROSCOPE",
+ "head1": "Your business horoscope",
+ "head2": "for Christmas week",
+ "week": "Find your sign",
+ "items": [
+  {
+   "title": "Fire signs: Aries, Leo, Sagittarius",
+   "why": "A past customer is about to search for you. Check your hours.",
+   "short": "Fire"
+  },
+  {
+   "title": "Earth signs: Taurus, Virgo, Capricorn",
+   "why": "The stars say: ask your best customer for a Google review.",
+   "short": "Earth"
+  },
+  {
+   "title": "Air signs: Gemini, Libra, Aquarius",
+   "why": "Someone just sent you a DM. Answer before the eggnog.",
+   "short": "Air"
+  },
+  {
+   "title": "Water signs: Cancer, Scorpio, Pisces",
+   "why": "Plan one January post today. Future you says thanks.",
+   "short": "Water"
+  }
+ ],
+ "cta": "What's your sign?",
+ "cta2": "Tag a business owner with theirs.",
+ "button": "",
+ "out": "daily/video/2026-12-21-hv-horoscope",
+ "idea": "horoscope",
+ "itemWord": "SIGN"
+}

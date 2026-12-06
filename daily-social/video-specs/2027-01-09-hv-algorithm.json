@@ -1,0 +1,39 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "bold",
+ "music": 2,
+ "eyebrow": "HOWIE VS. THE ALGORITHM",
+ "head1": "Howie vs. the algorithm",
+ "head2": "Levels 1 to 3",
+ "week": "Beat every level",
+ "items": [
+  {
+   "title": "Level 1: Hook in 2 seconds",
+   "why": "Say the point first. Long intros lose people.",
+   "short": "Hook"
+  },
+  {
+   "title": "Level 2: Reply to every comment",
+   "why": "Conversations keep a post going.",
+   "short": "Reply"
+  },
+  {
+   "title": "Level 3: Post on a schedule",
+   "why": "Steady beats random bursts.",
+   "short": "Schedule"
+  }
+ ],
+ "cta": "Want level 4?",
+ "cta2": "Comment LEVEL UP.",
+ "button": "",
+ "out": "daily/video/2027-01-09-hv-algorithm",
+ "idea": "algorithm",
+ "itemWord": "LEVEL"
+}

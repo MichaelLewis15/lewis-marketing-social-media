@@ -1,0 +1,44 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "bold",
+ "music": 2,
+ "eyebrow": "SEND THIS",
+ "head1": "Send this to someone",
+ "head2": "who still...",
+ "week": "You know who.",
+ "items": [
+  {
+   "title": "Answers DMs three days later",
+   "why": "Set up an instant auto-reply today.",
+   "short": "Slow DMs"
+  },
+  {
+   "title": "Has summer hours on Google",
+   "why": "Update them before the holidays.",
+   "short": "Old hours"
+  },
+  {
+   "title": "Calls Facebook their website",
+   "why": "You don't own Facebook. You own your website.",
+   "short": "No website"
+  },
+  {
+   "title": "Has no idea where leads come from",
+   "why": "Track every call and form in one CRM.",
+   "short": "No tracking"
+  }
+ ],
+ "cta": "Tag them. We won't tell.",
+ "cta2": "Or send it to yourself.",
+ "button": "",
+ "out": "daily/video/2026-12-15-hv-send",
+ "idea": "send",
+ "itemWord": "HABIT"
+}

@@ -1,0 +1,61 @@
+{
+ "format": "spot",
+ "style": "navy",
+ "music": 2,
+ "eyebrow": "SPOT THE MISTAKE",
+ "head1": "Spot 3 mistakes",
+ "head2": "on this homepage",
+ "week": "You get 3 seconds",
+ "mock": {
+  "brand": "Sunny Side Bakery",
+  "url": "sunnysidebakery.example",
+  "label": "Fictional business, real mistakes",
+  "headline": "Welcome to our website!",
+  "sub": "We are a family owned business that has been serving the community for many years.",
+  "button": "Click here",
+  "nav": [
+   "Home",
+   "About",
+   "Services",
+   "Blog"
+  ],
+  "phone": ""
+ },
+ "items": [
+  {
+   "title": "A headline that says nothing",
+   "why": "Say what you sell and where: Custom cakes in Orange City.",
+   "box": "headline",
+   "vo": "Mistake one. A headline that says *nothing*. Say what you sell, and where."
+  },
+  {
+   "title": "No phone number up top",
+   "why": "Put it where thumbs can tap it.",
+   "box": "phone",
+   "vo": "Mistake two. No phone number up top. Put it where *thumbs* can tap it."
+  },
+  {
+   "title": "A button that says Click here",
+   "why": "Tell them what happens: Order a cake.",
+   "box": "button",
+   "vo": "Mistake three. A button that says, click here. Tell them what *happens* instead."
+  }
+ ],
+ "cta": "How many did you catch?",
+ "cta2": "Comment 0, 1, 2 or 3.",
+ "vo": {
+  "intro": "Spot three mistakes on this homepage. You get three seconds.",
+  "outro": "How many did you catch? Comment zero, one, two, or three."
+ },
+ "lookVo": "Three. Two. One.",
+ "button": "",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "out": "daily/video/2026-12-08-hv-spot",
+ "pace": 0.85,
+ "series": "howie-viral",
+ "idea": "spot"
+}

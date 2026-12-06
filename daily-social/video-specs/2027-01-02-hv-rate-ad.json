@@ -1,0 +1,37 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "beforeafter",
+ "style": "cards",
+ "music": 3,
+ "eyebrow": "RATE THIS AD",
+ "head1": "Rate this ad",
+ "head2": "from 1 to 10",
+ "week": "A made-up ad, a real lesson",
+ "before": {
+  "title": "\u201cBest service in town! Call now!\u201d",
+  "points": [
+   "Every business says best",
+   "No offer",
+   "No reason to call today"
+  ]
+ },
+ "after": {
+  "title": "\u201cFurnace tune-up, this week only\u201d",
+  "points": [
+   "Names the service",
+   "A clear offer",
+   "A reason to act now"
+  ]
+ },
+ "cta": "What would you rate the first one?",
+ "cta2": "Comment 1 to 10.",
+ "button": "",
+ "out": "daily/video/2027-01-02-hv-rate-ad",
+ "idea": "rate-ad"
+}

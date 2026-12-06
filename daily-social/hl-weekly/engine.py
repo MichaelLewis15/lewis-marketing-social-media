@@ -472,6 +472,73 @@ def draw_loop(d, x, y, w, F, p, lt, c):
     return H0 + F.title.size * 1.6
 
 
+# ------------------------------------------------------------------ spot the mistake (Howie engagement series, Dec 6, 2026)
+# spec "mock": {"brand", "url", "headline", "sub", "button", "nav": [...], "phone": "" (empty = missing)}; items[{title, why, box}]
+# box: "headline" | "button" | "phone" | "hero" | "nav". The business is always made up and labelled "Fictional business".
+RED = (232, 64, 64)
+
+
+def _mock(d, x, y, mw, mh, p, sp, hl=None, k=0, a=1.0):
+    m = sp.get("mock", {}); u = mh / 100.0
+    d.rounded_rectangle((x, y, x + mw, y + mh), radius=int(3 * u), fill=WHITE, outline=(200, 210, 222), width=max(2, int(.4 * u)))
+    d.rounded_rectangle((x, y, x + mw, y + 9 * u), radius=int(3 * u), fill=(226, 232, 240)); d.rectangle((x, y + 5 * u, x + mw, y + 9 * u), fill=(226, 232, 240))
+    for j, col in enumerate(((255, 95, 87), (254, 188, 46), (40, 200, 64))): d.ellipse((x + (3 + j * 3.2) * u, y + 3.2 * u, x + (5.4 + j * 3.2) * u, y + 5.6 * u), fill=col)
+    d.rounded_rectangle((x + 14 * u, y + 2.2 * u, x + mw - 6 * u, y + 6.8 * u), radius=int(2 * u), fill=WHITE)
+    d.text((x + 16 * u, y + 4.5 * u), m.get("url", "example.com"), font=S(400, 3.2 * u), fill=SLATE, anchor="lm")
+    ny = y + 15 * u; R = {}
+    d.text((x + 4 * u, ny), m.get("brand", "Sunny Side Bakery"), font=O(800, 5 * u), fill=NAVY, anchor="lm")
+    nx = x + mw * 0.42
+    for t in m.get("nav", ["Home", "About", "Menu"]): d.text((nx, ny), t, font=S(600, 3.4 * u), fill=SLATE, anchor="lm"); nx += d.textlength(t, font=S(600, 3.4 * u)) + 3.5 * u
+    R["nav"] = (x + mw * 0.40, ny - 4 * u, nx, ny + 4 * u)
+    px0 = x + mw - 26 * u
+    if m.get("phone"): d.text((x + mw - 4 * u, ny), m["phone"], font=O(800, 3.6 * u), fill=BLUE, anchor="rm")
+    R["phone"] = (px0, ny - 4.5 * u, x + mw - 2.5 * u, ny + 4.5 * u)
+    hx0, hy0, hx1, hy1 = x + mw * 0.56, y + 24 * u, x + mw - 4 * u, y + mh - 6 * u  # hero photo placeholder
+    d.rounded_rectangle((hx0, hy0, hx1, hy1), radius=int(2 * u), fill=(205, 196, 180))
+    for j in range(5): d.ellipse((hx0 + (6 + j * 9) * u, hy0 + (20 + (j % 2) * 9) * u, hx0 + (16 + j * 9) * u, hy0 + (30 + (j % 2) * 9) * u), fill=(226, 208, 170))
+    if m.get("blurry"): d.text(((hx0 + hx1) / 2, (hy0 + hy1) / 2), "blurry photo", font=S(600, 3 * u), fill=(150, 140, 120), anchor="mm")
+    R["hero"] = (hx0 - 1.5 * u, hy0 - 1.5 * u, hx1 + 1.5 * u, hy1 + 1.5 * u)
+    ty = y + 27 * u; tw = mw * 0.46
+    hf = O(800, 6.2 * u); lines = wrap(d, m.get("headline", "Welcome to our website!"), hf, tw)[:3]
+    for ln in lines: d.text((x + 4 * u, ty), ln, font=hf, fill=NAVY); ty += 7 * u
+    R["headline"] = (x + 2.5 * u, y + 25.5 * u, x + 4 * u + tw, ty + 1 * u)
+    ty += 2 * u
+    for ln in wrap(d, m.get("sub", ""), S(400, 3.3 * u), tw)[:3]: d.text((x + 4 * u, ty), ln, font=S(400, 3.3 * u), fill=SLATE); ty += 4.6 * u
+    ty += 3 * u; bf = O(800, 3.8 * u); bw = d.textlength(m.get("button", "Click here"), font=bf) + 8 * u
+    d.rounded_rectangle((x + 4 * u, ty, x + 4 * u + bw, ty + 9 * u), radius=int(4.5 * u), fill=(170, 178, 190) if m.get("greybutton") else BLUE)
+    d.text((x + 4 * u + bw / 2, ty + 4.5 * u), m.get("button", "Click here"), font=bf, fill=WHITE, anchor="mm")
+    R["button"] = (x + 2 * u, ty - 2 * u, x + 6 * u + bw, ty + 11 * u)
+    if hl and a > 0:
+        bx = R[hl]; pad = 1.5 * u; col = RED
+        d.rounded_rectangle((bx[0] - pad, bx[1] - pad, bx[2] + pad, bx[3] + pad), radius=int(2 * u), outline=col + (int(255 * a),), width=max(4, int(1.1 * u)))
+        cx, cy, r = bx[2] + pad, bx[1] - pad, 4 * u
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=col); d.text((cx, cy), str(k), font=O(800, 4.6 * u), fill=WHITE, anchor="mm")
+    return R
+
+
+def _mock_size(w, F):
+    mh = min(w * 0.6, 520.0 if w > 1000 else 430.0); return mh / 0.6, mh  # same size in every scene, so the page never jumps
+
+
+def draw_spot_look(d, x, y, w, F, p, lt, c):
+    sp = c["spec"]; mw, mh = _mock_size(w, F); y0 = y
+    _mock(d, x, y, mw, mh, p, sp); y += mh + 22 * F.s
+    d.text((x, y), sp.get("mock", {}).get("label", "Fictional business"), font=F.pill, fill=p["ink2"]); y += F.pill.size * 1.6
+    secs = max(1, 3 - int(max(0, lt - 0.6)))
+    msg = f"Find 3 mistakes  ·  {secs}" if lt < 3.6 else "Time's up."
+    _, h = pill(d, x, y, msg, O(800, F.small.size * 1.3), p["hi"], p["onacc"] if p["hi"] != p["onacc"] else NAVY)
+    return y + h - y0
+
+
+def draw_spot(d, x, y, w, F, p, lt, c):
+    sp = c["spec"]; it = c["item"]; mw, mh = _mock_size(w, F); y0 = y
+    _mock(d, x, y, mw, mh, p, sp, hl=it.get("box"), k=c["i"] + 1, a=ease((lt - 0.3) / 0.35)); y += mh + 24 * F.s
+    for ln in wrap(d, f"{c['i'] + 1}. {it['title']}", F.title, w)[:2]: d.text((x, y), ln, font=F.title, fill=p["ink"]); y += F.title.size * 1.1
+    y += 8 * F.s
+    for ln in wrap(d, it.get("why", ""), F.why, w)[:2]: d.text((x, y), ln, font=F.why, fill=p["ink2"]); y += F.why.size * 1.35
+    return y - y0
+
+
 def _nice_date(s):
     if not s: return None
     try: return datetime.date.fromisoformat(s).strftime("%A, %B %-d, %Y")
@@ -487,6 +554,9 @@ def build_scenes(spec):
         sc.append(dict(kind="body", draw=draw, dur=dur, body=True, item=item, **k))
     if fmt == "list":
         for it in spec["items"]: add(draw_item, 4.6, it, tag=it.get("tag"), vo=it.get("vo") or f"{it['title']}. {it.get('why', '')}", word=spec.get("itemWord"))
+    elif fmt == "spot":
+        sc.append(dict(kind="look", draw=draw_spot_look, dur=4.4, body=False, vo=spec.get("lookVo", "You've got three seconds. Find three mistakes.")))
+        for it in spec["items"]: add(draw_spot, 4.8, it, vo=it.get("vo") or f"{it['title']}. {it.get('why', '')}")
     elif fmt == "myth":
         for it in spec["items"]: add(draw_myth, 6.0, it, vo=it.get("vo") or f"Myth: {it['myth']} Fact: {it['fact']}", word="MYTH")
     elif fmt == "beforeafter":
@@ -539,6 +609,7 @@ def defaults(spec):
         "stat": dict(eyebrow="BY THE NUMBERS", head1="Numbers worth", head2="knowing"),
         "results": dict(eyebrow="RESULTS", head1="What our clients", head2=f"saw in {spec.get('month', 'a month')}", sub2="Combined across Lewis Marketing clients."),
         "review": dict(eyebrow="CLIENT LOVE", head1="Don't take", head2="our word for it"),
+        "spot": dict(eyebrow="SPOT THE MISTAKE", head1="Spot 3 mistakes", head2="on this homepage"),
         "countdown": dict(eyebrow="COUNTDOWN", head1=spec.get("event", {}).get("name", ""), head2="is almost here"),
     }.get(fmt, {})
     if fmt == "podcast":
@@ -923,7 +994,7 @@ def envelope(path, n):
 # ------------------------------------------------------------------ GBP graphic (1200x900)
 def summary_lines(spec, sc):
     fmt = spec.get("format", "list")
-    if fmt == "list": return [it["title"] for it in spec["items"]]
+    if fmt in ("list", "spot"): return [it["title"] for it in spec["items"]]
     if fmt == "myth": return ["Myth: " + spec["items"][0]["myth"], "Fact: " + spec["items"][0]["fact"]]
     if fmt == "beforeafter": return spec["after"].get("points", [])[:4]
     if fmt in ("stat", "results"): return [f"{s['value']}  {s['label']}" for s in spec["stats"]]

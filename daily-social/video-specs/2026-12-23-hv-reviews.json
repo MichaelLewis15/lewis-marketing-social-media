@@ -1,0 +1,42 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "navy",
+ "music": 1,
+ "eyebrow": "FAKE 1-STAR REVIEWS",
+ "head1": "Howie reads his",
+ "head2": "1-star reviews",
+ "week": "Fake reviews. Real lessons.",
+ "items": [
+  {
+   "title": "\u201cToo helpful. Answered my call at 2 AM.\u201d",
+   "why": "Lesson: reply anyway. Thank them and keep it short.",
+   "short": "Too helpful",
+   "vo": "One star. Too helpful. Answered my call at two A.M. The lesson: reply anyway. Thank them, and keep it short."
+  },
+  {
+   "title": "\u201cNever takes a day off. Suspicious.\u201d",
+   "why": "Lesson: reply within a day or two.",
+   "short": "Suspicious",
+   "vo": "One star. Never takes a day off. Suspicious. The lesson: reply within a day or two."
+  },
+  {
+   "title": "\u201cSmiled the whole time. Unsettling.\u201d",
+   "why": "Lesson: never argue in public. Offer to talk offline.",
+   "short": "Unsettling",
+   "vo": "One star. Smiled the whole time. Unsettling. The lesson: never argue in public. Offer to talk offline."
+  }
+ ],
+ "cta": "Write Howie's reply in the comments.",
+ "cta2": "We'll read every one.",
+ "button": "",
+ "out": "daily/video/2026-12-23-hv-reviews",
+ "idea": "reviews",
+ "itemWord": "REVIEW"
+}

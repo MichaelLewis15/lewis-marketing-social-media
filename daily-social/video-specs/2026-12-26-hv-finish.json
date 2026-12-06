@@ -1,0 +1,44 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "light",
+ "music": 2,
+ "eyebrow": "FINISH THE SENTENCE",
+ "head1": "Finish the sentence:",
+ "head2": "The fastest way to lose a lead is...",
+ "week": "Guess before Howie does",
+ "items": [
+  {
+   "title": "Not this: a bad logo",
+   "why": "Nobody leaves over a logo.",
+   "short": "Bad logo"
+  },
+  {
+   "title": "Not this: no TikTok",
+   "why": "Close, but no.",
+   "short": "No TikTok"
+  },
+  {
+   "title": "It's this: never calling back",
+   "why": "Every missed call is a customer who may call someone else next.",
+   "short": "No callback"
+  }
+ ],
+ "cta": "What would you have said?",
+ "cta2": "Comment your answer.",
+ "button": "",
+ "out": "daily/video/2026-12-26-hv-finish",
+ "idea": "finish",
+ "loop": {
+  "type": "domino",
+  "tease": "Wait for it...",
+  "payoff": "Don't let leads fall."
+ },
+ "itemWord": "GUESS"
+}

@@ -1,0 +1,44 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "navy",
+ "music": 1,
+ "eyebrow": "GUESS THE BUSINESS",
+ "head1": "Guess the business",
+ "head2": "from its Google listing",
+ "week": "3 clues. No peeking.",
+ "items": [
+  {
+   "title": "Opens at 6 AM, closed Sundays",
+   "why": "Earlier than most of town.",
+   "short": "6 AM"
+  },
+  {
+   "title": "Photos of vans and ladders",
+   "why": "Lots of before and after shots.",
+   "short": "Vans"
+  },
+  {
+   "title": "Reviews say: fixed the leak fast",
+   "why": "Five stars, every one.",
+   "short": "The leak"
+  },
+  {
+   "title": "It's a plumber",
+   "why": "Your listing tells your story before you say a word.",
+   "short": "Plumber"
+  }
+ ],
+ "cta": "How many clues did you need?",
+ "cta2": "Comment 1, 2 or 3.",
+ "button": "",
+ "out": "daily/video/2027-01-05-hv-guess",
+ "idea": "guess",
+ "itemWord": "CLUE"
+}
