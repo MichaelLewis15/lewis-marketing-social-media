@@ -1,6 +1,7 @@
 [
+ null,
  {
-  "scene": 0,
+  "scene": 1,
   "text": "4 things we'd tell every business owner. ",
   "spoken": "4 things we'd tell every business owner.",
   "heard": "for things we tell every business owner.",
@@ -12,7 +13,7 @@
   ]
  },
  {
-  "scene": 1,
+  "scene": 2,
   "text": "Fix the foundation before you buy ads. Website, Google profile, follow-up.",
   "spoken": "Fix the foundation before you buy ads. Website, Google profile, follow-up.",
   "heard": "Fix the foundation before you buy ads. Website Google profile follow -up.",
@@ -21,7 +22,7 @@
   "diffs": []
  },
  {
-  "scene": 2,
+  "scene": 3,
   "text": "Answer leads in minutes, not days. Speed wins the job.",
   "spoken": "Answer leads in minutes, not days. Speed wins the job.",
   "heard": "Answer leads in minutes, not days. Speed wins the job.",
@@ -30,7 +31,7 @@
   "diffs": []
  },
  {
-  "scene": 3,
+  "scene": 4,
   "text": "Own your audience. Build that email list.",
   "spoken": "Own your audience. Build that email list.",
   "heard": "own your audience. Build that email list.",
@@ -39,18 +40,27 @@
   "diffs": []
  },
  {
-  "scene": 4,
+  "scene": 5,
   "text": "Let AI write the first draft. Not the final say.",
   "spoken": "Let A.I. write the first draft. Not the final say.",
-  "heard": "Let EI rate the first draft. Not the final say.",
-  "match": 0.904,
-  "ok": true,
+  "heard": "Let me I rate the first draft. Not the final say.",
+  "match": 0.892,
+  "ok": false,
   "diffs": [
-   "ai write -> ei rate"
+   "ai write -> me i rate"
   ]
  },
  {
-  "scene": 5,
+  "scene": 6,
+  "text": "Nothing but net.",
+  "spoken": "Nothing but net.",
+  "heard": "Nothing but net.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 7,
   "text": "What would you add as number 5? Tell us in the comments. Book a call at lewismarketingoc.com.",
   "spoken": "What would you add as number 5? Tell us in the comments. Book a call at Lewis Marketing O.C. dot com.",
   "heard": "What would you add as number five? Tell us in the comments. Book a call at LewisMarketingOC .com.",
