@@ -1,0 +1,47 @@
+[
+ {
+  "scene": 0,
+  "text": "My phone sounded weird this morning.",
+  "spoken": "My phone sounded weird this morning.",
+  "heard": "My phone sounded weird this morning.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "It was a new customer. And I let it ring.",
+  "spoken": "It was a new customer. And I let it ring.",
+  "heard": "It was a new customer, and I let it ring.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Businesses that respond to a lead within an hour are nearly seven times as likely to qualify it. That's from Harvard Business Review.",
+  "spoken": "Businesses that respond to a lead within an hour are nearly seven times as likely to qualify it. That's from Harvard Business Review.",
+  "heard": "Businesses that respond to a lead within an hour are nearly seven times as likely to qualify it. That's from Harvard Business Review.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "So call them back. Today.",
+  "spoken": "So call them back. Today.",
+  "heard": "So call them back. Today.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "How fast do you call new leads back? Be honest. Comment your time.",
+  "spoken": "How fast do you call new leads back? Be honest. Comment your time.",
+  "heard": "How fast do you call new leads back? Be honest. Comment your time.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
