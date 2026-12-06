@@ -2,7 +2,7 @@
  "spec": "daily-social/video-specs/2026-12-17-hv-weird-sound.json",
  "out": "daily/video/2026-12-17-hv-weird-sound",
  "ok": true,
- "at": "2026-12-06T22:47:31.446415Z",
+ "at": "2026-12-06T23:03:57.226118Z",
  "seconds": 22.5,
  "qc": {
   "ok": true,
@@ -10,12 +10,12 @@
   "warnings": []
  },
  "files": {
-  "cover169.jpg": "bf7576f239",
-  "cover916.jpg": "43cb95f086",
+  "cover169.jpg": "59b6b90352",
+  "cover916.jpg": "b34533d1bf",
   "gbp.png": "a6a9de2c1e",
   "qc.json": "71ed98afbe",
-  "v169.mp4": "34ca85e1f8",
-  "v916.mp4": "a9b0b6c2d6",
+  "v169.mp4": "fa54ff669a",
+  "v916.mp4": "518937fa15",
   "voice-check.json": "dac33ff649"
  },
  "voiceCheck": {
