@@ -32,5 +32,10 @@
   "169"
  ],
  "out": "daily/video/2026-12-10-tips-2027",
- "note": "New look (Nov 15 video refresh), re-rendered with the fuller 9:16 layout"
+ "note": "New look (Nov 15 video refresh), re-rendered with the fuller 9:16 layout. Dec 6: first open-loop video (cold-open toss, payoff before the end card).",
+ "loop": {
+  "type": "toss",
+  "tease": "Wait for it...",
+  "payoff": "Nothing but net."
+ }
 }

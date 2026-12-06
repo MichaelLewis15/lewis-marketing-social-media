@@ -99,6 +99,9 @@ One extra post at 1:00 PM Central on the 1st of each month celebrating the PREVI
 - **Graphics:** `python3 daily-social/engine/render_recap.py daily-social/extras/<date>-recap.json` writes daily/x/<id>/s1.png and gbp.png (3D Howie cheering). **Videos:** `daily-social/video-specs/<YYYY-MM>-recap.json`, format "results", sizes ["916","169"], voice on, rendered by the Render videos Action.
 - Hook first, a short dash list of the month's numbers, one line of thanks giving clients the credit, a soft CTA (link in the first comment on Facebook and LinkedIn). Never copy wording from another scheduled post or last month's recap.
 
+## Open loop hook, now and then (Michael's request, Dec 6, 2026)
+About 1 in 6 engine videos gets `"loop"` (cold-open toss or domino, payoff at the end). Never two in a row; skip it on HighLevel Weekly, Client Results, podcast clips and scam alerts. Details in hl-weekly/VIDEO-ENGINE.md.
+
 ## Quality check before anything posts
 Michael's request (Nov 14, 2026). Before scheduling any post, run `python3 tools/qc.py copy posts.json` (a list of {platform, text, firstComment}) and `python3 tools/qc.py image <file>` / `video <file>` on media made outside the render Action (the Action already checks its own renders: `qc` in `tools/render/results/`). Errors block scheduling: emojis in copy, "Piper Financial Group" shortened, the podcast named anything but "The Marketing Lens", over a platform's length limit, more than 5 Instagram hashtags, leftover placeholders, wrong video size or codec, too quiet or loud, opening on black. Warnings (a stat without a link, detail in a 9:16 safe zone, a long first line) get a look and a fix when real.
 

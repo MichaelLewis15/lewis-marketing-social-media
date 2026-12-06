@@ -379,6 +379,99 @@ def draw_details(d, x, y, w, F, p, lt, c):
     return y - y0
 
 
+# ------------------------------------------------------------------ open loop ("open danger loop" hook, Michael's request Dec 6, 2026)
+# Start an unfinished action in the first seconds, cut away right before it lands, deliver the message, pay it off at the end.
+# Use now and then (about 1 in 6 Lewis Marketing videos, never two in a row), not on every video.
+# spec "loop": {"type": "toss" | "domino", "tease": "Wait for it...", "payoff": "Nothing but net."}
+LOOP_TYPES = ("toss", "domino")
+
+
+def _loop_spec(spec):
+    lp = spec.get("loop")
+    if not lp: return None
+    lp = dict(lp) if isinstance(lp, dict) else {"type": str(lp)}
+    lp.setdefault("type", "toss"); assert lp["type"] in LOOP_TYPES, f"loop type must be one of {LOOP_TYPES}"
+    lp.setdefault("tease", "Wait for it...")
+    lp.setdefault("payoff", {"toss": "Nothing but net.", "domino": "Every last one."}[lp["type"]])
+    return lp
+
+
+def _bez(p0, p1, p2, u):
+    return ((1 - u) ** 2 * p0[0] + 2 * (1 - u) * u * p1[0] + u * u * p2[0], (1 - u) ** 2 * p0[1] + 2 * (1 - u) * u * p1[1] + u * u * p2[1])
+
+
+def _ball(d, cx, cy, r, ang, col, seam):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=col)
+    for a in (ang, ang + math.pi / 2):
+        dx, dy = math.cos(a) * r, math.sin(a) * r; d.line((cx - dx, cy - dy, cx + dx, cy + dy), fill=seam, width=max(2, int(r * 0.09)))
+    d.arc((cx - r * 1.6, cy - r * 0.55, cx - r * 0.1, cy + r * 0.55), -60, 60, fill=seam, width=max(2, int(r * 0.08)))
+
+
+def _toss(d, x, y, w, H0, p, u, drop, swish):
+    """u: 0..1 along the arc to the rim; drop: 0..1 through the net after the rim"""
+    rx, ry, rw = x + w * 0.74, y + H0 * 0.34, w * 0.105
+    bb = (rx + rw + 18, y + H0 * 0.02, rx + rw + 30, y + H0 * 0.52)  # backboard post, stays left of the 9:16 button column
+    d.rounded_rectangle((rx - rw * 0.2, y, rx + rw * 1.55, y + H0 * 0.30), radius=10, outline=p["ink"], width=6)
+    d.rectangle((rx + rw * 0.35, y + H0 * 0.12, rx + rw * 1.0, y + H0 * 0.27), outline=p["ink"], width=4)
+    r = H0 * 0.085; p0 = (x + w * 0.10, y + H0 * 0.92); p1 = (x + w * 0.42, y - H0 * 0.55); p2 = (rx, ry - r * 0.6)
+    # net (shakes on the swish)
+    sh = math.sin(swish * 30) * (1 - swish) * 10 if 0 < swish < 1 else 0
+    for k in range(5):
+        a = -rw + k * rw / 2; d.line((rx + a, ry, rx + a * 0.6 + sh, ry + H0 * 0.22), fill=p["ink2"], width=3)
+    for k in range(1, 3):
+        yy = ry + H0 * 0.22 * k / 3; d.line((rx - rw * (1 - 0.13 * k) + sh, yy, rx + rw * (1 - 0.13 * k) + sh, yy), fill=p["ink2"], width=3)
+    if u < 1 or drop < 0.5:  # ball behind the front of the rim once it drops in
+        cx, cy = _bez(p0, p1, p2, min(u, 1)); cy += drop * H0 * 0.32
+        if 0.05 < u < 1:  # dashed path still to come
+            for k in range(1, 9):
+                uu = u + (1 - u) * k / 9
+                if uu < 0.97: px, py = _bez(p0, p1, p2, uu); d.ellipse((px - 4, py - 4, px + 4, py + 4), fill=p["ink2"])
+        _ball(d, cx, cy, r, u * 9, p["hi"], p["onacc"] if p["hi"] != p["onacc"] else NAVY)
+    d.ellipse((rx - rw, ry - rw * 0.22, rx + rw, ry + rw * 0.22), outline=p["accent"], width=8)
+    if drop >= 0.5:
+        cx, cy = _bez(p0, p1, p2, 1); cy += drop * H0 * 0.32; _ball(d, cx, cy, r, 9, p["hi"], p["onacc"] if p["hi"] != p["onacc"] else NAVY)
+
+
+def _domino(d, x, y, w, H0, p, tt):
+    """tt: seconds since the first domino was tipped"""
+    n = 7; base = y + H0 * 0.96; dw = w * 0.045; span = w * 0.94 - H0 * 0.62 - dw * 1.5  # the last one lands flat inside the box
+    gap = min((span - (n - 1) * dw) / (n - 1), H0 * 0.44 * 0.62 - dw)  # close enough that each one leans on the next
+    for k in range(n):
+        last = k == n - 1; hh = H0 * (0.62 if last else 0.44); ww = dw * (1.5 if last else 1); x0 = x + w * 0.03 + k * (dw + gap)
+        t0 = k * 0.2; f = ease((tt - t0) / 0.26) if tt > t0 else 0
+        amax = math.pi / 2 if last else math.asin(min(1, (gap + dw) / hh)) * 0.98
+        a = f * amax; px, py = x0 + ww, base  # pivot: bottom-right corner
+        pts = [(x0, base), (x0 + ww, base), (x0 + ww, base - hh), (x0, base - hh)]
+        rot = [(px + (qx - px) * math.cos(a) + (py - qy) * math.sin(a) * 1, py - (py - qy) * math.cos(a) + (qx - px) * math.sin(a)) for qx, qy in pts]
+        d.polygon(rot, fill=(p["hi"] if p["hi"] != p["accent"] else p["ink"]) if last else p["accent"], outline=p["ink"], width=3)
+        cx, cy = sum(q[0] for q in rot) / 4, sum(q[1] for q in rot) / 4; d.ellipse((cx - 6, cy - 6, cx + 6, cy + 6), fill=p["ink"])
+    d.line((x, base + 4, x + w, base + 4), fill=p["ink2"], width=4)
+
+
+def _loop_timing(kind):
+    # (seconds of setup shown, freeze point) for the cold open; the payoff resumes from the freeze
+    return {"toss": 1.35, "domino": 0.2 + 4 * 0.2 + 0.13}[kind]
+
+
+def draw_loop(d, x, y, w, F, p, lt, c):
+    lp = c["loop"]; H0 = 360 * F.s; cold = c["phase"] == "cold"; kind = lp["type"]; tf = _loop_timing(kind)
+    if lt > 50:  # fit probe
+        return H0 + F.title.size * 1.6
+    ty = y + H0 + F.title.size * 0.5
+    if kind == "toss":
+        if cold: u = 0.5 * ease(min(lt, tf) / tf); drop = 0; sw = 0
+        else:
+            u = 0.5 + 0.5 * ease(lt / 0.55); drop = ease((lt - 0.55) / 0.35); sw = (lt - 0.6) / 0.8
+        _toss(d, x, y, w, H0, p, u, drop, sw)
+    else:
+        _domino(d, x, y, w, H0, p, min(lt, tf) if cold else tf + lt * 1.0)
+    if cold and lt > tf - 0.15:
+        pill(d, x, ty, lp["tease"], O(800, F.small.size * 1.3), p["hi"], p["onacc"] if p["hi"] != p["onacc"] else NAVY)
+    if not cold and lt > (0.85 if kind == "toss" else 0.95):
+        d.text((x, ty), lp["payoff"], font=F.title, fill=p["head2"])
+    return H0 + F.title.size * 1.6
+
+
 def _nice_date(s):
     if not s: return None
     try: return datetime.date.fromisoformat(s).strftime("%A, %B %-d, %Y")
@@ -430,6 +523,11 @@ def build_scenes(spec):
     sc[0]["vo"] = vo.get("intro") or " ".join(t for t in (spec.get("head1", "What's new"), spec.get("head2", "in HighLevel")) if t).rstrip(".") + ". " + spec.get("sub2", "")
     btn = spec.get("button", "Book a call: lewismarketingoc.com").replace(":", " at")
     sc[-1]["vo"] = vo.get("outro") or (f"{spec.get('cta') or ''} {spec.get('cta2', '')} {btn}." if btn else f"{spec.get('cta') or ''} {spec.get('cta2', '')}".strip())
+    lp = _loop_spec(spec)
+    if lp:  # open loop: cold open before the intro, payoff right before the end card
+        tf = _loop_timing(lp["type"])
+        sc.insert(0, dict(kind="cold", draw=draw_loop, dur=round(tf + 0.75, 2), body=False, loop=lp, phase="cold", vo=None))
+        sc.insert(len(sc) - 1, dict(kind="payoff", draw=draw_loop, dur=2.4, body=False, loop=lp, phase="payoff", vo=lp.get("payoffVo", lp["payoff"])))
     return sc
 
 
@@ -703,7 +801,7 @@ class Renderer:
     def ctx(self, si, t):
         s = self.sc[si]; return dict(spec=self.spec, L=self.L, i=s.get("i", 0), n=s.get("n", 0), item=s.get("item"), tag=s.get("tag"),
                                      after=s.get("after"), days=s.get("days"), reveal=s.get("reveal", 2.0), footnote=s.get("footnote"),
-                                     word=s.get("word"), env=getattr(self, "env", None), t=t)
+                                     word=s.get("word"), env=getattr(self, "env", None), t=t, loop=s.get("loop"), phase=s.get("phase"))
 
     def fit(self, si, p):
         if si in self._fit: return self._fit[si]
@@ -730,6 +828,12 @@ class Renderer:
         F, hh = self.fit(si, p); x, y, w, h = st.box()
         y = y + max(0, (h - hh) * (0.4 if self.L.v else 0.4))
         layer = Image.new("RGBA", (self.L.W, self.L.H)); self.sc[si]["draw"](ImageDraw.Draw(layer), x, y, w, F, p, lt, self.ctx(si, t))
+        if self.sc[si].get("loop"):  # open loop scenes: start mid-action on the first frame, hard cut away
+            if isinstance(st, Cards):  # no white card here: redraw in light-on-navy colors
+                layer = Image.new("RGBA", (self.L.W, self.L.H)); self.sc[si]["draw"](ImageDraw.Draw(layer), x, y, w, F, PAL["navy"], lt, self.ctx(si, t))
+            st.decorate(im, self.sc, si, lt, t, self.total); im.alpha_composite(layer)
+            if self.L.captions: self.caption(im, t)
+            return im
         if isinstance(st, Cards):
             pad = st.pad(); layer = shift(layer, dy=-int(y - (self.L.top + pad)))
             layer, st._top = st.card(layer, hh)
@@ -777,13 +881,18 @@ def render_base(r, out):
 
 def howie_frames(sc, total, tmp, page):
     T = howie_reel.timeline(total); starts = np.cumsum([0] + [s["dur"] for s in sc])
-    PO = [dict(t=0, p="idle"), dict(t=0.9, p="wave"), dict(t=2.6, p="idle")]
+    off = sc[0]["dur"] if sc[0].get("kind") == "cold" else 0.0
+    PO = [dict(t=0, p="idle"), dict(t=off + 0.9, p="wave"), dict(t=off + 2.6, p="idle")]
+    if off: PO = [dict(t=0, p="pointR", a=100), dict(t=off - 0.05, p="idle")] + PO[1:]
+    T["BU"] = [dict(b, t=b["t"] + off) for b in T["BU"]]
     MV = [dict(t=0, x=200, y=1590, s=1.25), dict(t=0.3, x=200, y=1590, s=1.25, d=0.5, h=60)]  # Howie on screen from the first frame
     for k, s in enumerate(sc):
         if not s["body"]: continue
         t0 = float(starts[k]); PO += [dict(t=t0 + 0.5, p="pointR", a=100), dict(t=t0 + 2.4, p="idle")]
         MV.append(dict(t=t0 + 2.8, x=225 if s["i"] % 2 else 200, y=1590, s=1.25, d=0.4, h=45))
-    PO.append(dict(t=total - sc[-1]["dur"] + 0.4, p="cheer"))
+    for k, s in enumerate(sc):
+        if s.get("kind") == "payoff": t0 = float(starts[k]); PO += [dict(t=t0 + 0.1, p="pointR", a=100), dict(t=t0 + 0.9, p="cheer"), dict(t=t0 + s["dur"] - 0.1, p="idle")]
+    PO.append(dict(t=total - sc[-1]["dur"] + 0.4, p="cheer")); PO.sort(key=lambda e: e["t"])
     T = dict(MV=MV, PO=PO, BU=T["BU"]); json.dump(T, open(f"{tmp}/tl.json", "w"))
     pg = os.path.join(TOOLS, "howie", page)
     if not os.path.exists(pg): pg = os.path.join(TOOLS, "howie", "reel-generic.html")
@@ -929,7 +1038,7 @@ def render_one(raw, outdir, suffix):
         if captions: r.set_words(words)
         render_base(r, f"{tmp}/b{key}.mp4")
         compose(f"{tmp}/b{key}.mp4", tmp, r.L, howie, f"{tmp}/af.wav", os.path.join(outdir, f"v{key}{suffix}.mp4"))
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(sc[0]["dur"] - 0.6), "-i", os.path.join(outdir, f"v{key}{suffix}.mp4"), "-frames:v", "1", "-q:v", "3",
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(starts[next(k for k, s_ in enumerate(sc) if s_["kind"] == "intro")] + sc[next(k for k, s_ in enumerate(sc) if s_["kind"] == "intro")]["dur"] - 0.6), "-i", os.path.join(outdir, f"v{key}{suffix}.mp4"), "-frames:v", "1", "-q:v", "3",
                         os.path.join(outdir, f"cover{key}{suffix}.jpg")], check=True)
     if not suffix: gbp_graphic(spec, sc, os.path.join(outdir, "gbp.png"), howie)
     subprocess.run(["rm", "-rf", tmp])

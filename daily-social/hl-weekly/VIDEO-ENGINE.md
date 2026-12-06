@@ -71,3 +71,9 @@ The weekly social sync compares videos by look, format, Howie and voice (engagem
 
 ## Voice (Michael's rule, Nov 21, 2026)
 Every Lewis Marketing voiceover uses the male voice `lm_male` (Kokoro am_fenrir 80% + am_puck 20%, full-precision model) read the expressive way: unit by unit, a wider pitch melody, questions rise, statements settle, and natural pauses of a beat or two (longest after a question, a setup ending in a colon, or a short punchy line; a breath before the closing line). Write "vo" lines the way a person talks and star the one or two words a person would stress (`"vo": "Nobody picks up. So what do they *do*?"`); stars never show on screen, and numbers get stress automatically. Do not set "voiceName" unless Michael asks for a different voice. Details: voice.py.
+
+## Open loop hook, now and then (Michael's request, Dec 6, 2026)
+From an Extreme Marketing reel on the "open danger loop": start an unfinished, tense action in the first second, cut away right before it lands, put the message in the middle, and pay it off at the end. Curiosity keeps people watching.
+Engine: `"loop": {"type": "toss" | "domino", "tease": "Wait for it...", "payoff": "Nothing but net."}` adds a ~1.9 s cold open (ball in the air / dominoes falling, frozen with a "Wait for it..." pill) before the intro and a 2.4 s payoff scene before the end card (Howie cheers, the narrator says the payoff line). The cover still comes from the intro.
+Frequency: every once in a while, not all the time. About 1 in 6 Lewis Marketing engine videos, never on back-to-back videos, alternate toss and domino, and not on HighLevel Weekly, Client Results, podcast clips or scam alerts. First used on 2026-12-10-tips-2027.
+For real footage (Behind the Storefront, Michael on camera): same idea as a filming note, e.g. start a toss, a pour or a trust fall, cut to the message, show the landing last.
