@@ -1,0 +1,52 @@
+[
+ {
+  "scene": 0,
+  "text": "Your followers don't see every post. Here's why.",
+  "spoken": "Your followers don't see every post. Here's why.",
+  "heard": "Your followers don't see every post. Here's why.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Myth: everyone who follows you sees your posts. Fact: Threads says a post always shows on your profile, but it may not reach your followers' feeds.",
+  "spoken": "Myth: everyone who follows you sees your posts. Fact: Threads says a post always shows on your profile, but it may not reach your followers' feeds.",
+  "heard": "Myth. Everyone who follows you sees your posts. Fact. Threads as a post always shows on your profile, but it may not reach your followers' feeds.",
+  "match": 0.991,
+  "ok": true,
+  "diffs": [
+   "says -> as"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Myth: reach is decided the second you post. Fact: Threads shows a new post to a small group first. If they respond, it goes wider.",
+  "spoken": "Myth: reach is decided the second you post. Fact: Threads shows a new post to a small group first. If they respond, it goes wider.",
+  "heard": "Myth, reaches decided the second you post. Fact, thread shows a new post to a small group first. If they respond, it goes wider.",
+  "match": 0.985,
+  "ok": true,
+  "diffs": [
+   "reach is -> reaches",
+   "threads -> thread"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Myth: replies are just small talk. Fact: replies that move the conversation forward can be shown to people who don't follow you.",
+  "spoken": "Myth: replies are just small talk. Fact: replies that move the conversation forward can be shown to people who don't follow you.",
+  "heard": "Myth. Replies are just small talk. Fact. Replies that move the conversation forward can be shown to people who don't follow you.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Send this to whoever posts for your business. Post for the right people, and reply like a person.",
+  "spoken": "Send this to whoever posts for your business. Post for the right people, and reply like a person.",
+  "heard": "Send this to whoever posts for your business. Post for the right people and reply like a person.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

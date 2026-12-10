@@ -1,0 +1,57 @@
+[
+ {
+  "scene": 0,
+  "text": "Facebook is deleting extra profiles after December 14th. And if one runs your group, that group gets paused.",
+  "spoken": "Facebook is deleting extra profiles after December 14th. And if one runs your group, that group gets paused.",
+  "heard": "Facebook is deleting extra profiles after December 14th, and if one runs your group, that group gets paused.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "One: export what you want to keep. Open Accounts Center, then Export your information.",
+  "spoken": "One: export what you want to keep. Open Accounts Center, then Export your information.",
+  "heard": "1A. Explore what you want to keep. Open account center, then export your information.",
+  "match": 0.934,
+  "ok": true,
+  "diffs": [
+   "one export -> 1a explore",
+   "accounts -> account"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Two: find every group an extra profile runs. A group with no admin left gets paused.",
+  "spoken": "Two: find every group an extra profile runs. A group with no admin left gets paused.",
+  "heard": "2. Find every group in extra profile runs. Group with no admin left gets paused.",
+  "match": 0.946,
+  "ok": true,
+  "diffs": [
+   "two -> 2",
+   "an -> in",
+   "a -> "
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Three: make your main profile an admin. Add it, promote it, and accept the invite.",
+  "spoken": "Three: make your main profile an admin. Add it, promote it, and accept the invite.",
+  "heard": "3. Make your main profile in admin. Add it, promote it and accept the invite.",
+  "match": 0.934,
+  "ok": true,
+  "diffs": [
+   "three -> 3",
+   "an -> in"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Send this to whoever runs your Facebook group. Your business Page and main profile are safe.",
+  "spoken": "Send this to whoever runs your Facebook group. Your business Page and main profile are safe.",
+  "heard": "Send this to whoever runs your Facebook group, your business page and main profile are safe.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
