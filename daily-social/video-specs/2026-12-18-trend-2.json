@@ -1,0 +1,39 @@
+{
+ "format": "myth",
+ "style": "holiday",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "button": "",
+ "music": 0,
+ "eyebrow": "HOW THREADS PICKS POSTS",
+ "head1": "Your followers don't see",
+ "head2": "every post. Here's why.",
+ "items": [
+  {
+   "myth": "Everyone who follows you sees your posts.",
+   "fact": "Threads says a post always shows on your profile, but may not reach followers' feeds.",
+   "vo": "Myth: everyone who follows you sees your posts. Fact: Threads says a post always shows on your profile, but it may *not* reach your followers' feeds."
+  },
+  {
+   "myth": "Reach is decided the second you post.",
+   "fact": "Threads shows a new post to a small group first. If they respond, it goes wider.",
+   "vo": "Myth: reach is decided the second you post. Fact: Threads shows a new post to a *small* group first. If they respond, it goes wider."
+  },
+  {
+   "myth": "Replies are just small talk.",
+   "fact": "Replies that move the conversation forward can be shown to people who don't follow you.",
+   "vo": "Myth: replies are just small talk. Fact: replies that move the conversation *forward* can be shown to people who don't follow you."
+  }
+ ],
+ "cta": "Send this to whoever posts for your business.",
+ "cta2": "Post for the right people. Reply like a person.",
+ "vo": {
+  "intro": "Your followers don't see every post. Here's *why*.",
+  "outro": "Send this to whoever posts for your business. Post for the right people, and reply like a person."
+ },
+ "gbpTitle": "How Threads decides who sees your post",
+ "sizes": ["916", "169", "45", "11"],
+ "out": "daily/video/2026-12-18-trend-2",
+ "note": "Trend radar 2026-12-10, idea 5. Source: Threads' own explanation of how posts are distributed, reported by Social Media Today Dec 7 2026 https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/ . Posts Fri Dec 18, 7 PM."
+}

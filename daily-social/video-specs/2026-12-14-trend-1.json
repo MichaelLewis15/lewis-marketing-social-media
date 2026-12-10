@@ -1,0 +1,44 @@
+{
+ "format": "list",
+ "style": "cards",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "button": "",
+ "music": 3,
+ "tracker": true,
+ "eyebrow": "FACEBOOK CHANGE",
+ "head1": "Facebook deletes extra",
+ "head2": "profiles after Dec 14",
+ "week": "Check these 3 things",
+ "items": [
+  {
+   "title": "Export what you want to keep",
+   "why": "Accounts Center, then Export your information.",
+   "short": "Export",
+   "vo": "One: export what you want to keep. Open Accounts Center, then *Export* your information."
+  },
+  {
+   "title": "Find groups an extra profile runs",
+   "why": "A group with no admin left gets paused.",
+   "short": "Groups",
+   "vo": "Two: find every group an extra profile runs. A group with no admin left gets *paused*."
+  },
+  {
+   "title": "Make your main profile an admin",
+   "why": "Add it, promote it, accept the invite.",
+   "short": "Main admin",
+   "vo": "Three: make your *main* profile an admin. Add it, promote it, and accept the invite."
+  }
+ ],
+ "cta": "Send this to whoever runs your Facebook group.",
+ "cta2": "Your Page and main profile are safe.",
+ "vo": {
+  "intro": "Facebook is deleting extra profiles after December 14th. And if one runs your group, that group gets *paused*.",
+  "outro": "Send this to whoever runs your Facebook group. Your business Page and main profile are safe."
+ },
+ "gbpTitle": "Facebook removes extra profiles after Dec 14",
+ "sizes": ["916", "169", "45", "11"],
+ "out": "daily/video/2026-12-14-trend-1",
+ "note": "Trend radar 2026-12-10, idea 1. Sources: Meta Help Center https://www.facebook.com/help/2053558612102773/ (via Social Media Today Nov 15 2026 https://socialmediatoday.com/news/facebook-shelves-additional-profile-option/874710) and TechRepublic Nov 17 2026. Meta: additional profiles permanently deleted after Dec 14, 2026; groups with no admin are paused until one is added; main profiles and Pages not affected. Posts Mon Dec 14, 7 PM."
+}
