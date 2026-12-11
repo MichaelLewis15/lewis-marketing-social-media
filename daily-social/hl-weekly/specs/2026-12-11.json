@@ -1,0 +1,31 @@
+{
+ "week": "Dec 7-11, 2026",
+ "format": "list",
+ "style": "bold",
+ "music": 2,
+ "voice": true,
+ "howie": false,
+ "out": "daily/hl-weekly/2026-12-11",
+ "eyebrow": "NEW IN HIGHLEVEL",
+ "head1": "5 HighLevel updates",
+ "head2": "worth your time this week",
+ "items": [
+  {"title": "Your AI texts back like a real person", "short": "AI replies", "why": "Conversation AI can split a reply into up to five short messages, and stops when the lead writes back.", "tag": "New",
+   "vo": "Conversation AI can now split a reply into up to *five* short messages. And it stops when the lead writes back."},
+  {"title": "Run several WhatsApp accounts in one inbox", "short": "WhatsApp", "why": "Connect more than one WhatsApp Business account to a sub-account, all in one inbox. Turn it on in Labs.", "tag": "New",
+   "vo": "Connect more than one WhatsApp Business account to a sub-account, all in *one* inbox. You turn it on in Labs."},
+  {"title": "Pick WhatsApp templates without guessing", "short": "Templates", "why": "One template picker everywhere, with Meta approval status, filters and a phone-style preview.", "tag": "Update"},
+  {"title": "Route number pools to one phone menu", "short": "Phone menu", "why": "The Start IVR trigger now accepts number pools. For LC Phone accounts with IVR access.", "tag": "Update",
+   "vo": "The Start I V R trigger now accepts number *pools*, so every number in a pool gets the same phone menu. That's for L C Phone accounts with I V R access."},
+  {"title": "Google Ads campaigns now sync both ways", "short": "Google Ads", "why": "Ad Manager pulls in the last 30 days of Google Ads campaigns and keeps edits in sync in both directions.", "tag": "Update",
+   "vo": "Ad Manager now pulls in the last thirty days of your Google Ads campaigns, and keeps edits in sync in *both* directions."}
+ ],
+ "cta": "Want these set up in your account?",
+ "cta2": "Link in the comments.",
+ "vo": {
+  "intro": "Five HighLevel updates from this week that are worth your *time*.",
+  "outro": "Want these set up in your account? The link is in the comments."
+ },
+ "gbpTitle": "5 updates from this week",
+ "note": "Bold look (holiday used Dec 4 for this series and on the Dec 12 video), Howie out this week (in the last four weeks). No hook test this week (Dec 4 had one). Single hook (Dec 4 was a double hook)."
+}
