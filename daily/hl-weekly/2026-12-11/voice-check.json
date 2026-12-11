@@ -1,0 +1,76 @@
+[
+ {
+  "scene": 0,
+  "text": "Five HighLevel updates from this week that are worth your time.",
+  "spoken": "Five High Level updates from this week that are worth your time.",
+  "heard": "Five high -level updates from this week that are worth your time.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Conversation AI can now split a reply into up to five short messages. And it stops when the lead writes back.",
+  "spoken": "Conversation A.I. can now split a reply into up to five short messages. And it stops when the lead writes back.",
+  "heard": "Conversation AI can now split a reply into up to five short messages, and it stops when the lead writes back.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Connect more than one WhatsApp Business account to a sub-account, all in one inbox. You turn it on in Labs.",
+  "spoken": "Connect more than one WhatsApp Business account to a sub-account, all in one inbox. You turn it on in Labs.",
+  "heard": "Connect more than one WhatsApp business account to a sub -account, all in one inbox. You turn it on in labs.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Pick WhatsApp templates without guessing. One template picker everywhere, with Meta approval status, filters and a phone-style preview.",
+  "spoken": "Pick WhatsApp templates without guessing. One template picker everywhere, with Meta approval status, filters and a phone-style preview.",
+  "heard": "Pick what's app templates without guessing. One template picker everywhere with meta -approval status, filters, and a phone -style preview.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "whatsapp -> what s app"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "The Start I V R trigger now accepts number pools, so every number in a pool gets the same phone menu. That's for L C Phone accounts with I V R access.",
+  "spoken": "The Start I V R trigger now accepts number pools, so every number in a pool gets the same phone menu. That's for L C Phone accounts with I V R access.",
+  "heard": "The Start IVR trigger now accepts number pools, so every number in a pool gets the same phone menu. That's for LC phone accounts with IVR access.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "i v r -> ivr",
+   "l c -> lc",
+   "i v r -> ivr"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Ad Manager now pulls in the last thirty days of your Google Ads campaigns, and keeps edits in sync in both directions.",
+  "spoken": "Ad Manager now pulls in the last thirty days of your Google Ads campaigns, and keeps edits in sync in both directions.",
+  "heard": "Add manager now pulls in the last 30 days of your Google Ads campaigns and keeps edits in sync in both directions.",
+  "match": 0.952,
+  "ok": true,
+  "diffs": [
+   "ad -> add",
+   "thirty -> 30"
+  ]
+ },
+ {
+  "scene": 6,
+  "text": "Want these set up in your account? The link is in the comments.",
+  "spoken": "Want these set up in your account? The link is in the comments.",
+  "heard": "Want the setup in your account? The link is in the comments.",
+  "match": 0.979,
+  "ok": true,
+  "diffs": [
+   "these set up -> the setup"
+  ]
+ }
+]
