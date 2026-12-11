@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-15-playbook",
+ "theme": "playbook",
+ "eyebrow": "INDUSTRY PLAYBOOK",
+ "tag": "RETAIL AND GIFT SHOPS",
+ "head": [
+  ["GET FOUND", "ink"],
+  ["BEFORE THEY", "ink"],
+  ["DRIVE OVER", "blue"]
+ ],
+ "sub": "Five moves that help local retail and gift shops turn online searches into walk-in customers this season and all year.",
+ "slides": [
+  {
+   "title": "Put your shelves on Google",
+   "body": "Google can show your in-store products on Search, Maps and your Business Profile as free local listings.\nConnect a supported point-of-sale system like Square, Clover or Lightspeed through Google's Local Inventory app, or add key items by hand.",
+   "tip": "Start with your 10 best sellers and your newest arrivals."
+  },
+  {
+   "title": "Make gift cards one tap away",
+   "body": "Gift cards topped holiday wish lists in NRF's 2026 survey, at 47% of shoppers.\nPut a Buy a gift card button on your homepage and in your Facebook and Instagram bios, and mention it in every December post.",
+   "tip": "Pin a gift card post to the top of your Facebook page."
+  },
+  {
+   "title": "Post the item, the price and who it's for",
+   "body": "A product in someone's hand beats a stock photo.\nShow real items with the price and a gift line like For the coffee lover. Short videos of new arrivals work well on Reels.",
+   "tip": "Post one Gifts under $25 roundup each week."
+  },
+  {
+   "title": "Answer the call-ahead questions",
+   "body": "Shoppers want to know before they drive over: Is it in stock? Do you gift wrap? Can you hold it? Do you ship or offer pickup?\nAnswer these on your Google profile, your website and a pinned post.",
+   "tip": "Turn your three most common phone questions into FAQs."
+  },
+  {
+   "title": "Track what brings people in",
+   "body": "Your Google Business Profile performance page shows searches, views, calls, direction requests, website clicks and product views.\nCheck it weekly and ask at checkout how people found you.",
+   "tip": "In January, compare December's calls and directions to November's."
+  }
+ ],
+ "cta": {
+  "head": "Want more walk-ins?",
+  "sub": "We help Northwest Iowa shops get found on Google and social, and track what works.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "NRF Winter Holiday Survey, Oct 20, 2026 (Prosper Insights & Analytics); Google Business Profile Help (in-store products, performance)"
+ ]
+}

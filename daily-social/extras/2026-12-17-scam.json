@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-17-scam",
+ "theme": "alert",
+ "eyebrow": "SCAM ALERT",
+ "tag": "SEASONAL JOB SEEKERS",
+ "head": [
+  ["THAT JOB", "ink"],
+  ["POST ISN'T", "ink"],
+  ["WHO IT SAYS", "blue"]
+ ],
+ "sub": "The FTC warns that scammers are posting fake seasonal job ads while posing as companies you know.",
+ "slides": [
+  {
+   "title": "What it looks like",
+   "body": "A seasonal job ad on a job website or social media that appears to come from a company you know.\nWhen you click to apply, it takes you somewhere else, and the application asks for personal details the scammers want."
+  },
+  {
+   "title": "The red flags",
+   "body": "You're redirected to a site that has nothing to do with the company.\nThe application asks for your driver's license, Social Security or bank account number.",
+   "tip": "The FTC says employers don't usually need that before an offer."
+  },
+  {
+   "title": "What to do",
+   "body": "Look closely at the website before you enter anything. Make sure it belongs to the employer.\nIf you're not sure, contact the company at a phone number or email you know is real, not one from the ad.\nTalk it over with someone you trust before you apply."
+  },
+  {
+   "title": "Report it",
+   "body": "Report a job scam to the FTC at ReportFraud.ftc.gov.\nLearn more at ftc.gov/jobscams.",
+   "tip": "Send this to your staff and anyone job hunting this month."
+  }
+ ],
+ "cta": {
+  "head": "Share this with your team",
+  "sub": "Scam alerts from Lewis Marketing, whenever one is hitting local businesses, their staff and their customers.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "FTC Consumer Alert, Dec 10, 2026: Looking for seasonal work? Steer clear of job scams (consumer.ftc.gov)"
+ ]
+}
