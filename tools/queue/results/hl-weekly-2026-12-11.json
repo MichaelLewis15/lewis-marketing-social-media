@@ -1,0 +1,54 @@
+{
+ "name": "hl-weekly-2026-12-11",
+ "at": "2026-12-11T18:02:17.261189Z",
+ "results": [
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "facebook",
+   "postId": "6b1c3aa3a3cb041bfa8f15e8",
+   "when": "2026-12-11T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "instagram",
+   "postId": "6b1c3aa41176d613bcfc2e69",
+   "when": "2026-12-11T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "threads",
+   "postId": "6b1c3aa51176d613bcfc3002",
+   "when": "2026-12-11T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "linkedin",
+   "postId": "6b1c3aa5d46301465b229518",
+   "when": "2026-12-11T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "bluesky",
+   "postId": "6b1c3aa6eb64ee44691ca9ab",
+   "when": "2026-12-11T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "youtube",
+   "postId": "6b1c3aa758c3c3e0a6229fbc",
+   "when": "2026-12-11T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "tiktok",
+   "postId": "6b1c3aa82e13242b075a4f37",
+   "when": "2026-12-11T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2026-12-11",
+   "ch": "gbp",
+   "postId": "6b1c3aa83f3181435c007902",
+   "when": "2026-12-11T20:30:00.000Z"
+  }
+ ]
+}
