@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-13-areas-served",
+ "eyebrow": "GOOGLE SPAM UPDATE  ·  DEC 8-9, 2026",
+ "head": [["Is your “Areas Served”", "ink"], ["footer hurting you?", "blue"]],
+ "sub": "Google just finished a spam update. Its spam policies call city lists like this keyword stuffing.",
+ "mock_label": "WEBSITE FOOTER (EXAMPLE)",
+ "mock_title": "Areas served:",
+ "mock_list": "Springfield · Riverton · Lakeview · Fairview · Oak Ridge · Maple Grove · Cedar Falls · Pine Hill · Westfield · Brookside · Hillcrest · Greenville · Millbrook · Clearwater · Ashland · Briarwood...",
+ "stamp": "KEYWORD STUFFING",
+ "points": [
+  ["What Google says", "“Blocks of text that list cities and regions that a web page is trying to rank for” count as keyword stuffing."],
+  ["The risk", "Sites that break the spam policies may rank lower or not show up at all."],
+  ["The fix", "Swap the list for real service-area pages, your Google Business Profile service areas and local reviews."]
+ ],
+ "cta": "Check your footer today.",
+ "footnote": "Sources: Google Search Central, Spam policies for Google web search (keyword stuffing); Search Engine Roundtable, Dec 9, 2026."
+}
