@@ -1,0 +1,60 @@
+{
+ "name": "seo-alert-areas-served",
+ "at": "2026-12-12T21:24:13.803430Z",
+ "results": [
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "facebook",
+   "postId": "6b1dbb78c6e7b7dbc634684d",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "instagram",
+   "postId": "6b1dbb7827a76c472ff9a7f3",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "instagram-b",
+   "postId": "6b1dbb7974b4fc39ca653901",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "threads",
+   "postId": "6b1dbb7af729624992699b1d",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "threads-b",
+   "postId": "6b1dbb7a2ccf8acf0877461b",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "linkedin",
+   "postId": "6b1dbb7bce67c3748c0cad2b",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "linkedin-b",
+   "postId": "6b1dbb7b57adf1ca17d51877",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "bluesky",
+   "postId": "6b1dbb7c2ccf8acf0877474f",
+   "when": "2026-12-13T17:30:00.000Z"
+  },
+  {
+   "key": "sa-2026-12-13-areas-served",
+   "ch": "gbp",
+   "postId": "6b1dbb7d74b4fc39ca653ea3",
+   "when": "2026-12-13T17:30:00.000Z"
+  }
+ ]
+}
