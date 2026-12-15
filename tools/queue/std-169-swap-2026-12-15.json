@@ -1,0 +1,1982 @@
+{
+ "name": "std-169-swap-2026-12-15",
+ "requests": [
+  {
+   "op": "edit",
+   "key": "2026-12-16-ai-prompts",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6af1357f726f89ccc8bb40f3",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "5 AI prompts to wrap up your year.\n\n1. \"Write a warm thank-you note to a loyal customer. Under 100 words, no sales pitch.\"\n2. \"Write a short holiday hours announcement for Google, Facebook and email.\"\n3. \"Here are my notes from this year. What worked, what didn't, and what should I do more of?\"\n4. \"Give me 12 social post ideas for my [type of] business for January.\"\n5. \"Here's my big goal for 2027. Break it into monthly steps.\"\n\nSave this for the slow week between holidays.",
+    "scheduleDate": "2026-12-16T14:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Which prompt are you trying first? Tell us the number.",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-ai-prompts/v169.mp4?v=37c38365",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-ai-prompts",
+   "ch": "68d684430fc868ea55121fdf/68d68df020e681b7200fb3ae",
+   "postId": "6af135806b311a7f8a291109",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile",
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "5 AI prompts for year-end:\n\n1. Write a warm customer thank-you (no pitch)\n2. Draft your holiday hours post\n3. Review my year: what worked?\n4. 12 January post ideas\n5. Break my 2027 goal into monthly steps\n\nSave it for the week between holidays.",
+    "scheduleDate": "2026-12-16T15:00:00.000Z",
+    "type": "post",
+    "followUpComment": "Which prompt are you trying first? Tell us the number.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-ai-prompts/v169.mp4?v=37c38365",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-ai-prompts",
+   "ch": "6675b1322123b7346cb7ecc4/6974f71315e87de6131f1713",
+   "postId": "6af13580726f89ccc8bb418d",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853",
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "5 AI prompts to wrap up your year.\n\nSave it, then try one this week.\n\nWhich one first? Comment the number.\n\n#AIforBusiness #YearEnd #ChatGPT #ClaudeAI #SmallBusinessTips #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-16T15:00:00.000Z",
+    "type": "reel",
+    "followUpComment": "Which prompt are you trying first? Tell us the number.",
+    "instagramPostDetails": {
+     "type": "reel",
+     "showOnFeed": true
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-ai-prompts/v169.mp4?v=37c38365",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-stat-reply",
+   "ch": "68d684430fc868ea55121fdf/68d68df020e681b7200fb3ae",
+   "postId": "6af13584c262dede210babba",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile",
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "89% of consumers expect business owners to reply to their reviews (BrightLocal, 2026).\n\nHalf are put off by generic, templated replies. Make it personal.",
+    "scheduleDate": "2026-12-17T01:00:00.000Z",
+    "type": "post",
+    "followUpComment": "Do you reply to every review, even the great ones?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-stat-reply/v169.mp4?v=02357a6d",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-stat-reply",
+   "ch": "6675b1322123b7346cb7ecc4/6974f71315e87de6131f1713",
+   "postId": "6af13584f13811d03c106585",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853",
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Stat Snack\n\n89% of consumers expect owners to respond to reviews.\n\nGeneric replies don't count. Make it personal.\n\nSource: BrightLocal Local Consumer Review Survey, 2026\n\n#StatSnack #GoogleReviews #CustomerExperience #SmallBusinessTips #LewisMarketing",
+    "scheduleDate": "2026-12-17T01:00:00.000Z",
+    "type": "reel",
+    "followUpComment": "Do you reply to every review, even the great ones?",
+    "instagramPostDetails": {
+     "type": "reel",
+     "showOnFeed": true
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-stat-reply/v169.mp4?v=02357a6d",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-stat-reply",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6af13583f953c1074aeeddd1",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "STAT SNACK\n\n89% of consumers expect business owners to respond to their reviews.\n\nAnd half are put off by generic, copy-paste replies. A real, personal \"thank you\" goes a long way.\n\nSource: BrightLocal Local Consumer Review Survey, 2026",
+    "scheduleDate": "2026-12-17T01:00:00.000Z",
+    "type": "post",
+    "followUpComment": "Do you reply to every review, even the great ones?",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-stat-reply/v169.mp4?v=02357a6d",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-17-ai-hl-4",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b0e9e43781551b816ccc364",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Describe the automation you want in one sentence. HighLevel's AI can build it.\n\nIt builds workflows from a sentence, drafts landing pages, writes and sums up documents, and works by voice on your phone.\n\nPart 4 of 4: what AI can do inside HighLevel right now. #HighLevel",
+    "scheduleDate": "2026-12-17T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-ai-hl-4/v169.mp4?v=1af36011",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-17-ai-hl-4",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b0e9e4419947017872b8f08",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Describe the automation you want in one sentence. HighLevel's AI can build it.\n\nIt builds workflows from a sentence, drafts landing pages, writes and sums up documents, and works by voice on your phone.\n\nPart 4 of 4: what AI can do inside HighLevel right now. #HighLevel",
+    "scheduleDate": "2026-12-17T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-ai-hl-4/v169.mp4?v=1af36011",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-17-ai-hl-4",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b0e9ed1b0423c3f80506b3d",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Describe the automation you want in one sentence. HighLevel's AI can build it.\n\n1. The Workflow AI Assistant builds automations from a plain description.\n2. Funnel AI drafts a working landing page in minutes.\n3. Ask AI writes documents and sums them up for you.\n4. Ask AI also works by voice in the HighLevel mobile app.\n\nPart 4 of 4: what AI can do inside HighLevel right now.\n\nWhich one would save you the most time? Tell us below. Want help setting them up? The link is in the first comment.\n\n#HighLevel #AIForBusiness #NWIowa",
+    "scheduleDate": "2026-12-17T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Want help setting up HighLevel's AI tools? https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=ai-highlevel-series&utm_content=pai-hl-4  Sources: https://www.gohighlevel.com/post/automate-almost-everything-with-highlevel-ai-employee and https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-ai-hl-4/v169.mp4?v=1af36011",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-17-ai-hl-4",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b0e9ed1fa431426519a838b",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Describe the automation you want in one sentence. HighLevel's AI can build it.\n\n1. The Workflow AI Assistant builds automations from a plain description.\n2. Funnel AI drafts a working landing page in minutes.\n3. Ask AI writes documents and sums them up for you.\n4. Ask AI also works by voice in the HighLevel mobile app.\n\nPart 4 of 4: what AI can do inside HighLevel right now. Sources and our link are in the first comment.\n\n#HighLevel #AIForBusiness #SmallBusinessTips #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-17T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want help setting up HighLevel's AI tools? https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=ai-highlevel-series&utm_content=pai-hl-4  Sources: https://www.gohighlevel.com/post/automate-almost-everything-with-highlevel-ai-employee and https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-ai-hl-4/v169.mp4?v=1af36011",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-17-ai-hl-4",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b0e9ed22a83e9009d5ac3e8",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Describe the automation you want in one sentence. HighLevel's AI can build it.\n\n1. The Workflow AI Assistant builds automations from a plain description.\n2. Funnel AI drafts a working landing page in minutes.\n3. Ask AI writes documents and sums them up for you.\n4. Ask AI also works by voice in the HighLevel mobile app.\n\nPart 4 of 4: what AI can do inside HighLevel right now. Sources and our link are in the first comment.\n\n#HighLevel #AIForBusiness #SmallBusinessTips #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-17T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want help setting up HighLevel's AI tools? https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=ai-highlevel-series&utm_content=pai-hl-4  Sources: https://www.gohighlevel.com/post/automate-almost-everything-with-highlevel-ai-employee and https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-17-ai-hl-4/v169.mp4?v=1af36011",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-19-hv-prompt",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d63e8b176ef19f93c445",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Steal Howie's prompt for next week's posts.\n\nSave this for Monday. Which idea did it give you? Share it below. #MarketingTips",
+    "scheduleDate": "2026-12-19T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-19-hv-prompt/v169.mp4?v=d2d81f6e",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-19-hv-prompt",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d63d460b5d59b79f12b4",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Steal Howie's prompt for next week's posts.\n\nCopy this into ChatGPT or any AI tool:\n\n\"Write 5 social post ideas for my (type of business) in (your town) for the week before Christmas. Make each one useful, not salesy.\"\n\nFill in the blanks, pick your favorite and add your own photo.\n\nSave this for Monday. Which idea did it give you? Share it below.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-19T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want a content plan done for you? https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-19-hv-prompt",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-19-hv-prompt/v169.mp4?v=d2d81f6e",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-19-hv-prompt",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d63c59d6cf194483a617",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Steal Howie's prompt for next week's posts.\n\nCopy this into ChatGPT or any AI tool:\n\n\"Write 5 social post ideas for my (type of business) in (your town) for the week before Christmas. Make each one useful, not salesy.\"\n\nFill in the blanks, pick your favorite and add your own photo.\n\nSave this for Monday. Which idea did it give you? Share it below.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-19T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want a content plan done for you? https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-19-hv-prompt",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-19-hv-prompt/v169.mp4?v=d2d81f6e",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-19-hv-prompt",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d63cc81b76e373e02c45",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Steal Howie's prompt for next week's posts.\n\nCopy this into ChatGPT or any AI tool:\n\n\"Write 5 social post ideas for my (type of business) in (your town) for the week before Christmas. Make each one useful, not salesy.\"\n\nFill in the blanks, pick your favorite and add your own photo.\n\nSave this for Monday. Which idea did it give you? Share it below.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2026-12-19T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Want a content plan done for you? https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-19-hv-prompt",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-19-hv-prompt/v169.mp4?v=d2d81f6e",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-19-hv-prompt",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d63da654b7de3a61f5e7",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Steal Howie's prompt for next week's posts.\n\nSave this for Monday. Which idea did it give you? Share it below. #MarketingTips",
+    "scheduleDate": "2026-12-19T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-19-hv-prompt/v169.mp4?v=d2d81f6e",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-19-hv-prompt",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d640460b5d59b79f1759",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Steal Howie's prompt for next week's posts.\n\nCopy this into ChatGPT or any AI tool:\n\n\"Write 5 social post ideas for my (type of business) in (your town) for the week before Christmas. Make each one useful, not salesy.\"\n\nFill in the blanks, pick your favorite and add your own photo.\n\nSave this for Monday. Which idea did it give you? Share it below.\n\nWant a content plan done for you? https://www.lewismarketingoc.com/content-marketing/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-19-hv-prompt",
+    "scheduleDate": "2026-12-19T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Steal This AI Prompt: 5 Holiday Post Ideas in 30 Seconds",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-19-hv-prompt/v169.mp4?v=d2d81f6e",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-19-hv-prompt",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d6410a47ac8174511ce7",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Steal Howie's prompt for next week's posts.\n\nCopy this into ChatGPT or any AI tool:\n\n\"Write 5 social post ideas for my (type of business) in (your town) for the week before Christmas. Make each one useful, not salesy.\"\n\nFill in the blanks, pick your favorite and add your own photo.\n\nSave this for Monday. Which idea did it give you? Share it below.\n\nWant a content plan done for you? https://www.lewismarketingoc.com/content-marketing/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-19-hv-prompt",
+    "scheduleDate": "2026-12-19T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Steal This AI Prompt: 5 Holiday Post Ideas in 30 Seconds",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-19-hv-prompt/v169.mp4?v=d2d81f6e",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-21-hv-horoscope",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d646460b5d59b79f1e8b",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Your business horoscope for Christmas week.\n\nWhat's your sign? Tag a business owner with theirs. #MarketingTips",
+    "scheduleDate": "2026-12-21T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169.mp4?v=67574b91",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-21-hv-horoscope",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d6458b176ef19f93ce76",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Your business horoscope for Christmas week.\n\nWhat's your sign? Tag a business owner with theirs. #MarketingTips",
+    "scheduleDate": "2026-12-21T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169.mp4?v=67574b91",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-21-hv-horoscope",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d64592a927a9c665eb86",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Your business horoscope for Christmas week.\n\nFire signs: a past customer is about to search for you, so check your hours. Earth signs: ask your best customer for a Google review. Air signs: answer that DM before the eggnog. Water signs: plan one January post today.\n\nWhat's your sign? Tag a business owner with theirs.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-21T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "The stars also say: start 2027 with a plan. https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-21-hv-horoscope",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169.mp4?v=67574b91",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-21-hv-horoscope",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d64459d6cf194483aa47",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Your business horoscope for Christmas week.\n\nFire signs: a past customer is about to search for you, so check your hours. Earth signs: ask your best customer for a Google review. Air signs: answer that DM before the eggnog. Water signs: plan one January post today.\n\nWhat's your sign? Tag a business owner with theirs.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2026-12-21T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "The stars also say: start 2027 with a plan. https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-21-hv-horoscope",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169.mp4?v=67574b91",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-21-hv-horoscope",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d6448cb8b015972acb7f",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Your business horoscope for Christmas week.\n\nFire signs: a past customer is about to search for you, so check your hours. Earth signs: ask your best customer for a Google review. Air signs: answer that DM before the eggnog. Water signs: plan one January post today.\n\nWhat's your sign? Tag a business owner with theirs.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-21T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "The stars also say: start 2027 with a plan. https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-21-hv-horoscope",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169.mp4?v=67574b91",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-21-hv-horoscope",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d649dbb42329b142bd62",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Your business horoscope for Christmas week.\n\nFire signs: a past customer is about to search for you, so check your hours. Earth signs: ask your best customer for a Google review. Air signs: answer that DM before the eggnog. Water signs: plan one January post today.\n\nWhat's your sign? Tag a business owner with theirs.\n\nThe stars also say: start 2027 with a plan. https://lewismarketingoc.com?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-21-hv-horoscope",
+    "scheduleDate": "2026-12-21T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Your Business Horoscope for Christmas Week",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169.mp4?v=67574b91",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-21-hv-horoscope",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d649460b5d59b79f216d",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Your business horoscope for Christmas week.\n\nFire signs: a past customer is about to search for you, so check your hours. Earth signs: ask your best customer for a Google review. Air signs: answer that DM before the eggnog. Water signs: plan one January post today.\n\nWhat's your sign? Tag a business owner with theirs.\n\nThe stars also say: start 2027 with a plan. https://lewismarketingoc.com?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-21-hv-horoscope",
+    "scheduleDate": "2026-12-21T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Your Business Horoscope for Christmas Week",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169.mp4?v=67574b91",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-23-hv-reviews",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d64cb4b1c58f5efb4094",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Howie reads his 1-star reviews. (They're fake. The lessons are real.)\n\n\"Too helpful. Answered my call at 2 AM.\" Reply anyway: thank them and keep it short.\n\"Never takes a day off. Suspicious.\" Reply within a day or two.\n\"Smiled the whole time. Unsettling.\" Never argue in public. Offer to talk offline.\n\nWrite Howie's reply to one of these in the comments. We'll read every one.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2026-12-23T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Need help keeping up with reviews? https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-23-hv-reviews",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169.mp4?v=bee25146",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-23-hv-reviews",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d64cd947525307ed17f9",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Howie reads his 1-star reviews. (They're fake. The lessons are real.)\n\n\"Too helpful. Answered my call at 2 AM.\" Reply anyway: thank them and keep it short.\n\"Never takes a day off. Suspicious.\" Reply within a day or two.\n\"Smiled the whole time. Unsettling.\" Never argue in public. Offer to talk offline.\n\nWrite Howie's reply to one of these in the comments. We'll read every one.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-23T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Need help keeping up with reviews? https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-23-hv-reviews",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169.mp4?v=bee25146",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-23-hv-reviews",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d64d92a927a9c665f412",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Howie reads his 1-star reviews. (They're fake. The lessons are real.)\n\n\"Too helpful. Answered my call at 2 AM.\" Reply anyway: thank them and keep it short.\n\"Never takes a day off. Suspicious.\" Reply within a day or two.\n\"Smiled the whole time. Unsettling.\" Never argue in public. Offer to talk offline.\n\nWrite Howie's reply to one of these in the comments. We'll read every one.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-23T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Need help keeping up with reviews? https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-23-hv-reviews",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169.mp4?v=bee25146",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-23-hv-reviews",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d64e460b5d59b79f2618",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Howie reads his 1-star reviews. (They're fake. The lessons are real.)\n\nWrite Howie's reply to one of these in the comments. We'll read every one. #MarketingTips",
+    "scheduleDate": "2026-12-23T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169.mp4?v=bee25146",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-23-hv-reviews",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d64e8cb8b015972adec6",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Howie reads his 1-star reviews. (They're fake. The lessons are real.)\n\nWrite Howie's reply to one of these in the comments. We'll read every one. #MarketingTips",
+    "scheduleDate": "2026-12-23T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169.mp4?v=bee25146",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-23-hv-reviews",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d651921be2222cadcdd3",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Howie reads his 1-star reviews. (They're fake. The lessons are real.)\n\n\"Too helpful. Answered my call at 2 AM.\" Reply anyway: thank them and keep it short.\n\"Never takes a day off. Suspicious.\" Reply within a day or two.\n\"Smiled the whole time. Unsettling.\" Never argue in public. Offer to talk offline.\n\nWrite Howie's reply to one of these in the comments. We'll read every one.\n\nNeed help keeping up with reviews? https://lewismarketingoc.com?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-23-hv-reviews",
+    "scheduleDate": "2026-12-23T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Howie Reads His 1-Star Reviews (and What They Teach About Replies)",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169.mp4?v=bee25146",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-23-hv-reviews",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d651921be2222cadce71",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Howie reads his 1-star reviews. (They're fake. The lessons are real.)\n\n\"Too helpful. Answered my call at 2 AM.\" Reply anyway: thank them and keep it short.\n\"Never takes a day off. Suspicious.\" Reply within a day or two.\n\"Smiled the whole time. Unsettling.\" Never argue in public. Offer to talk offline.\n\nWrite Howie's reply to one of these in the comments. We'll read every one.\n\nNeed help keeping up with reviews? https://lewismarketingoc.com?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-23-hv-reviews",
+    "scheduleDate": "2026-12-23T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Howie Reads His 1-Star Reviews (and What They Teach About Replies)",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169.mp4?v=bee25146",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-26-hv-finish",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d65621feb8e6173733be",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Finish the sentence: The fastest way to lose a lead is...\n\nWhat would you have said? Comment your answer before you watch the end. #MarketingTips",
+    "scheduleDate": "2026-12-26T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-26-hv-finish/v169.mp4?v=f1f22826",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-26-hv-finish",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d6548cb8b015972ae915",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Finish the sentence: The fastest way to lose a lead is...\n\nNot a bad logo. Not skipping TikTok. Watch to the end for Howie's answer.\n\nWhat would you have said? Comment your answer before you watch the end.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2026-12-26T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Never miss a lead again: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-26-hv-finish",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-26-hv-finish/v169.mp4?v=f1f22826",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-26-hv-finish",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d65592a927a9c665ff01",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Finish the sentence: The fastest way to lose a lead is...\n\nNot a bad logo. Not skipping TikTok. Watch to the end for Howie's answer.\n\nWhat would you have said? Comment your answer before you watch the end.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-26T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Never miss a lead again: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-26-hv-finish",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-26-hv-finish/v169.mp4?v=f1f22826",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-26-hv-finish",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d655852a4e3792cac817",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Finish the sentence: The fastest way to lose a lead is...\n\nNot a bad logo. Not skipping TikTok. Watch to the end for Howie's answer.\n\nWhat would you have said? Comment your answer before you watch the end.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-26T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Never miss a lead again: https://www.lewismarketingoc.com/crm-integration/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-26-hv-finish",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-26-hv-finish/v169.mp4?v=f1f22826",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-26-hv-finish",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d657b4b1c58f5efb4a6c",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Finish the sentence: The fastest way to lose a lead is...\n\nWhat would you have said? Comment your answer before you watch the end. #MarketingTips",
+    "scheduleDate": "2026-12-26T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-26-hv-finish/v169.mp4?v=f1f22826",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-26-hv-finish",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d6598b176ef19f93e536",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Finish the sentence: The fastest way to lose a lead is...\n\nNot a bad logo. Not skipping TikTok. Watch to the end for Howie's answer.\n\nWhat would you have said? Comment your answer before you watch the end.\n\nNever miss a lead again: https://www.lewismarketingoc.com/crm-integration/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-26-hv-finish",
+    "scheduleDate": "2026-12-26T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Finish the Sentence: The Fastest Way to Lose a Lead Is...",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-26-hv-finish/v169.mp4?v=f1f22826",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-26-hv-finish",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d65a21feb8e617373628",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Finish the sentence: The fastest way to lose a lead is...\n\nNot a bad logo. Not skipping TikTok. Watch to the end for Howie's answer.\n\nWhat would you have said? Comment your answer before you watch the end.\n\nNever miss a lead again: https://www.lewismarketingoc.com/crm-integration/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-26-hv-finish",
+    "scheduleDate": "2026-12-26T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Finish the Sentence: The Fastest Way to Lose a Lead Is...",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-26-hv-finish/v169.mp4?v=f1f22826",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-29-hv-glowup",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d65c92a927a9c666091a",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Give your Google listing a glow-up in 60 seconds.\n\nBefore: old photos, summer hours, unanswered reviews, no description.\nAfter: fresh photos of real work, holiday hours, every review answered and a description that says what you do and where.\n\nSave this checklist. Which fix are you doing first?\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2026-12-29T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Want a second set of eyes on your listing and website? https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-29-hv-glowup",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169.mp4?v=61bbef54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-29-hv-glowup",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d65d21feb8e6173736ef",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Give your Google listing a glow-up in 60 seconds.\n\nBefore: old photos, summer hours, unanswered reviews, no description.\nAfter: fresh photos of real work, holiday hours, every review answered and a description that says what you do and where.\n\nSave this checklist. Which fix are you doing first?\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-29T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want a second set of eyes on your listing and website? https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-29-hv-glowup",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169.mp4?v=61bbef54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-29-hv-glowup",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d65e92a927a9c6660aa9",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Give your Google listing a glow-up in 60 seconds.\n\nBefore: old photos, summer hours, unanswered reviews, no description.\nAfter: fresh photos of real work, holiday hours, every review answered and a description that says what you do and where.\n\nSave this checklist. Which fix are you doing first?\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2026-12-29T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want a second set of eyes on your listing and website? https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-29-hv-glowup",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169.mp4?v=61bbef54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-29-hv-glowup",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d65ec81b76e373e046a2",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Give your Google listing a glow-up in 60 seconds.\n\nSave this checklist. Which fix are you doing first? #MarketingTips",
+    "scheduleDate": "2026-12-29T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169.mp4?v=61bbef54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-29-hv-glowup",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d65f92a927a9c6660cb1",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Give your Google listing a glow-up in 60 seconds.\n\nSave this checklist. Which fix are you doing first? #MarketingTips",
+    "scheduleDate": "2026-12-29T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169.mp4?v=61bbef54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-29-hv-glowup",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d6619b5e371bedb0c3ea",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Give your Google listing a glow-up in 60 seconds.\n\nBefore: old photos, summer hours, unanswered reviews, no description.\nAfter: fresh photos of real work, holiday hours, every review answered and a description that says what you do and where.\n\nSave this checklist. Which fix are you doing first?\n\nWant a second set of eyes on your listing and website? https://lewismarketingoc.com/test-your-website/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-29-hv-glowup",
+    "scheduleDate": "2026-12-29T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Google Business Profile Glow-Up in 60 Seconds",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169.mp4?v=61bbef54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-29-hv-glowup",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d662aa3fcd8280b404b2",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Give your Google listing a glow-up in 60 seconds.\n\nBefore: old photos, summer hours, unanswered reviews, no description.\nAfter: fresh photos of real work, holiday hours, every review answered and a description that says what you do and where.\n\nSave this checklist. Which fix are you doing first?\n\nWant a second set of eyes on your listing and website? https://lewismarketingoc.com/test-your-website/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-29-hv-glowup",
+    "scheduleDate": "2026-12-29T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Google Business Profile Glow-Up in 60 Seconds",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169.mp4?v=61bbef54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-01-new-year",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6af135a1ca93e9748266d518",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "5\u2026 4\u2026 3\u2026 2\u2026 1\u2026 HAPPY NEW YEAR!\n\nThank you for an incredible 2026. Here's to growing together in 2027.\n\n\u2014 Michael & the Lewis Marketing team",
+    "scheduleDate": "2027-01-01T15:00:00.000Z",
+    "type": "post",
+    "followUpComment": "Happy New Year! What are you most excited about this year?",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-01-new-year/v169.mp4?v=697411f7",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-01-new-year",
+   "ch": "6675b1322123b7346cb7ecc4/6974f71315e87de6131f1713",
+   "postId": "6af135a1b70b5feae8e6c58c",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853",
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Hello, 2027\n\nThank you for an incredible 2026. Here's to growing together this year.\n\n\u2014 Michael & the Lewis Marketing team\n\n#HappyNewYear #2027 #NewYear #Siouxland #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-01T15:00:00.000Z",
+    "type": "reel",
+    "followUpComment": "Happy New Year! What are you most excited about this year?",
+    "instagramPostDetails": {
+     "type": "reel",
+     "showOnFeed": true
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-01-new-year/v169.mp4?v=697411f7",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-01-new-year",
+   "ch": "68d684430fc868ea55121fdf/68d68df020e681b7200fb3ae",
+   "postId": "6af135a2abb5e4b629bc802c",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile",
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Happy New Year!\n\nThank you for an incredible 2026. Here's to growing together in 2027.\n\n\u2014 Michael & the Lewis Marketing team",
+    "scheduleDate": "2027-01-01T15:00:00.000Z",
+    "type": "post",
+    "followUpComment": "Happy New Year! What are you most excited about this year?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-01-new-year/v169.mp4?v=697411f7",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-02-hv-rate-ad",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d667c81b76e373e04f72",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Rate this ad from 1 to 10.\n\nWhat would you rate the first one? Comment 1 to 10. #MarketingTips",
+    "scheduleDate": "2027-01-02T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169.mp4?v=180d6c54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-02-hv-rate-ad",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d666b4b1c58f5efb5bab",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Rate this ad from 1 to 10.\n\nWhat would you rate the first one? Comment 1 to 10. #MarketingTips",
+    "scheduleDate": "2027-01-02T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169.mp4?v=180d6c54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-02-hv-rate-ad",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d666921be2222cade2cf",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Rate this ad from 1 to 10.\n\n\"Best service in town! Call now!\" Every business says best, there's no offer and no reason to call today. The fix names the service, makes a clear offer and gives a reason to act now. (Both ads are made up.)\n\nWhat would you rate the first one? Comment 1 to 10.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-02T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want ads that give people a reason to call? https://www.lewismarketingoc.com/digital-advertising/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-02-hv-rate-ad",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169.mp4?v=180d6c54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-02-hv-rate-ad",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d665b4b1c58f5efb59f4",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Rate this ad from 1 to 10.\n\n\"Best service in town! Call now!\" Every business says best, there's no offer and no reason to call today. The fix names the service, makes a clear offer and gives a reason to act now. (Both ads are made up.)\n\nWhat would you rate the first one? Comment 1 to 10.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-02T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want ads that give people a reason to call? https://www.lewismarketingoc.com/digital-advertising/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-02-hv-rate-ad",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169.mp4?v=180d6c54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-02-hv-rate-ad",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d664c81b76e373e04bd5",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Rate this ad from 1 to 10.\n\n\"Best service in town! Call now!\" Every business says best, there's no offer and no reason to call today. The fix names the service, makes a clear offer and gives a reason to act now. (Both ads are made up.)\n\nWhat would you rate the first one? Comment 1 to 10.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2027-01-02T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Want ads that give people a reason to call? https://www.lewismarketingoc.com/digital-advertising/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-02-hv-rate-ad",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169.mp4?v=180d6c54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-02-hv-rate-ad",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d6698cb8b015972b1613",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Rate this ad from 1 to 10.\n\n\"Best service in town! Call now!\" Every business says best, there's no offer and no reason to call today. The fix names the service, makes a clear offer and gives a reason to act now. (Both ads are made up.)\n\nWhat would you rate the first one? Comment 1 to 10.\n\nWant ads that give people a reason to call? https://www.lewismarketingoc.com/digital-advertising/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-02-hv-rate-ad",
+    "scheduleDate": "2027-01-02T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Rate This Ad: Why \"Best Service in Town\" Doesn't Work",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169.mp4?v=180d6c54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-02-hv-rate-ad",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d66aa654b7de3a621ec2",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Rate this ad from 1 to 10.\n\n\"Best service in town! Call now!\" Every business says best, there's no offer and no reason to call today. The fix names the service, makes a clear offer and gives a reason to act now. (Both ads are made up.)\n\nWhat would you rate the first one? Comment 1 to 10.\n\nWant ads that give people a reason to call? https://www.lewismarketingoc.com/digital-advertising/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-02-hv-rate-ad",
+    "scheduleDate": "2027-01-02T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Rate This Ad: Why \"Best Service in Town\" Doesn't Work",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169.mp4?v=180d6c54",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-05-hv-guess",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d6728cb8b015972b2845",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Guess the business from 3 clues on its Google listing.\n\nClue 1: opens at 6 AM, closed Sundays. Clue 2: photos of vans and ladders. Clue 3: reviews say it fixed the leak fast. The answer is at the end.\n\nHow many clues did you need? Comment 1, 2 or 3.\n\nWhat does your listing say about you? https://lewismarketingoc.com/test-your-website/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-05-hv-guess",
+    "scheduleDate": "2027-01-05T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Guess the Business From Its Google Listing",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169.mp4?v=3f2c0bd3",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-05-hv-guess",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d672a654b7de3a622bde",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Guess the business from 3 clues on its Google listing.\n\nClue 1: opens at 6 AM, closed Sundays. Clue 2: photos of vans and ladders. Clue 3: reviews say it fixed the leak fast. The answer is at the end.\n\nHow many clues did you need? Comment 1, 2 or 3.\n\nWhat does your listing say about you? https://lewismarketingoc.com/test-your-website/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-05-hv-guess",
+    "scheduleDate": "2027-01-05T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Guess the Business From Its Google Listing",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169.mp4?v=3f2c0bd3",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-05-hv-guess",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d66f8b176ef19f93f807",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Guess the business from 3 clues on its Google listing.\n\nHow many clues did you need? Comment 1, 2 or 3. #MarketingTips",
+    "scheduleDate": "2027-01-05T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169.mp4?v=3f2c0bd3",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-05-hv-guess",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d66f8b176ef19f93f71a",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Guess the business from 3 clues on its Google listing.\n\nHow many clues did you need? Comment 1, 2 or 3. #MarketingTips",
+    "scheduleDate": "2027-01-05T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169.mp4?v=3f2c0bd3",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-05-hv-guess",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d66e8b176ef19f93f6b4",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Guess the business from 3 clues on its Google listing.\n\nClue 1: opens at 6 AM, closed Sundays. Clue 2: photos of vans and ladders. Clue 3: reviews say it fixed the leak fast. The answer is at the end.\n\nHow many clues did you need? Comment 1, 2 or 3.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-05T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "What does your listing say about you? https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-05-hv-guess",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169.mp4?v=3f2c0bd3",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-05-hv-guess",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d66d9b5e371bedb0dc7f",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Guess the business from 3 clues on its Google listing.\n\nClue 1: opens at 6 AM, closed Sundays. Clue 2: photos of vans and ladders. Clue 3: reviews say it fixed the leak fast. The answer is at the end.\n\nHow many clues did you need? Comment 1, 2 or 3.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-05T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "What does your listing say about you? https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-05-hv-guess",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169.mp4?v=3f2c0bd3",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-05-hv-guess",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d66d921be2222cadeaa5",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Guess the business from 3 clues on its Google listing.\n\nClue 1: opens at 6 AM, closed Sundays. Clue 2: photos of vans and ladders. Clue 3: reviews say it fixed the leak fast. The answer is at the end.\n\nHow many clues did you need? Comment 1, 2 or 3.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2027-01-05T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "What does your listing say about you? https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-05-hv-guess",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169.mp4?v=3f2c0bd3",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-07-hv-seo",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d67a460b5d59b79f59d3",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "SEO explained so simply my grandpa got it.\n\nGoogle is the librarian. Your website is the book. Reviews are word of mouth the librarian listens to. And fresh content keeps your book off the back shelf.\n\nSend this to someone who asked what SEO is.\n\nWant your book on the front shelf? https://lewismarketingoc.com?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-07-hv-seo",
+    "scheduleDate": "2027-01-07T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "SEO Explained Simply (So Simply My Grandpa Got It)",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169.mp4?v=a0b39beb",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-07-hv-seo",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d675dbb42329b142f6c8",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "SEO explained so simply my grandpa got it.\n\nGoogle is the librarian. Your website is the book. Reviews are word of mouth the librarian listens to. And fresh content keeps your book off the back shelf.\n\nSend this to someone who asked what SEO is.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2027-01-07T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Want your book on the front shelf? https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-07-hv-seo",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169.mp4?v=a0b39beb",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-07-hv-seo",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d6760a47ac81745142f8",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "SEO explained so simply my grandpa got it.\n\nGoogle is the librarian. Your website is the book. Reviews are word of mouth the librarian listens to. And fresh content keeps your book off the back shelf.\n\nSend this to someone who asked what SEO is.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-07T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want your book on the front shelf? https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-07-hv-seo",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169.mp4?v=a0b39beb",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-07-hv-seo",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d67692a927a9c6662390",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "SEO explained so simply my grandpa got it.\n\nGoogle is the librarian. Your website is the book. Reviews are word of mouth the librarian listens to. And fresh content keeps your book off the back shelf.\n\nSend this to someone who asked what SEO is.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-07T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want your book on the front shelf? https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-07-hv-seo",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169.mp4?v=a0b39beb",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-07-hv-seo",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d677852a4e3792caf94d",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "SEO explained so simply my grandpa got it.\n\nSend this to someone who asked what SEO is. #MarketingTips",
+    "scheduleDate": "2027-01-07T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169.mp4?v=a0b39beb",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-07-hv-seo",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d677460b5d59b79f54bc",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "SEO explained so simply my grandpa got it.\n\nSend this to someone who asked what SEO is. #MarketingTips",
+    "scheduleDate": "2027-01-07T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169.mp4?v=a0b39beb",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-07-hv-seo",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d67a460b5d59b79f5900",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "SEO explained so simply my grandpa got it.\n\nGoogle is the librarian. Your website is the book. Reviews are word of mouth the librarian listens to. And fresh content keeps your book off the back shelf.\n\nSend this to someone who asked what SEO is.\n\nWant your book on the front shelf? https://lewismarketingoc.com?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-07-hv-seo",
+    "scheduleDate": "2027-01-07T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "SEO Explained Simply (So Simply My Grandpa Got It)",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169.mp4?v=a0b39beb",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-09-hv-algorithm",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d67e921be2222cadfba7",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "summary": "Howie vs. the algorithm: can you beat levels 1 to 3?\n\nLevel 1: hook in 2 seconds. Level 2: reply to every comment. Level 3: post on a schedule.\n\nWant level 4? Comment LEVEL UP.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-09T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want a content plan built for the algorithm? https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-09-hv-algorithm",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-09-hv-algorithm/v169.mp4?v=163e07c9",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-09-hv-algorithm",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d67eb4b1c58f5efb6f74",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "summary": "Howie vs. the algorithm: can you beat levels 1 to 3?\n\nLevel 1: hook in 2 seconds. Level 2: reply to every comment. Level 3: post on a schedule.\n\nWant level 4? Comment LEVEL UP.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "scheduleDate": "2027-01-09T17:30:00.000Z",
+    "type": "reel",
+    "followUpComment": "Want a content plan built for the algorithm? https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-09-hv-algorithm",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-09-hv-algorithm/v169.mp4?v=163e07c9",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "instagramPostDetails": {}
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-09-hv-algorithm",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d67f9b5e371bedb1018a",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "summary": "Howie vs. the algorithm: can you beat levels 1 to 3?\n\nWant level 4? Comment LEVEL UP. #MarketingTips",
+    "scheduleDate": "2027-01-09T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-09-hv-algorithm/v169.mp4?v=163e07c9",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-09-hv-algorithm",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d680d947525307ed7957",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "summary": "Howie vs. the algorithm: can you beat levels 1 to 3?\n\nWant level 4? Comment LEVEL UP. #MarketingTips",
+    "scheduleDate": "2027-01-09T17:30:00.000Z",
+    "type": "post",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-09-hv-algorithm/v169.mp4?v=163e07c9",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-09-hv-algorithm",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d6828b176ef19f94058b",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "summary": "Howie vs. the algorithm: can you beat levels 1 to 3?\n\nLevel 1: hook in 2 seconds. Level 2: reply to every comment. Level 3: post on a schedule.\n\nWant level 4? Comment LEVEL UP.\n\nWant a content plan built for the algorithm? https://www.lewismarketingoc.com/content-marketing/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-09-hv-algorithm",
+    "scheduleDate": "2027-01-09T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Howie vs. the Algorithm: 3 Levels to Better Reach",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-09-hv-algorithm/v169.mp4?v=163e07c9",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-09-hv-algorithm",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d68321feb8e617376323",
+   "body": {
+    "accountIds": [
+     "6aec7ace67bad83a8dce3af3_Auzaxxusb4MezZd78QIC_UC5HHW7Um6dk_6M4sfDzdEFw_profile"
+    ],
+    "summary": "Howie vs. the algorithm: can you beat levels 1 to 3?\n\nLevel 1: hook in 2 seconds. Level 2: reply to every comment. Level 3: post on a schedule.\n\nWant level 4? Comment LEVEL UP.\n\nWant a content plan built for the algorithm? https://www.lewismarketingoc.com/content-marketing/?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p01-09-hv-algorithm",
+    "scheduleDate": "2027-01-09T17:30:00.000Z",
+    "type": "post",
+    "youtubePostDetails": {
+     "title": "Howie vs. the Algorithm: 3 Levels to Better Reach",
+     "privacyLevel": "public",
+     "type": "video"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-09-hv-algorithm/v169.mp4?v=163e07c9",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2027-01-09-hv-algorithm",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d67d21feb8e617375f29",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "summary": "Howie vs. the algorithm: can you beat levels 1 to 3?\n\nLevel 1: hook in 2 seconds. Level 2: reply to every comment. Level 3: post on a schedule.\n\nWant level 4? Comment LEVEL UP.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+    "scheduleDate": "2027-01-09T17:30:00.000Z",
+    "type": "post",
+    "followUpComment": "Want a content plan built for the algorithm? https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p01-09-hv-algorithm",
+    "facebookPostDetails": {
+     "type": "post"
+    },
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-09-hv-algorithm/v169.mp4?v=163e07c9",
+      "type": "video/mp4"
+     }
+    ],
+    "status": "scheduled",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b"
+   }
+  }
+ ]
+}
