@@ -102,6 +102,10 @@ One extra post at 1:00 PM Central on the 1st of each month celebrating the PREVI
 ## Open loop hook, now and then (Michael's request, Dec 6, 2026)
 About 1 in 6 engine videos gets `"loop"` (cold-open toss or domino, payoff at the end). Never two in a row; skip it on HighLevel Weekly, Client Results, podcast clips and scam alerts. Details in hl-weekly/VIDEO-ENGINE.md.
 
+## Video sizes by channel (Michael's standard, Dec 15, 2026)
+When a video has both sizes, the 16:9 version goes to Facebook, both Instagrams, both Threads, both LinkedIns, Bluesky and both YouTube channels (regular uploads with a title, not Shorts). The 9:16 version goes to TikTok (both accounts) only. Google Business Profile gets the 1200x900 graphic. Instagram publishes every video as a Reel, so 16:9 shows with bars in the Reels tab; that is expected.
+Videos that only exist in 9:16 (Remix/Stitch clips, swipe reels, phone-loop trend cuts) stay vertical everywhere, and YouTube gets them as Shorts. Never post a still image to TikTok or YouTube.
+
 ## Quality check before anything posts
 Michael's request (Nov 14, 2026). Before scheduling any post, run `python3 tools/qc.py copy posts.json` (a list of {platform, text, firstComment}) and `python3 tools/qc.py image <file>` / `video <file>` on media made outside the render Action (the Action already checks its own renders: `qc` in `tools/render/results/`). Errors block scheduling: emojis in copy, "Piper Financial Group" shortened, the podcast named anything but "The Marketing Lens", over a platform's length limit, more than 5 Instagram hashtags, leftover placeholders, wrong video size or codec, too quiet or loud, opening on black. Warnings (a stat without a link, detail in a 9:16 safe zone, a long first line) get a look and a fix when real.
 
