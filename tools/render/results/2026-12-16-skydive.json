@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-16-skydive.json",
+ "out": "daily/video/2026-12-16-skydive",
+ "ok": true,
+ "at": "2026-12-15T22:10:23.732997Z",
+ "seconds": 51.2,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "51d958bbbd",
+  "cover916.jpg": "0e2a3a00ab",
+  "gbp.png": "42c5fa2deb",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "cec02a5d5d",
+  "v916.mp4": "3e9918b831",
+  "voice-check.json": "4dbd9953ce"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}
