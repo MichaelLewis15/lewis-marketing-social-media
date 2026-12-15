@@ -1,0 +1,154 @@
+{
+ "name": "skydive-169-swap",
+ "requests": [
+  {
+   "op": "edit",
+   "key": "2026-12-16-skydive",
+   "ch": "facebook",
+   "postId": "6b21bcd37a1552c7ced85265",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-16T17:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "ChatGPT can now drive your computer. It's called Skydive.\n\nOpenAI launched it on Dec 14. You talk or type, ChatGPT watches your Mac screen in real time, and it clicks and types for you while you watch.\n\nHow a business might use it:\n1. Hand off busywork like copying info between apps, filling forms or tidying files\n2. Learn new software faster. It can circle the exact button while it shows you how\n\nYou stay in control. Move your mouse to take over, and it pauses before it sends a message or permanently deletes a file.\n\nWho can use it: Mac only for now (Windows is coming), on ChatGPT Pro or Business Premium. Pro isn't available in the UK, EU or Switzerland yet.\n\nWould you let AI drive your computer? Yes, no or maybe?\n\n#ChatGPT #AIForBusiness #NWIowa",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-skydive/v169.mp4?v=0614e17e",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Want help putting AI to work in your business without the guesswork? https://www.lewismarketingoc.com/ai-chatbot/?utm_source=social&utm_medium=comment&utm_campaign=ai-news&utm_content=pskydive  Source: OpenAI, Meet Skydive: https://openai.com/index/meet-skydive/",
+    "facebookPostDetails": {
+     "type": "post"
+    }
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-skydive",
+   "ch": "instagram",
+   "postId": "6b21bcd4a1612f87634c5e61",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-16T17:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "ChatGPT can now drive your computer. It's called Skydive.\n\nOpenAI launched it on Dec 14. You talk or type, ChatGPT watches your Mac screen in real time, and it clicks and types for you while you watch.\n\nHow a business might use it:\n1. Hand off busywork like copying info between apps, filling forms or tidying files\n2. Learn new software faster. It can circle the exact button while it shows you how\n\nYou stay in control. Move your mouse to take over, and it pauses before it sends a message or permanently deletes a file.\n\nWho can use it: Mac only for now (Windows is coming), on ChatGPT Pro or Business Premium. Pro isn't available in the UK, EU or Switzerland yet.\n\nWould you let AI drive your computer? Yes, no or maybe? Source is in the first comment.\n\n#ChatGPT #AIForBusiness #SmallBusinessTips #NWIowa #LewisMarketing",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-skydive/v169.mp4?v=0614e17e",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Want help putting AI to work in your business without the guesswork? https://www.lewismarketingoc.com/ai-chatbot/?utm_source=social&utm_medium=comment&utm_campaign=ai-news&utm_content=pskydive  Source: OpenAI, Meet Skydive: https://openai.com/index/meet-skydive/"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-skydive",
+   "ch": "instagram-b",
+   "postId": "6b21bcd5e8c91acac1bd3bc8",
+   "body": {
+    "accountIds": [
+     "6974f71315e87de6131f1713_Auzaxxusb4MezZd78QIC_17841400063513065"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-16T17:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "ChatGPT can now drive your computer. It's called Skydive.\n\nOpenAI launched it on Dec 14. You talk or type, ChatGPT watches your Mac screen in real time, and it clicks and types for you while you watch.\n\nHow a business might use it:\n1. Hand off busywork like copying info between apps, filling forms or tidying files\n2. Learn new software faster. It can circle the exact button while it shows you how\n\nYou stay in control. Move your mouse to take over, and it pauses before it sends a message or permanently deletes a file.\n\nWho can use it: Mac only for now (Windows is coming), on ChatGPT Pro or Business Premium. Pro isn't available in the UK, EU or Switzerland yet.\n\nWould you let AI drive your computer? Yes, no or maybe? Source is in the first comment.\n\n#ChatGPT #AIForBusiness #SmallBusinessTips #NWIowa #LewisMarketing",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-skydive/v169.mp4?v=0614e17e",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Want help putting AI to work in your business without the guesswork? https://www.lewismarketingoc.com/ai-chatbot/?utm_source=social&utm_medium=comment&utm_campaign=ai-news&utm_content=pskydive  Source: OpenAI, Meet Skydive: https://openai.com/index/meet-skydive/"
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-skydive",
+   "ch": "threads",
+   "postId": "6b21bcd5986762dfb3954377",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-16T17:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "ChatGPT can now drive your computer. Skydive watches your Mac screen and clicks and types for you while you talk. Mac only, on Pro or Business Premium. Would you let AI drive? #ChatGPT",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-skydive/v169.mp4?v=0614e17e",
+      "type": "video/mp4"
+     }
+    ]
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-skydive",
+   "ch": "threads-b",
+   "postId": "6b21bcd64f3976f2013ff10c",
+   "body": {
+    "accountIds": [
+     "68d684430fc868ea55121fdf_Auzaxxusb4MezZd78QIC_24650188417974800_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-16T17:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "ChatGPT can now drive your computer. Skydive watches your Mac screen and clicks and types for you while you talk. Mac only, on Pro or Business Premium. Would you let AI drive? #ChatGPT",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-skydive/v169.mp4?v=0614e17e",
+      "type": "video/mp4"
+     }
+    ]
+   }
+  },
+  {
+   "op": "edit",
+   "key": "2026-12-16-skydive",
+   "ch": "youtube",
+   "postId": "6b21bcd898cdb8fd0df5eab4",
+   "body": {
+    "accountIds": [
+     "684183bc498afab8fb028089_Auzaxxusb4MezZd78QIC_UCCm2FqNIL0bCzJkjBhVFOYg_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-16T17:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "ChatGPT can now drive your computer. It's called Skydive.\n\nOpenAI launched it on Dec 14. You talk or type, ChatGPT watches your Mac screen in real time, and it clicks and types for you while you watch.\n\nHow a business might use it:\n1. Hand off busywork like copying info between apps, filling forms or tidying files\n2. Learn new software faster. It can circle the exact button while it shows you how\n\nYou stay in control. Move your mouse to take over, and it pauses before it sends a message or permanently deletes a file.\n\nWho can use it: Mac only for now (Windows is coming), on ChatGPT Pro or Business Premium. Pro isn't available in the UK, EU or Switzerland yet.\n\nWould you let AI drive your computer? Yes, no or maybe?\n\nSource: https://openai.com/index/meet-skydive/\nHelp putting AI to work: https://www.lewismarketingoc.com/ai-chatbot/?utm_source=youtube&utm_medium=social&utm_campaign=ai-news&utm_content=pskydive",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-16-skydive/v169.mp4?v=0614e17e",
+      "type": "video/mp4"
+     }
+    ],
+    "youtubePostDetails": {
+     "title": "ChatGPT Skydive Explained: What It Is and How Businesses Might Use It",
+     "privacyLevel": "public",
+     "type": "video"
+    }
+   }
+  }
+ ]
+}
