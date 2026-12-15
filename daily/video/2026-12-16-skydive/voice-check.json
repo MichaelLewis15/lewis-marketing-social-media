@@ -23,10 +23,12 @@
   "scene": 2,
   "text": "Businesses may be able to hand off the busywork: copying info between apps, filling out forms, tidying files.",
   "spoken": "Businesses may be able to hand off the busywork: copying info between apps, filling out forms, tidying files.",
-  "heard": "businesses may be able to hand off the busywork, copying info between apps filling out forms, tidying files.",
+  "heard": "businesses may be able to hand off the busy work, copying info between apps filling out forms, tidying files.",
   "match": 1.0,
   "ok": true,
-  "diffs": []
+  "diffs": [
+   "busywork -> busy work"
+  ]
  },
  {
   "scene": 3,
@@ -48,9 +50,9 @@
  },
  {
   "scene": 5,
-  "text": "Who can use it: Mac only, for now, on ChatGPT Pro or Business Premium. Not yet in the U.K. or E.U.",
-  "spoken": "Who can use it: Mac only, for now, on Chat G.P.T. Pro or Business Premium. Not yet in the U.K. or E.U.",
-  "heard": "who can use it. Mac only for now on chat GPT pro or business premium. Not yet in the UK. Or EU.",
+  "text": "Who can use it: Mac only, for now, on ChatGPT Pro or Business Premium. Pro isn't in the U.K. or E.U. yet.",
+  "spoken": "Who can use it: Mac only, for now, on Chat G.P.T. Pro or Business Premium. Pro isn't in the U.K. or E.U. yet.",
+  "heard": "who can use it. Mac only for now on chat GPT pro or business premium. Pro isn't in the UK. Or EU. Yet.",
   "match": 1.0,
   "ok": true,
   "diffs": []
