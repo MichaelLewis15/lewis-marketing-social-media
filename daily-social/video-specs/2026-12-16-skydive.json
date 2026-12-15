@@ -1,0 +1,32 @@
+{
+ "format": "list",
+ "style": "light",
+ "music": 1,
+ "eyebrow": "NEW IN CHATGPT · DEC 14",
+ "head1": "ChatGPT's Skydive",
+ "head2": "can drive your computer",
+ "week": "What it is, and how a business might use it",
+ "itemWord": "PART",
+ "items": [
+  {"title": "What it is", "why": "You talk or type. ChatGPT watches your Mac screen, then clicks and types for you.", "short": "What it is",
+   "vo": "What it is: you talk, or type. ChatGPT watches your Mac screen, then clicks and types for you, while you watch."},
+  {"title": "Hand off the busywork", "why": "Copying info between apps, filling forms, tidying files.", "short": "Busywork",
+   "vo": "Businesses may be able to hand off the *busywork*: copying info between apps, filling out forms, tidying files."},
+  {"title": "Learn new software faster", "why": "It can circle the exact button while it shows you how.", "short": "Training",
+   "vo": "Learn new software faster. It can circle the exact button while it shows you how."},
+  {"title": "You stay in control", "why": "Move your mouse to take over. It pauses before sending or deleting.", "short": "Control",
+   "vo": "You stay in *control*. Move your mouse to take over, and it pauses before it sends a message or deletes a file."},
+  {"title": "Who can use it", "why": "Mac only. ChatGPT Pro or Business Premium. Not yet in the UK or EU.", "short": "Who",
+   "vo": "Who can use it: Mac only, for now, on ChatGPT Pro or Business Premium. Not yet in the U.K. or E.U."}
+ ],
+ "vo": {"intro": "ChatGPT's new Skydive can drive your computer for you. Here's what it is, and how a business might use it.",
+        "outro": "Would you let A.I. drive your computer? Yes, no, or maybe. Tell me in the comments."},
+ "cta": "Would you let AI drive your computer?",
+ "cta2": "Yes, no or maybe? Comment below.",
+ "button": "",
+ "voice": true,
+ "pace": 0.9,
+ "sizes": ["916", "169"],
+ "out": "daily/video/2026-12-16-skydive",
+ "note": "Sources: OpenAI 'Meet Skydive' (openai.com/index/meet-skydive), MacRumors and 9to5Mac Dec 14 2026, Help Net Security Dec 15 2026."
+}
