@@ -1,0 +1,60 @@
+{
+ "name": "stokes-relaunch-2026-12-18",
+ "at": "2026-12-16T13:24:56.640109Z",
+ "results": [
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "facebook",
+   "postId": "6b229121538fbe607224646c",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "instagram",
+   "postId": "6b22912274940da4759ff25c",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "instagram-b",
+   "postId": "6b2291228598ec0b1a47ad0b",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "threads",
+   "postId": "6b229123b360e8e85c0ea1d8",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "threads-b",
+   "postId": "6b22912426134b32ee02a306",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "linkedin",
+   "postId": "6b229125874cfe7fce8f0308",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "linkedin-b",
+   "postId": "6b229125a4c0bf9b0fa25653",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "bluesky",
+   "postId": "6b2291272c33793bc27f6a5b",
+   "when": "2026-12-18T17:30:00.000Z"
+  },
+  {
+   "key": "2026-12-16-stokes-relaunch",
+   "ch": "gbp",
+   "postId": "6b22912822edda818f17388c",
+   "when": "2026-12-18T17:30:00.000Z"
+  }
+ ]
+}
