@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-16-stokes-relaunch",
+  "eyebrow": "NEW WEBSITE LAUNCH",
+  "head": [
+    [
+      "Stokes Realty's new",
+      "ink"
+    ],
+    [
+      "website is live.",
+      "blue"
+    ]
+  ],
+  "points": [
+    [
+      "Live MLS listings",
+      "Syncs with the local MLS on its own, so every home for sale stays current."
+    ],
+    [
+      "Connected to their CRM",
+      "Leads, showing requests and follow-up land in their pipeline automatically."
+    ],
+    [
+      "Built for home buyers",
+      "Saved searches, new-listing alerts, a showing scheduler and English/Spanish."
+    ]
+  ],
+  "url": "stokesrealtyia.com",
+  "desktop": "daily/x/2026-12-16-stokes-relaunch/src/desktop.jpg",
+  "mobile": "daily/x/2026-12-16-stokes-relaunch/src/mobile.jpg",
+  "mobileCrop": [
+    92,
+    1480
+  ],
+  "pose": "pointL",
+  "desktopCrop": [
+    24,
+    500
+  ]
+}
