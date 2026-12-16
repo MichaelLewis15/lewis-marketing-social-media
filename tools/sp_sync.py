@@ -52,7 +52,8 @@ def existing():
 def clean(props):
     p = {}
     for k, v in props.items():
-        if v is None or v == "" or v == []: continue
+        if v is None or v == "" or v == [] or v is False: continue
+        if v is True: v = "yes"
         if isinstance(v, (dict,)) and k in ("hl_post_ids", "performance"): v = json.dumps(v)
         p[k] = v
     return p
