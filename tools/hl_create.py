@@ -56,6 +56,56 @@ def sig(b):
     return (tuple(sorted(b.get("accountIds") or [])), b.get("scheduleDate", "")[:16], (b.get("summary") or "")[:80])
 
 
+CH = {"facebook": "facebook", "instagram": "instagram", "instagram-b": "instagram_b", "threads": "threads", "threads-b": "threads_b",
+      "linkedin": "linkedin", "linkedin-b": "linkedin_b", "bluesky": "bluesky", "gbp": "gbp", "tiktok": "tiktok", "tiktok-b": "tiktok_b",
+      "youtube": "youtube", "youtube-b": "youtube_b"}
+
+
+def social_post_records(name, reqs, res):
+    """HighLevel is the source of truth for the calendar (Dec 16, 2026): mirror every queued post into the
+    Social Posts custom object (tools/sp_sync.py runs right after this in the same workflow)."""
+    from zoneinfo import ZoneInfo
+    ok = {(x["key"], x["ch"]): x for x in res if x.get("postId") and not x.get("error")}
+    recs = {}
+    for r in reqs:
+        x = ok.get((r.get("key"), r.get("ch")))
+        if not x: continue
+        b = r.get("body") or {}
+        rec = recs.setdefault(r["key"], {"post_key": r["key"], "status": "scheduled", "made_by": "queue:" + name,
+                                         "hl_post_ids": {}, "channels": [], "_create_only": ["title", "hook", "format"]})
+        ch = CH.get(r["ch"], r["ch"].replace("-", "_"))
+        rec["hl_post_ids"][ch] = x["postId"]; rec["channels"].append(ch)
+        when = x.get("when") or b.get("scheduleDate")
+        if when:
+            t = datetime.datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Chicago"))
+            if not rec.get("schedule_at") or when < rec["schedule_at"]:
+                rec["schedule_at"] = when; rec["post_date"] = t.strftime("%Y-%m-%d")
+                rec["post_time"] = t.strftime("%I:%M %p").lstrip("0")
+        if r.get("op") == "edit" and not b.get("summary"): continue
+        base = ch.split("_")[0]
+        if b.get("summary") and base in ("facebook", "instagram", "threads", "linkedin", "bluesky", "gbp", "tiktok", "youtube"):
+            rec.setdefault("copy_" + base, b["summary"])
+            first = b["summary"].strip().split("\n")[0]
+            rec.setdefault("hook", first); rec.setdefault("title", first[:90])
+        if b.get("followUpComment") and base != "bluesky": rec.setdefault("first_comment", b["followUpComment"])
+        for m in b.get("media") or []:
+            u, typ = m.get("url", ""), str(m.get("type", ""))
+            if m.get("altText"): rec.setdefault("alt_text", m["altText"])
+            if base == "gbp" and typ.startswith("image"): rec["gbp_image"] = u
+            elif typ.startswith("video") and base == "tiktok": rec["media_916"] = u
+            elif u: rec.setdefault("media_url", u)
+            rec.setdefault("format", "video" if typ.startswith("video") else "graphic")
+        yt = (b.get("youtubePostDetails") or {}).get("title")
+        if yt: rec.setdefault("youtube_title", yt)
+        g = (b.get("gmbPostDetails") or {}).get("url")
+        if g: rec.setdefault("cta_link", g)
+    if not recs: return
+    for rec in recs.values():
+        rec["hl_post_ids"] = json.dumps(rec["hl_post_ids"]); rec["channels"] = sorted(set(rec["channels"]))
+    os.makedirs("tools/sp", exist_ok=True)
+    pathlib.Path(f"tools/sp/queue-{name}.json").write_text(json.dumps({"name": f"queue-{name}", "records": list(recs.values())}, indent=1))
+
+
 def main():
     files = sorted(glob.glob("tools/queue/*.json"))
     if not files:
@@ -119,6 +169,10 @@ def main():
             time.sleep(0.4)
         pathlib.Path(f"tools/queue/results/{name}.json").write_text(json.dumps({"name": name, "at": datetime.datetime.utcnow().isoformat() + "Z", "results": res}, indent=1))
         shutil.move(f, f"tools/queue/done/{pathlib.Path(f).name}")
+        try:
+            social_post_records(name, reqs, res)
+        except Exception as e:
+            print("::warning::Social Post records not queued:", e)
         print(name, "created/linked", sum(1 for x in res if x.get("postId")), "failed", sum(1 for x in res if x.get("error")))
     if bad: print(f"::warning::{bad} request(s) failed; see tools/queue/results")
 

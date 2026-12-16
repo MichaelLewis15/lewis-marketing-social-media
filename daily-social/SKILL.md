@@ -11,6 +11,14 @@ Two posts every day for **Lewis Marketing only** (never a client account): a **m
 - Keep 3+ hours between a day's morning and afternoon post on the same channel (shift the afternoon later if the morning post is late). Evening extras (7 PM) don't count as a slot.
 - Basis: Sprout Social 2026 and Buffer 2026 best-time studies (links in settings.postingTimes). Revisit with our own analytics monthly.
 
+## HighLevel is the source of truth (Michael's decision, Dec 16, 2026)
+The calendar moved into the Lewis Marketing HighLevel sub-account. Where anything below says "hub", read this first:
+- **Posts:** every Lewis Marketing post is a record in the custom object **Social Posts** (`custom_objects.social_posts`). Its key field `post_key` is the post id (`ds-<date>-am`, `hv-<date>`, and so on) and is also the `key` of every request in a `tools/queue/` file, so the queue mirrors each scheduled post into the same record automatically (tools/hl_create.py, then tools/sp_sync.py). Fields: see tools/sp_sync.py. To add or update records directly, push `tools/sp/<name>.json` or use the connector's create-object-record / update-object-record.
+- **App:** the "LM Social Calendar" AI Studio app in the Lewis Marketing sub-account shows and edits these records (calendar, post drawer, hook check, content mix, TikTok, Daily Social, performance, Rules & Guides).
+- **Rules:** `daily-social/RULES.md` is the single rules guide. It is mirrored to the HighLevel Knowledge Base "LM Social Rules" and to Custom Values named "Social ...". Change RULES.md first, then those.
+- **Settings** that used to live in the hub's `dsconfig/settings` (links, UTM patterns, hashtag sets, posting times, voice, hook rule) are Custom Values named "Social ...". "Social Autopilot" (true/false) replaces `settings.autopilot`.
+- The old hub artifact (YLBNhbEhrs7SEkAX7sJ9yi) is a read-only archive from Dec 16, 2026: read it for history, write nothing new there.
+
 ## Fixed facts
 - HighLevel connector: `HighLevel - Lewis Marketing` (search_operations / describe_operation / execute_operation).
 - Sub-account: **Lewis Marketing**, location ID **`Auzaxxusb4MezZd78QIC`** (company `seQi31bh8TKgcHvMgYIx`, user `0T5YzQFGjmXmN5py288b`). Every run first calls `get-location` and stops (log + notify) unless the name trims to "Lewis Marketing".

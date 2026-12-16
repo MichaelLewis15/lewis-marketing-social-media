@@ -10,7 +10,8 @@ Field keys are the object's field keys without the prefix (post_key, title, post
 schedule_at, slot, status, format, channels [list], series, pillar, topic, goal, hook, double_hook, copy_<channel>,
 youtube_title, first_comment, alt_text, media_url, media_916, gbp_image, cover_url, cta_link, hashtags, sources,
 hl_post_ids (JSON string), likes, comments, shares, score, performance (JSON string), qc, notes, made_by, spec_path,
-legacy_id). A record whose post_key already exists is updated (only the fields given); otherwise it is created.
+legacy_id). A record whose post_key already exists is updated (only the fields given; hl_post_ids and channels are merged, and
+fields listed in "_create_only" are only written when the record is new); otherwise it is created.
 Results: tools/sp/results/<name>.json; the queue file moves to tools/sp/done/.
 Lewis Marketing only: the location is fixed and checked.
 """
@@ -23,6 +24,7 @@ API = "https://services.leadconnectorhq.com"
 tok = os.environ.get("HL_TOKEN") or sys.exit("HL_TOKEN missing")
 H = {"Authorization": f"Bearer {tok}", "Version": "2021-07-28", "Accept": "application/json", "Content-Type": "application/json"}
 LIMITS = {"TEXT": 2000}
+PROPS = {}
 
 
 def call(method, path, **kw):
@@ -38,12 +40,13 @@ def call(method, path, **kw):
 
 def existing():
     out, page = {}, 1
+    global PROPS
     while True:
         d = call("POST", f"/objects/{KEY}/records/search", json={"locationId": LOC, "page": page, "pageLimit": 100})
         recs = d.get("records") or []
         for r in recs:
             k = (r.get("properties") or {}).get("post_key")
-            if k: out[k] = r["id"]
+            if k: out[k] = r["id"]; PROPS[k] = r.get("properties") or {}
         if len(recs) < 100: break
         page += 1
     return out
@@ -72,9 +75,18 @@ def main():
         for rec in q.get("records", []):
             k = rec.get("post_key")
             try:
+                create_only = rec.pop("_create_only", [])
                 props = clean(rec)
                 if k in have:
                     props.pop("post_key", None)
+                    for c in create_only: props.pop(c, None)
+                    old = PROPS.get(k, {})
+                    if "hl_post_ids" in props:  # merge channel -> postId maps
+                        try: m = json.loads(old.get("hl_post_ids") or "{}")
+                        except Exception: m = {}
+                        m.update(json.loads(props["hl_post_ids"])); props["hl_post_ids"] = json.dumps(m)
+                    if "channels" in props:
+                        props["channels"] = sorted(set(old.get("channels") or []) | set(props["channels"]))
                     call("PUT", f"/objects/{KEY}/records/{have[k]}?locationId={LOC}", json={"properties": props})
                     res.append({"post_key": k, "id": have[k], "action": "updated"})
                 else:
