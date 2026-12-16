@@ -59,10 +59,10 @@ def clean(props):
 
 
 def main():
-    loc = call("GET", f"/locations/{LOC}")
-    name = ((loc.get("location") or loc).get("name") or "").strip()
-    if name != "Lewis Marketing":
-        sys.exit(f"location check failed: {name!r}")
+    # Lewis Marketing check: the Social Posts object only exists in the Lewis Marketing sub-account
+    sch = call("GET", f"/objects/{KEY}?locationId={LOC}")
+    if ((sch.get("object") or {}).get("locationId")) != LOC:
+        sys.exit("location check failed")
     files = sorted(glob.glob("tools/sp/*.json"))
     if not files: print("nothing queued"); return
     have = existing(); bad = 0
