@@ -1,0 +1,51 @@
+{
+ "format": "list",
+ "style": "holiday",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "music": 3,
+ "eyebrow": "DECEMBER PLATFORM CHANGES",
+ "head1": "4 social media changes this month.",
+ "head2": "One can cut your reach.",
+ "week": "And the one thing to do for each",
+ "items": [
+  {
+   "title": "Bluesky: fix a typo within 5 minutes",
+   "why": "Post editing is in beta. One edit per post, and the edit history shows.",
+   "tag": "BLUESKY",
+   "short": "Bluesky",
+   "vo": "Bluesky: you can now fix a typo within *five minutes*. It's in beta, one edit per post, and the edit history shows."
+  },
+  {
+   "title": "LinkedIn: bold one line, not ten",
+   "why": "Bold text and post previews are rolling out. Bold the takeaway and preview before you post.",
+   "tag": "LINKEDIN",
+   "short": "LinkedIn",
+   "vo": "LinkedIn: bold text and post previews are rolling out. Bold *one* line, the takeaway, and preview before you post."
+  },
+  {
+   "title": "YouTube Shorts: pick your own thumbnail",
+   "why": "Use your face and three words, so the Short makes sense before anyone taps it.",
+   "tag": "YOUTUBE",
+   "short": "YouTube",
+   "vo": "YouTube Shorts: you can pick your own thumbnail now. Use your *face* and three words, so it makes sense before anyone taps."
+  },
+  {
+   "title": "Facebook and Instagram: label realistic AI images",
+   "why": "Unlabeled realistic AI posts are held back from recommendations. Adding the label restores them.",
+   "tag": "META",
+   "short": "AI label",
+   "vo": "And the one that can cut your reach. Facebook and Instagram now hold back unlabeled, realistic AI posts from recommendations. Add the label, and they're eligible again."
+  }
+ ],
+ "cta": "Save this for your January planning.",
+ "cta2": "Sources are in the first comment.",
+ "vo": {
+  "intro": "Four social media changes this month. And *one* of them can cut your reach.",
+  "outro": "Save this for your January planning. The sources are in the first comment."
+ },
+ "gbpTitle": "4 social media changes from December 2026",
+ "out": "daily/video/2026-12-17-trend-2",
+ "note": "Trend radar 2026-12-17, idea 5. Posts Wed Dec 23, 7 PM CT (draft, review). Sources: Bluesky post editing beta, Engadget Dec 15 2026 https://engadget.com/2347301/you-can-now-edit-your-bluesky-posts ; LinkedIn bold text and post previews, Social Media Today Dec 6 2026 https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/ ; YouTube custom Shorts thumbnails, Social Media Today https://socialmediatoday.com/news/youtube-enables-custom-shorts-thumbnails/875687 ; Facebook AI disclosures, Social Media Today Dec 2 2026 https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/ and Instagram creators blog https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+}

@@ -1,0 +1,38 @@
+{
+ "format": "myth",
+ "style": "bold",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "music": 2,
+ "eyebrow": "GOOGLE LISTING MYTHS",
+ "head1": "Opening, moving or closing in 2027?",
+ "head2": "Drop these 3 Google myths first.",
+ "sub2": "The first one can cost a new business its opening month.",
+ "items": [
+  {
+   "myth": "Verify a new Google listing and it shows up tomorrow.",
+   "fact": "Google says it can take up to 30 days to show up consistently in search.",
+   "vo": "Myth: verify a new Google listing and it shows up tomorrow. Fact: Google says it can take up to *thirty days* to show up consistently in search."
+  },
+  {
+   "myth": "Remove a listing and it disappears right away.",
+   "fact": "Google says a removed listing can stay in Search and Maps for a while.",
+   "vo": "Myth: remove a listing and it disappears right away. Fact: Google says a removed listing can *stay* in Search and Maps for a while."
+  },
+  {
+   "myth": "The booking company controls the Book button on your profile.",
+   "fact": "You can now turn partner booking links on or off from your own dashboard.",
+   "vo": "Myth: the booking company controls the Book button on your profile. Fact: you can now turn partner booking links on or off from your *own* dashboard."
+  }
+ ],
+ "cta": "Opening in 2027? Set up your listing a month early.",
+ "cta2": "Send this to someone opening a business.",
+ "vo": {
+  "intro": "Opening, moving or closing in 2027? Drop these three Google myths *first*. The first one can cost a new business its opening month.",
+  "outro": "Opening in 2027? Set up your Google listing a *month* early. And send this to someone who's opening a business."
+ },
+ "gbpTitle": "3 Google listing myths to drop before 2027",
+ "out": "daily/video/2026-12-17-trend-1",
+ "note": "Trend radar 2026-12-17, idea 4 (Howie piece). Posts Tue Dec 22, 7 PM CT (draft, review). Sources: Search Engine Roundtable Dec 17 2026, Google help doc on new or recently verified profiles (up to 30 days) https://www.seroundtable.com/google-maps-listings-30-days-42780.html ; removed listings can linger (same day) https://www.seroundtable.com/recap-12-17-2026-42787.html ; owner controls for partner booking links (Nov 23 2026) https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
+}
