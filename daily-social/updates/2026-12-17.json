@@ -1,0 +1,161 @@
+{
+ "updates": [
+  {
+   "id": "u20261216-january-2027-core-update",
+   "platform": "Google Search",
+   "headline": "Google's December core update began Dec 2, and a January 2027 core update is scheduled",
+   "announced": "2026-12-16",
+   "what": "On Dec 16, Google updated its Search Status Dashboard to say the December 2026 core update was released on Dec 2 and may take up to 3 weeks to complete. The same day, it preannounced a January 2027 core update that focuses on how its systems evaluate content, including freshness. It applies to all locations and languages.",
+   "who": "Any business or organization that gets customers from Google search.",
+   "todo": [
+    "Compare Search Console clicks from before Dec 2 with the weeks since.",
+    "Update pages that are actually out of date (hours, prices, services, staff).",
+    "Wait for each update to finish before making big changes."
+   ],
+   "impact": "high",
+   "source": {
+    "name": "Google Search Status Dashboard: January 2027 core update",
+    "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+   },
+   "also": [
+    {
+     "name": "Google Search Status Dashboard: December 2026 core update",
+     "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+    },
+    {
+     "name": "Search Engine Land",
+     "url": "https://searchengineland.com/google-preannounces-january-2027-core-update-504540"
+    }
+   ],
+   "status": "drafted",
+   "dailyId": "iu-2026-12-21",
+   "at": "2026-12-17T16:10:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261210-demand-gen-december-drop",
+   "platform": "Google Ads",
+   "headline": "Google's December Demand Gen update adds creative resizing and a channel report",
+   "announced": "2026-12-10",
+   "what": "Google's December 2026 Demand Gen drop adds AI image and video enhancements that adapt creative to other formats, a channel performance report with channel prioritization, shoppable ad options and new attribution tools.",
+   "who": "Businesses running Demand Gen (YouTube, Discover, Gmail, display) campaigns.",
+   "todo": [
+    "If you run Demand Gen, check the new channel performance report before shifting budget."
+   ],
+   "impact": "low",
+   "source": {
+    "name": "Google Ads and Commerce blog",
+    "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/"
+   },
+   "also": [],
+   "status": "new",
+   "at": "2026-12-17T16:10:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261209-meta-automatic-events-jan-7",
+   "platform": "Meta (Facebook and Instagram)",
+   "headline": "Reports say Meta will switch older Pixels to Automatic events on Jan 7, 2027 unless you opt out",
+   "announced": "2026-12-09",
+   "what": "Advertisers report in-account notices that Pixels using the older 'track events automatically without code' setting move to Automatic events on Jan 7, 2027, unless they opt out in Events Manager. Meta's public help page describes Automatic events but does not yet carry the date.",
+   "who": "Businesses with a Meta Pixel on their website, especially health, finance and other sensitive categories.",
+   "todo": [
+    "Check Events Manager > dataset > Settings for the notice.",
+    "Decide whether to opt out before Jan 7."
+   ],
+   "impact": "medium",
+   "source": {
+    "name": "Meta Business Help Center: automatic events",
+    "url": "https://www.facebook.com/business/help/555177831677798"
+   },
+   "also": [
+    {
+     "name": "Bolstered Media",
+     "url": "https://bolsteredmedia.com/blogs/insights/meta-automatic-events-pixel-january-2027"
+    },
+    {
+     "name": "adsuploader Meta ads updates",
+     "url": "https://adsuploader.com/blog/meta-ads-updates"
+    }
+   ],
+   "status": "watch",
+   "at": "2026-12-17T16:10:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261217-gbp-new-profiles-30-days",
+   "platform": "Google Business Profile",
+   "headline": "Reports say Google's help now says new or newly verified profiles can take up to 30 days to show consistently",
+   "announced": "2026-12-17",
+   "what": "Search Engine Roundtable reports Google updated a Business Profile help page to say a new or recently verified profile can take up to 30 days to show up consistently in search, and that support teams can't manually change ranking. The official page could not be confirmed from the cloud.",
+   "who": "New businesses and anyone who just verified or re-verified a profile.",
+   "todo": [
+    "Give a new profile 30 days before escalating to support."
+   ],
+   "impact": "low",
+   "source": {
+    "name": "Google Business Profile Help",
+    "url": "https://support.google.com/business/answer/2911778?hl=en"
+   },
+   "also": [
+    {
+     "name": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html"
+    }
+   ],
+   "status": "watch",
+   "at": "2026-12-17T16:10:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261217-gbp-removed-listings-may-persist",
+   "platform": "Google Business Profile",
+   "headline": "Reports say a closed or removed Business Profile may not disappear from Search and Maps right away",
+   "announced": "2026-12-17",
+   "what": "Search Engine Roundtable reports Google's help now says marking a business closed or removing it may not immediately delete it from Google Search or Maps. The official page could not be opened from the cloud to confirm.",
+   "who": "Businesses that closed a location, moved or merged profiles.",
+   "todo": [
+    "After closing or removing a profile, recheck Search and Maps a few weeks later."
+   ],
+   "impact": "low",
+   "source": {
+    "name": "Google Business Profile Help",
+    "url": "https://support.google.com/business/answer/16043467?hl=en"
+   },
+   "also": [
+    {
+     "name": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-business-profile-removal-42778.html"
+    }
+   ],
+   "status": "watch",
+   "at": "2026-12-17T16:10:00Z",
+   "addedBy": "industry-updates"
+  }
+ ],
+ "log": {
+  "id": "2026-12-17-1010-updates",
+  "at": "2026-12-17T16:10:00Z",
+  "mode": "industry-updates",
+  "summary": "1 new high item (Google: December core update began Dec 2; January 2027 core update preannounced) drafted as iu-2026-12-21 for Mon, Dec 21, 7:00 PM (status review, not scheduled). 1 new low item (Demand Gen December drop). 3 on watch (Meta Pixel automatic events Jan 7; two Business Profile help-page changes). Location confirmed Lewis Marketing. Pause off (hub archive). No requested items.",
+  "created": [
+   "u20261216-january-2027-core-update",
+   "u20261210-demand-gen-december-drop",
+   "u20261209-meta-automatic-events-jan-7",
+   "u20261217-gbp-new-profiles-30-days",
+   "u20261217-gbp-removed-listings-may-persist",
+   "Social Posts record iu-2026-12-21 (via tools/sp)",
+   "daily/x/2026-12-21-update/s1-s5.png"
+  ],
+  "scheduled": [],
+  "skipped": [
+   "Dec 18 evening: already has tr-2026-12-18-2. Dec 19-20: weekend. Dec 21 Mon 7 PM chosen.",
+   "AI Max interface tweaks (Ads Liaison posts only), Google Ads call-reporting help edit, UGC Fresh Data docs, Search login-after-30-results (trade press only): low relevance or unconfirmed.",
+   "LinkedIn connection export change (Dec 20) already tracked as watch u20261127; LinkedIn help pages block automated reading, still unconfirmed here.",
+   "December core update: already in updates (u20261124); its Dec 16 status note is folded into the new item."
+  ],
+  "flags": [
+   "Hub is a read-only archive since Dec 16 (SKILL.md), so nothing was written there: updates and this log are in daily-social/updates/, the draft is a HighLevel Social Posts record. The scheduled task prompt still says to write to the hub; it should be updated."
+  ]
+ }
+}

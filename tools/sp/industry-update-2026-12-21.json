@@ -1,0 +1,42 @@
+{
+ "name": "industry-update-2026-12-21",
+ "records": [
+  {
+   "post_key": "iu-2026-12-21",
+   "title": "Two Google search updates, back to back",
+   "post_date": "2026-12-21",
+   "post_time": "7:00 PM",
+   "schedule_at": "2026-12-22T01:00:00.000Z",
+   "slot": "evening",
+   "status": "review",
+   "format": "carousel",
+   "channels": [
+    "facebook",
+    "instagram",
+    "threads",
+    "bluesky",
+    "linkedin"
+   ],
+   "series": "Industry Update",
+   "pillar": "Industry Update \u00b7 Teach",
+   "topic": "google-core-updates-dec-jan",
+   "goal": "Explain a real, officially announced Google change in plain words and give one practical step, so local business owners see Lewis Marketing as the source for search changes.",
+   "hook": "Google search update: if your calls or website visits from Google moved this month, there's a reason.",
+   "copy_facebook": "Google search update: if your calls or website visits from Google moved this month, there's a reason.\n\nOn Dec 16, Google said its December 2026 core update actually started on Dec 2 and may take up to 3 weeks to finish. The same day, Google announced another core update for January 2027, focused on how it evaluates content, including freshness.\n\nWhat it means: rankings can shift during these updates even when nothing on your site is broken. A dip is a reason to look, not to panic.\n\nOne thing to do this week: compare your Search Console clicks from before Dec 2 with the weeks since, then update any page that's out of date, like hours, prices, services or staff.\n\nGoogle's announcements are in the first comment.\n\n#SEO #LocalSEO #NWIowa",
+   "copy_instagram": "Google search update: two core updates, back to back.\n\nGoogle said on Dec 16 that its December core update started Dec 2 and may take up to 3 weeks. A January 2027 core update is already scheduled, focused on how Google evaluates content, including freshness.\n\nIf your Google traffic moved this month, that may be why. It doesn't mean something is broken.\n\nThis week: compare Search Console clicks from before Dec 2 with the weeks since, and update anything out of date on your site (hours, prices, services, staff).\n\nGoogle's announcements are linked in the first comment.\n\n#SEO #LocalSEO #SmallBusinessTips #NWIowa #LewisMarketing",
+   "copy_threads": "Google search update: Google says its December core update started Dec 2 (up to 3 weeks to finish), and a January 2027 core update is already scheduled. If your Google traffic moved this month, that may be why. This week, compare Search Console clicks before and after Dec 2 and fix anything out of date on your site.\n\n#SEO",
+   "copy_bluesky": "Google search update: the December core update started Dec 2, and Google has already scheduled a January 2027 core update. Compare your Search Console clicks before and after Dec 2, and fix out-of-date pages.\n\n#SEO",
+   "copy_linkedin": "Google search update: two core updates, back to back.\n\nOn Dec 16, Google updated its Search Status Dashboard to say the December 2026 core update was released on Dec 2 and may take up to 3 weeks to complete. The same day, Google preannounced a January 2027 core update that focuses on how its systems evaluate content, including freshness.\n\nFor business owners, that means search rankings and traffic from Google may keep moving into the new year. A change during a core update doesn't automatically mean something is wrong with your website.\n\nThe practical move this week: compare your Search Console clicks from before Dec 2 with the weeks since, and update the pages that are actually out of date, such as hours, prices, services and staff. Changing only the date on a page isn't a real update.\n\nGoogle's announcements are in the first comment.\n\n#SEO #GoogleSearch #SmallBusiness",
+   "first_comment": "Google's update on the December 2026 core update: https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X\nGoogle's January 2027 core update announcement: https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp\n\nWant a quick read on how your website is doing before January? Run our free 60-second website test: https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=daily-social&utm_content=piu-2026-12-21",
+   "alt_text": "Five-slide Lewis Marketing carousel about Google search updates. The blue cover reads Two Google search updates, back to back, announced Dec 16, 2026 by Google Search, with Howie the robot pointing at the headline. Slides explain what changed (the December 2026 core update began Dec 2 and a January 2027 core update is scheduled), who it affects (any business that gets customers from Google search), and what to do this week (compare Search Console clicks before and after Dec 2, update out-of-date pages). The navy last slide lists the Google sources, with Howie smiling and waving.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-21-update/s1.png",
+   "cta_link": "https://lewismarketingoc.com/test-your-website/",
+   "hashtags": "#SEO #LocalSEO #SmallBusinessTips #NWIowa #LewisMarketing #GoogleSearch #SmallBusiness",
+   "sources": "Google Search Status Dashboard, December 2026 core update (updated Dec 16, 2026): https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X | Google Search Status Dashboard, January 2027 core update (Dec 16, 2026): https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp | Google Search Central, core updates: https://developers.google.com/search/docs/appearance/core-updates",
+   "qc": "tools/qc.py copy: ok, 0 errors, 0 warnings (Dec 17, 2026)",
+   "made_by": "industry-updates",
+   "spec_path": "daily-social/extras/2026-12-21-update.json",
+   "notes": "Draft for Michael's approval; not scheduled. Industry Update u20261216-january-2027-core-update. Carousel slides: https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-21-update/s1.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-21-update/s2.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-21-update/s3.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-21-update/s4.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-21-update/s5.png . Per the HighLevel carousel limit, post as a swipe reel (or slide 1 only); LinkedIn needs a PDF of the slides attached by hand. Story tip: share slide 4 (What to do this week) to Stories with a link sticker to the Search Status Dashboard. If the December update has finished by Dec 21, the copy still holds (it says the update started Dec 2 and may take up to 3 weeks)."
+  }
+ ]
+}

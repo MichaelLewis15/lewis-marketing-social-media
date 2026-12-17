@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-21-update",
+ "theme": "update",
+ "eyebrow": "WHAT CHANGED",
+ "tag": "GOOGLE SEARCH",
+ "date_line": "Announced Dec 16, 2026 by Google Search",
+ "head": [
+  [
+   "TWO GOOGLE",
+   "ink"
+  ],
+  [
+   "SEARCH UPDATES,",
+   "ink"
+  ],
+  [
+   "BACK TO BACK.",
+   "blue"
+  ]
+ ],
+ "sub": "Google's December core update started Dec 2, and a January 2027 core update is already scheduled.",
+ "slides": [
+  {
+   "title": "What changed",
+   "body": "On Dec 16, Google said its December 2026 core update began Dec 2 and may take up to 3 weeks.\nThe same day, it preannounced a January 2027 core update focused on how it evaluates content, including freshness.",
+   "tip": "Google posts each start and finish on its Search Status Dashboard."
+  },
+  {
+   "title": "Who it affects",
+   "body": "Any business that gets customers from Google search.\nEspecially sites whose Google traffic shifted in early December without a clear reason."
+  },
+  {
+   "title": "What to do this week",
+   "body": "Compare your Search Console clicks from before Dec 2 with the weeks since.\nUpdate pages that are out of date: hours, prices, services and staff.",
+   "tip": "Don't just change the date on a page. Fix what is actually out of date."
+  }
+ ],
+ "cta": {
+  "head": "Questions about this change?",
+  "sub": "Google's announcements are linked in the first comment.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "Google Search Status Dashboard, Dec 16, 2026",
+  "Google Search Central: core updates"
+ ]
+}
