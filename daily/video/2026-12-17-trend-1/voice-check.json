@@ -1,0 +1,53 @@
+[
+ {
+  "scene": 0,
+  "text": "Opening, moving or closing in 2027? Drop these three Google myths first. The first one can cost a new business its opening month.",
+  "spoken": "Opening, moving or closing in 2027? Drop these three Google myths first. The first one can cost a new business its opening month.",
+  "heard": "Opening, moving, or closing in 2027. Drop these three Google myths first. The first one can cost a new business it's opening month.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "its -> it s"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Myth: verify a new Google listing and it shows up tomorrow. Fact: Google says it can take up to thirty days to show up consistently in search.",
+  "spoken": "Myth: verify a new Google listing and it shows up tomorrow. Fact: Google says it can take up to thirty days to show up consistently in search.",
+  "heard": "Myth. Verify a new Google listing, and it shows up tomorrow. Fact. Google says it can take up to 30 days to show up consistently in search.",
+  "match": 0.964,
+  "ok": true,
+  "diffs": [
+   "thirty -> 30"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Myth: remove a listing and it disappears right away. Fact: Google says a removed listing can stay in Search and Maps for a while.",
+  "spoken": "Myth: remove a listing and it disappears right away. Fact: Google says a removed listing can stay in Search and Maps for a while.",
+  "heard": "Myth. Remove a listing and it disappears right away. Vagged. Google says a removed listing can stay in search and maps for a while.",
+  "match": 0.961,
+  "ok": true,
+  "diffs": [
+   "fact -> vagged"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Myth: the booking company controls the Book button on your profile. Fact: you can now turn partner booking links on or off from your own dashboard.",
+  "spoken": "Myth: the booking company controls the Book button on your profile. Fact: you can now turn partner booking links on or off from your own dashboard.",
+  "heard": "Myth. The booking company controls the book button on your profile. Fact. You can now turn partner booking links on or off from your own dashboard.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Opening in 2027? Set up your Google listing a month early. And send this to someone who's opening a business.",
+  "spoken": "Opening in 2027? Set up your Google listing a month early. And send this to someone who's opening a business.",
+  "heard": "opening in 2027, set up your Google listing a month early, and send this to someone who's opening a business.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

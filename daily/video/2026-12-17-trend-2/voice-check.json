@@ -1,0 +1,65 @@
+[
+ {
+  "scene": 0,
+  "text": "Four social media changes this month. And one of them can cut your reach.",
+  "spoken": "Four social media changes this month. And one of them can cut your reach.",
+  "heard": "for social media changes this month. And one of them can cut your reach.",
+  "match": 0.991,
+  "ok": true,
+  "diffs": [
+   "four -> for"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Bluesky: you can now fix a typo within five minutes. It's in beta, one edit per post, and the edit history shows.",
+  "spoken": "Bluesky: you can now fix a typo within five minutes. It's in beta, one edit per post, and the edit history shows.",
+  "heard": "Blue Sky. You can now fix a typo within 5 minutes. It's in beta one edit proposed and the edit history shows.",
+  "match": 0.941,
+  "ok": true,
+  "diffs": [
+   "bluesky -> blue sky",
+   "five -> 5",
+   "per post -> proposed"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "LinkedIn: bold text and post previews are rolling out. Bold one line, the takeaway, and preview before you post.",
+  "spoken": "LinkedIn: bold text and post previews are rolling out. Bold one line, the takeaway, and preview before you post.",
+  "heard": "Linked in. Old text and post previews are rolling out. Hold one line, the takeaway, and preview before you post.",
+  "match": 0.983,
+  "ok": true,
+  "diffs": [
+   "linkedin bold -> linked in old",
+   "bold -> hold"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "YouTube Shorts: you can pick your own thumbnail now. Use your face and three words, so it makes sense before anyone taps.",
+  "spoken": "YouTube Shorts: you can pick your own thumbnail now. Use your face and three words, so it makes sense before anyone taps.",
+  "heard": "YouTube shorts. You can pick your own thumbnail now. Use your face and three words so it makes sense before anyone taps.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "And the one that can cut your reach. Facebook and Instagram now hold back unlabeled, realistic AI posts from recommendations. Add the label, and they're eligible again.",
+  "spoken": "And the one that can cut your reach. Facebook and Instagram now hold back unlabeled, realistic A.I. posts from recommendations. Add the label, and they're eligible again.",
+  "heard": "and the one that can cut your reach. Facebook and Instagram now hold back unlabeled realistic AI posts from recommendations. Add the label and they're eligible again.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "Save this for your January planning. The sources are in the first comment.",
+  "spoken": "Save this for your January planning. The sources are in the first comment.",
+  "heard": "Save this for your January planning. The sources are in the first comment.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
