@@ -1,0 +1,27 @@
+{
+ "name": "hlw-2026-12-18-details",
+ "records": [
+  {
+   "post_key": "hlw-2026-12-18",
+   "title": "HighLevel Weekly: Dec 14-18, 2026",
+   "series": "HighLevel Weekly",
+   "pillar": "Teach",
+   "slot": "afternoon",
+   "status": "scheduled",
+   "format": "video",
+   "goal": "Show HighLevel users what shipped this week; booked calls for setup help",
+   "hook": "5 HighLevel updates shipped this week, including AI-built workflows.",
+   "double_hook": false,
+   "spec_path": "daily-social/hl-weekly/specs/2026-12-18.json",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/cover916.jpg",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v916.mp4",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v169.mp4",
+   "gbp_image": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/gbp.png",
+   "hashtags": "#HighLevel #GoHighLevel #MarketingAutomation #NWIowa #LewisMarketing",
+   "sources": "https://highlevel.canny.io/changelog https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services https://ideas.gohighlevel.com/announcements/geo-permissions-manage-where-your-business-can-call-and-text https://ideas.gohighlevel.com/announcements/meta-conversion-api-custom-events-event-source-url-event-id https://ideas.gohighlevel.com/announcements/a-simpler-way-to-add-tools-in-the-ai-agent-action https://ideas.gohighlevel.com/announcements/workflows-api-mcp-now-in-labs-turn-it-on-and-let-ai-build-your-workflows",
+   "qc": "copy qc ok (0 errors, 0 warnings); render qc ok",
+   "made_by": "highlevel-weekly",
+   "notes": "{\"style\": \"light\", \"format\": \"list\", \"howie\": true, \"voice\": true, \"music\": 3, \"sizes\": {\"916\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v916.mp4\", \"169\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v169.mp4\", \"45\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v45.mp4\", \"11\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v11.mp4\"}, \"hookTest\": {\"a\": {\"hook\": \"5 HighLevel updates shipped this week, including AI-built workflows.\", \"type\": \"number\"}, \"b\": {\"hook\": \"Could AI build your HighLevel workflows? This week, it can.\", \"type\": \"question\"}, \"brandGets\": \"a\", \"started\": \"2026-12-18\"}, \"media_by_channel\": \"16:9 to Facebook, Instagram, Threads, LinkedIn, Bluesky, YouTube (Dec 15 standard); 9:16 to TikTok; gbp.png to Google Business\", \"render\": \"tools/render/results/2026-12-18.json ok, qc clean, voiceCheck ok (A and B)\"}"
+  }
+ ]
+}
