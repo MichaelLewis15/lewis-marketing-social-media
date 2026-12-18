@@ -1,0 +1,80 @@
+[
+ {
+  "scene": 0,
+  "text": "Five HighLevel updates shipped this week. The last one lets AI build your workflows.",
+  "spoken": "Five High Level updates shipped this week. The last one lets A.I. build your workflows.",
+  "heard": "five high level updates shipped this week. The last one lets A .I. build your workflows.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "ai -> a i"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "When you create a blocked slot, you can now block the whole calendar, add a note for your team, and use blocked slots in Field Services.",
+  "spoken": "When you create a blocked slot, you can now block the whole calendar, add a note for your team, and use blocked slots in Field Services.",
+  "heard": "When you create a block slot, you can now block the whole calendar, add a note for your team, and use block slots in field services.",
+  "match": 0.981,
+  "ok": true,
+  "diffs": [
+   "blocked -> block",
+   "blocked -> block"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Geo Permissions let agencies choose which countries can receive outbound texts and calls. That helps cut fraud and keeps you compliant.",
+  "spoken": "Geo Permissions let agencies choose which countries can receive outbound texts and calls. That helps cut fraud and keeps you compliant.",
+  "heard": "Geo -permissions let agencies choose which countries can receive outbound texts and calls. It helps cut fraud and keeps you compliant.",
+  "match": 0.982,
+  "ok": true,
+  "diffs": [
+   "that -> it"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "The Meta Conversion API action now sends your own event names, like Demo Booked, so your ads can optimize for what actually matters to you.",
+  "spoken": "The Meta Conversion A.P.I. action now sends your own event names, like Demo Booked, so your ads can optimize for what actually matters to you.",
+  "heard": "The meta -conversion AP, I. Action now sends your own event names, like demo booked, so your ads can optimize for what actually matters to you.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "api -> ap i"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "In the AI Agent action, you can now tick several tools and add them in one click. The AI fills in most of the values for you.",
+  "spoken": "In the A.I. Agent action, you can now tick several tools and add them in one click. The A.I. fills in most of the values for you.",
+  "heard": "In the AI agent action, you can now take several tools and add them in one click. The AI fills in most of the values for you.",
+  "match": 0.979,
+  "ok": true,
+  "diffs": [
+   "tick -> take"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "And the big one: the Workflows API and M C P are now in Labs on every plan. Connect an AI assistant, and it can build your workflows with you.",
+  "spoken": "And the big one: the Workflows A.P.I. and M C P are now in Labs on every plan. Connect an A.I. assistant, and it can build your workflows with you.",
+  "heard": "and the big one. The workflows API and MCP are now in labs on every plan. Connect an AI assistant and it can build your workflows with you.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "m c p -> mcp"
+  ]
+ },
+ {
+  "scene": 6,
+  "text": "Want these set up in your account? The link is in the comments.",
+  "spoken": "Want these set up in your account? The link is in the comments.",
+  "heard": "Want the setup in your account? The link is in the comments.",
+  "match": 0.979,
+  "ok": true,
+  "diffs": [
+   "these set up -> the setup"
+  ]
+ }
+]
