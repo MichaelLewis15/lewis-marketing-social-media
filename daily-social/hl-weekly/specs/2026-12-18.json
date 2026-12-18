@@ -1,0 +1,39 @@
+{
+ "week": "Dec 14-18, 2026",
+ "format": "list",
+ "style": "light",
+ "music": 3,
+ "voice": true,
+ "howie": true,
+ "out": "daily/hl-weekly/2026-12-18",
+ "eyebrow": "NEW IN HIGHLEVEL",
+ "head1": "5 HighLevel updates",
+ "head2": "that shipped this week",
+ "items": [
+  {"title": "Block a whole calendar in one step", "short": "Calendars", "why": "Blocked slots can now block an entire calendar, carry a note for your team, and work in Field Services.", "tag": "Update",
+   "vo": "When you create a blocked slot, you can now block the *whole* calendar, add a note for your team, and use blocked slots in Field Services."},
+  {"title": "Control where your business calls and texts", "short": "Geo limits", "why": "Agencies choose which countries can get outbound texts and calls, to cut fraud and stay compliant.", "tag": "New",
+   "vo": "Geo Permissions let agencies choose which *countries* can receive outbound texts and calls. That helps cut fraud and keeps you compliant."},
+  {"title": "Track your own events in Meta ads", "short": "Meta events", "why": "The Meta Conversion API action now sends custom event names like DemoBooked, plus event ID and source URL.", "tag": "Update",
+   "vo": "The Meta Conversion API action now sends your *own* event names, like Demo Booked, so your ads can optimize for what actually matters to you."},
+  {"title": "Give your AI Agent tools in one click", "short": "AI tools", "why": "Pick several tools at once in the AI Agent action. The AI fills in most values, so there are fewer forms.", "tag": "New",
+   "vo": "In the AI Agent action, you can now tick several tools and add them in *one* click. The AI fills in most of the values for you."},
+  {"title": "Let AI build your workflows", "short": "AI workflows", "why": "Workflows API and MCP are now in Labs on every plan. Connect an AI assistant and build workflows with it.", "tag": "Labs",
+   "vo": "And the big one: the Workflows API and M C P are now in Labs on *every* plan. Connect an AI assistant, and it can build your workflows with you."}
+ ],
+ "cta": "Want these set up in your account?",
+ "cta2": "Link in the comments.",
+ "vo": {
+  "intro": "Five HighLevel updates shipped this week. The last one lets AI build your *workflows*.",
+  "outro": "Want these set up in your account? The link is in the comments."
+ },
+ "variants": {
+  "b": {
+   "head1": "Could AI build your workflows?",
+   "head2": "In HighLevel, now it can",
+   "vo": {"intro": "Could AI build your HighLevel workflows for you? This week, it *can*. Here is what shipped."}
+  }
+ },
+ "gbpTitle": "5 updates from this week",
+ "note": "Light look (holiday is on the 7 PM video today and cards on Dec 19; bold was last week's look for this series). Howie back in (out Dec 11). Hook test: A number, B question; brand accounts get A (Dec 4 gave brand B). Single hook. Sources: HighLevel changelog Dec 16-18, 2026."
+}
