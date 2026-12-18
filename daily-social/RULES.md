@@ -2,7 +2,7 @@
 
 The single source for every rule that governs Lewis Marketing's own social media. It is copied into HighLevel (Lewis Marketing sub-account) in three places: the "LM Social Rules" Knowledge Base, Custom Values that start with "Social", and the Rules & Guides tab of the LM Social Calendar app in AI Studio. When a rule changes, change it here first, then in those three places.
 
-Last updated: Dec 16, 2026.
+Last updated: Dec 18, 2026.
 
 ## 1. Scope and safety
 - Lewis Marketing's own accounts only (sub-account "Lewis Marketing", location Auzaxxusb4MezZd78QIC). Never post to, edit or schedule in a client sub-account.
@@ -49,6 +49,13 @@ Last updated: Dec 16, 2026.
 - Never use generic hashtags (#reels, #fyp, #viral, #explore). Hashtags go at the end, never mid-sentence.
 - Hashtag sets: audience #SmallBusinessTips #SmallBusinessOwner #LocalBusiness #SmallBusinessMarketing; local #NWIowa #Siouxland #SiouxCenter #OrangeCityIowa #IowaSmallBusiness; brand #LewisMarketing; series #BehindTheStorefront #TheMarketingLens.
 - Carousels: HighLevel's API keeps only the first image on scheduled multi-image posts. Render carousels as a swipe-style reel; for LinkedIn, attach the PDF in the Social Planner by hand.
+
+### 5b. AI labels and organic reach (checked Dec 18, 2026)
+- Meta, TikTok and YouTube say an AI label does not reduce distribution. What loses reach is realistic AI content posted without the label: Instagram removes it from recommendations to new audiences (and whole profiles for repeat offenders), Facebook can cut a Page's distribution, TikTok can remove it, and YouTube can add the label itself or penalize the channel.
+- Labels are required only for realistic AI content: a real or realistic-looking person, place or event that did not happen, or AI music that is the focus. Our branded graphics, the animated Howie and the rendered 3D Howie are clearly stylized and need no label. Using AI for scripts, captions, titles, thumbnails or infographics needs no label.
+- Never strip or hide a label a platform requires. If a post ever shows a realistic AI person, scene or voice clone, turn on the platform's AI label.
+- Our renders carry no AI provenance (C2PA or IPTC "AI-generated") to begin with; tools/clean_media.py also strips encoder and settings tags from every new render.
+- What actually drives organic reach on each platform: original content (Facebook and Instagram demote reposted or lightly edited content; YouTube demonetizes mass-produced, repetitive videos), varied designs and formats, real people (Michael and the team on camera, client stories), replies in the first hour, saves and shares.
 
 ## 6. Posting times (America/Chicago)
 - Two posts a day, morning and afternoon, on Facebook, Instagram, Threads and Bluesky. Keep at least 3 hours between them on the same channel.

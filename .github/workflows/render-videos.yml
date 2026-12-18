@@ -52,6 +52,8 @@ jobs:
       - name: Render
         if: steps.specs.outputs.list != ''
         run: python3 tools/render_specs.py ${{ steps.specs.outputs.list }}
+      - name: Strip tool metadata from new media
+        run: python3 tools/clean_media.py || true
       - name: Save renders
         if: always() && steps.specs.outputs.list != ''
         run: |
