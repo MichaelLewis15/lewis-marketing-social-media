@@ -1,0 +1,40 @@
+{
+ "name": "extra-series-2027-01-04-playbook",
+ "records": [
+  {
+   "post_key": "xs-2027-01-04-playbook",
+   "title": "Industry Playbook: agriculture businesses",
+   "post_date": "2027-01-04",
+   "post_time": "7:00 PM",
+   "schedule_at": "2027-01-05T01:00:00.000Z",
+   "slot": "evening",
+   "status": "review",
+   "format": "carousel",
+   "channels": [
+    "facebook",
+    "instagram",
+    "threads",
+    "bluesky"
+   ],
+   "series": "Industry Playbook",
+   "pillar": "Industry Playbook \u00b7 Teach",
+   "topic": "industry-playbook-agriculture",
+   "goal": "Give Northwest Iowa ag retailers, co-ops, dealers and ag service businesses five practical marketing moves, so they see Lewis Marketing as the agency that understands their season and their hiring.",
+   "hook": "Agriculture business marketing: when the season hits, growers call the people they already know.",
+   "copy_facebook": "Agriculture business marketing: when the season hits, growers call the people they already know.\n\nFive moves for ag retailers, co-ops, dealers and ag service businesses in Northwest Iowa:\n\n1. Put your people up front. Purdue research finds farmers value their relationship with their salesperson more than with the company. Post your reps by name, with their territory and a direct number.\n2. Keep Google right at crunch time. Set Special hours for planting, harvest and holidays, and add fresh photos of your yard and crew.\n3. Post what's happening in the field: conditions, plot results, equipment walkarounds and short how-to videos.\n4. Make your job posts easy to find. In AgCareers.com research, only 32% of job seekers said they would apply to a post without salary details. List the pay, location and duties on your own careers page.\n5. Track what brings in calls and orders, and compare season to season.\n\nSwipe through the playbook. Sources and our content help are in the first comment.\n\n#AgMarketing #AgBusiness #NWIowa",
+   "copy_instagram": "Agriculture business marketing: 5 moves to be the first call when the season hits.\n\n1. Put your reps up front, by name, with a direct number. Purdue research finds farmers value the salesperson relationship most.\n2. Keep your Google hours right through planting and harvest.\n3. Post what's happening in the field, not stock photos.\n4. Put the pay range on job posts. In AgCareers.com research, only 32% of job seekers said they'd apply without salary details.\n5. Track calls and orders season to season.\n\nSwipe for the full playbook. Sources are linked in the first comment.\n\n#AgMarketing #AgBusiness #SmallBusinessMarketing #NWIowa #LewisMarketing",
+   "copy_threads": "Agriculture business marketing, in 5 moves: put your reps up front by name, keep Google hours right through planting and harvest, post what's happening in the field, list the pay range on every job post, and track calls and orders season to season. Swipe for the full playbook.\n\n#AgMarketing",
+   "copy_bluesky": "Agriculture business marketing: put your reps up front, keep Google hours right through planting and harvest, post from the field, list pay on job posts, and track calls season to season.\n\n#AgMarketing #NWIowa",
+   "first_comment": "Want help getting your ag business found by growers and new hires? Here's how we help: https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=daily-social&utm_content=pxs-2027-01-04-playbook\n\nSources: Purdue Center for Food and Agricultural Business, farmer perceptions of dealers and retailers: https://agribusiness.purdue.edu/2025/10/30/how-u-s-farmers-perceive-agricultural-dealers-and-retailers-insights-from-2017-to-2025/\nAgCareers.com Application Motivation Survey: https://m.agcareers.com/employers/resource-library/news/agcareers-research-centers-on-salary-as-a-key-talent-sustainability-component.htm",
+   "alt_text": "Seven-slide Lewis Marketing Industry Playbook carousel on agriculture business marketing. The navy cover reads Be the first call when the season hits, with Howie the robot pointing at the headline. Slides cover five moves: put your people up front, keep Google right at crunch time, post what's happening in the field, make your job posts easy to find, and track what brings in calls and orders, each with a one-line tip. The blue last slide asks Want more calls from growers? and lists the sources, with Howie smiling and waving.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s1.png",
+   "cta_link": "https://www.lewismarketingoc.com/content-marketing/",
+   "hashtags": "#AgMarketing #AgBusiness #SmallBusinessMarketing #NWIowa #LewisMarketing",
+   "sources": "Purdue Center for Food and Agricultural Business, How U.S. farmers perceive agricultural dealers and retailers (Oct 30, 2025): https://agribusiness.purdue.edu/2025/10/30/how-u-s-farmers-perceive-agricultural-dealers-and-retailers-insights-from-2017-to-2025/ | Purdue 2025 Large Commercial Producer survey, as reported by Farms.com (Jul 14, 2026): https://www.farms.com/ag-industry-news/study-finds-farmers-trust-agriculture-news-sources-and-peers-464.aspx | AgCareers.com Application Motivation Survey (Apr 17, 2025): https://m.agcareers.com/employers/resource-library/news/agcareers-research-centers-on-salary-as-a-key-talent-sustainability-component.htm | Google Business Profile Help, business hours: https://support.google.com/business/answer/15300403 | Google Search Central, JobPosting structured data: https://developers.google.com/search/docs/appearance/structured-data/job-posting",
+   "qc": "tools/qc.py copy: ok, 0 errors, 0 warnings; image check on all 7 slides: ok (Dec 18, 2026)",
+   "made_by": "extra-series",
+   "spec_path": "daily-social/extras/2027-01-04-playbook.json",
+   "notes": "Draft for Michael's approval; not scheduled. Industry: Agriculture businesses. Dated Mon Jan 4, 2027 because next week's Tuesday (Dec 22) and Monday (Dec 21) 7 PM evenings already hold drafts (trend radar tr-2026-12-17-1 and Industry Update iu-2026-12-21) and Dec 24 to Jan 1 is the quiet stretch; move it if you prefer. Carousel slides: https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s1.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s2.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s3.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s4.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s5.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s6.png https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-04-playbook/s7.png . Per the HighLevel carousel limit, post as a swipe reel (or slide 1 only). Story tip: share slide 5 (job posts) to Stories with a poll sticker: Do your job posts list the pay?"
+  }
+ ]
+}
