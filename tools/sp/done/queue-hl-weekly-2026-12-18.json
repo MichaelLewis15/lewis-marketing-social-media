@@ -1,0 +1,52 @@
+{
+ "name": "queue-hl-weekly-2026-12-18",
+ "records": [
+  {
+   "post_key": "hlw-2026-12-18",
+   "status": "scheduled",
+   "made_by": "queue:hl-weekly-2026-12-18",
+   "hl_post_ids": "{\"facebook\": \"6b2579a1be7d9391058899ca\", \"instagram\": \"6b2579a2c15dea595a0c3c2c\", \"instagram_b\": \"6b2579a38abbbda579c761a1\", \"threads\": \"6b2579a393f2f9b07d8f39aa\", \"threads_b\": \"6b2579a4c15dea595a0c3fbe\", \"linkedin\": \"6b2579a5867e53a3748c9937\", \"linkedin_b\": \"6b2579a50ca0e62c09233a0a\", \"bluesky\": \"6b2579a6c15dea595a0c427f\", \"youtube\": \"6b2579a6b6f3692d3b7cddbd\", \"youtube_b\": \"6b2579aa78ae25941d6f3f64\", \"tiktok\": \"6b2579abf09f266e1a960e46\", \"tiktok_b\": \"6b2579acb72a46986ad0bc83\", \"gbp\": \"6b2579ac730913203b334fb4\"}",
+   "channels": [
+    "bluesky",
+    "facebook",
+    "gbp",
+    "instagram",
+    "instagram_b",
+    "linkedin",
+    "linkedin_b",
+    "threads",
+    "threads_b",
+    "tiktok",
+    "tiktok_b",
+    "youtube",
+    "youtube_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-18T20:30:00.000Z",
+   "post_date": "2026-12-18",
+   "post_time": "2:30 PM",
+   "copy_facebook": "5 HighLevel updates shipped this week, including AI-built workflows.\n\n1. Blocked slots can now block a whole calendar, carry a note for your team, and work in Field Services.\n2. Geo Permissions let agencies choose which countries can receive outbound texts and calls, to cut down on fraud like SMS and voice pumping. Sub-accounts can use the agency list or their own.\n3. The Meta Conversion API workflow action now takes your own event names (like DemoBooked), plus optional event ID and event source URL fields. Add a fresh action to existing workflows to see them.\n4. In the AI Agent action, you can tick several tools and add them in one click. The AI sets most tool values by default, so there are fewer forms to fill in.\n5. The Workflows API and MCP are now in Labs on every plan. Turn it on in Settings > Labs, connect an AI assistant, and it can build and change workflows with you.\n\nWant these set up in your account? Book a call with Lewis Marketing. The link is in the first comment.\n\n#HighLevel #MarketingAutomation #NWIowa",
+   "hook": "5 HighLevel updates shipped this week, including AI-built workflows.",
+   "title": "5 HighLevel updates shipped this week, including AI-built workflows.",
+   "first_comment": "This week's HighLevel release notes: https://highlevel.canny.io/changelog  Want help setting any of these up? https://lewismarketingoc.com/?utm_source=social&utm_medium=comment&utm_campaign=highlevel-weekly&utm_content=phlw-2026-12-18",
+   "alt_text": "Widescreen video: What's new in HighLevel, Dec 14-18, 2026, in Lewis Marketing's clean light look (off-white page, navy type, yellow highlighter) with Howie, the Lewis Marketing robot, and a voiceover with captions. Five updates: Block a whole calendar in one step; Control where your business calls and texts; Track your own events in Meta ads; Give your AI Agent tools in one click; Let AI build your workflows.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v169.mp4",
+   "format": "video",
+   "copy_instagram": "5 HighLevel updates shipped this week, including AI-built workflows.\n\n1. Blocked slots can now block a whole calendar, carry a note for your team, and work in Field Services.\n2. Geo Permissions let agencies choose which countries can receive outbound texts and calls, to cut down on fraud like SMS and voice pumping. Sub-accounts can use the agency list or their own.\n3. The Meta Conversion API workflow action now takes your own event names (like DemoBooked), plus optional event ID and event source URL fields. Add a fresh action to existing workflows to see them.\n4. In the AI Agent action, you can tick several tools and add them in one click. The AI sets most tool values by default, so there are fewer forms to fill in.\n5. The Workflows API and MCP are now in Labs on every plan. Turn it on in Settings > Labs, connect an AI assistant, and it can build and change workflows with you.\n\nWant these set up in your account? The link to book a call is in the first comment.\n\n#HighLevel #GoHighLevel #MarketingAutomation #NWIowa #LewisMarketing",
+   "copy_threads": "5 HighLevel updates shipped this week, including AI-built workflows.\n\nAlso new: block a whole calendar with a note, Geo Permissions for outbound texts and calls, custom Meta Conversion API events, and adding several AI Agent tools in one click.\n\nWant them set up? Link in the first comment. #HighLevel",
+   "copy_linkedin": "5 HighLevel updates shipped this week, including AI-built workflows.\n\nEvery Friday I go through the HighLevel changelog so you don't have to. Here is what shipped this week:\n\n1. Block a whole calendar (with a note) when you add a blocked slot.\n2. Geo Permissions: choose which countries can get outbound texts and calls.\n3. Custom event names in the Meta Conversion API action.\n4. Add several AI Agent tools in one click.\n5. Workflows API and MCP in Labs on every plan, so an AI assistant can build workflows with you.\n\nThe one I'd look at first is number 5. If you already use an AI assistant, you can now connect it to your HighLevel sub-account and have it help build and change your workflows, instead of clicking through every trigger and action by hand. It's a Labs feature, so you turn it on in Settings > Labs, and it can take up to 15 minutes to switch on.\n\nNumber 3 matters if you run Meta ads: you can send the events that actually matter to your business, like a booked demo, instead of picking from Meta's standard list.\n\nIf you want any of these set up in your account, the link is in the first comment.\n\n#HighLevel #MarketingAutomation #SmallBusiness",
+   "copy_bluesky": "5 HighLevel updates this week: Workflows API and MCP in Labs (AI can build workflows), custom Meta Conversion API events, AI Agent tools in one click, Geo Permissions, and whole-calendar blocks. #HighLevel",
+   "copy_youtube": "5 HighLevel updates shipped this week, including AI-built workflows.\n\nEvery Friday I go through the HighLevel changelog so you don't have to. Here is what shipped this week:\n\n1. Block a whole calendar (with a note) when you add a blocked slot.\n2. Geo Permissions: choose which countries can get outbound texts and calls.\n3. Custom event names in the Meta Conversion API action.\n4. Add several AI Agent tools in one click.\n5. Workflows API and MCP in Labs on every plan, so an AI assistant can build workflows with you.\n\nThe one I'd look at first is number 5. If you already use an AI assistant, you can now connect it to your HighLevel sub-account and have it help build and change your workflows, instead of clicking through every trigger and action by hand. It's a Labs feature, so you turn it on in Settings > Labs, and it can take up to 15 minutes to switch on.\n\nNumber 3 matters if you run Meta ads: you can send the events that actually matter to your business, like a booked demo, instead of picking from Meta's standard list.\n\nIf you want any of these set up in your account, book a call: https://lewismarketingoc.com/?utm_source=youtube&utm_medium=social&utm_campaign=highlevel-weekly&utm_content=phlw-2026-12-18\n\nThis week's HighLevel release notes: https://highlevel.canny.io/changelog\nLewis Marketing: https://lewismarketingoc.com/?utm_source=youtube&utm_medium=social&utm_campaign=highlevel-weekly&utm_content=phlw-2026-12-18\n\n#HighLevel #GoHighLevel #MarketingAutomation",
+   "youtube_title": "What's New in HighLevel: Dec 14-18, 2026",
+   "copy_tiktok": "HighLevel updates this week. 5 HighLevel updates shipped this week, including AI-built workflows.\n\n1. Blocked slots can now block a whole calendar, carry a note for your team, and work in Field Services.\n2. Geo Permissions let agencies choose which countries can receive outbound texts and calls, to cut down on fraud like SMS and voice pumping. Sub-accounts can use the agency list or their own.\n3. The Meta Conversion API workflow action now takes your own event names (like DemoBooked), plus optional event ID and event source URL fields. Add a fresh action to existing workflows to see them.\n4. In the AI Agent action, you can tick several tools and add them in one click. The AI sets most tool values by default, so there are fewer forms to fill in.\n5. The Workflows API and MCP are now in Labs on every plan. Turn it on in Settings > Labs, connect an AI assistant, and it can build and change workflows with you.\n\nWant these set up in your account? Book a call at lewismarketingoc.com.\n\n#HighLevel #GoHighLevel #MarketingAutomation #SmallBusinessTips #NWIowa",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/v916-b.mp4",
+   "copy_gbp": "New in HighLevel this week: the Workflows API and MCP are now in Labs on every plan, so an AI assistant can help build your workflows. The Meta Conversion API action now takes custom event names, and you can add several AI Agent tools in one click. Agencies also get Geo Permissions for outbound texts and calls, and blocked slots can now block a whole calendar with a note. Lewis Marketing in Orange City helps Northwest Iowa businesses set these up.",
+   "gbp_image": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-18/gbp.png",
+   "cta_link": "https://lewismarketingoc.com/?utm_source=google&utm_medium=organic&utm_campaign=highlevel-weekly&utm_content=phlw-2026-12-18"
+  }
+ ]
+}
