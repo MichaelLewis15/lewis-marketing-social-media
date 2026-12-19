@@ -1,0 +1,365 @@
+{
+ "name": "runway-open-batch3-2026-12-19",
+ "requests": [
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d64459d6cf194483aa47",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d6448cb8b015972acb7f",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d64592a927a9c665eb86",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d6458b176ef19f93ce76",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d646460b5d59b79f1e8b",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d6470a47ac8174511fbe",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d64792a927a9c665eef0",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "68dc3e3bdc1b7a12e2779aab",
+   "postId": "6b15d64859d6cf194483abb1",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d649dbb42329b142bd62",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d649460b5d59b79f216d",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "67a286f2eaec938fc59d4a1f",
+   "postId": "6b15d64a852a4e3792cabe16",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v916-ro.mp4?v=1ea5fbf1",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover916-ro.jpg?v=8b04d3d6",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2026-12-21",
+   "ch": "6aec9b753618c2977d914b21",
+   "postId": "6b15d64a59d6cf194483ac93",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v916-ro.mp4?v=1ea5fbf1",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover916-ro.jpg?v=8b04d3d6",
+   "when": "2026-12-21T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d664c81b76e373e04bd5",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d665b4b1c58f5efb59f4",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d666921be2222cade2cf",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d666b4b1c58f5efb5bab",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d667c81b76e373e04f72",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d667460b5d59b79f3d0f",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d668852a4e3792cadf6f",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "68dc3e3bdc1b7a12e2779aab",
+   "postId": "6b15d669460b5d59b79f3ebc",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d6698cb8b015972b1613",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d66aa654b7de3a621ec2",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "67a286f2eaec938fc59d4a1f",
+   "postId": "6b15d66b59d6cf194483c83c",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v916-ro.mp4?v=ae624b8d",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover916-ro.jpg?v=607b0a3c",
+   "when": "2027-01-02T17:30:00.000Z"
+  },
+  {
+   "op": "edit",
+   "key": "hv-2027-01-02",
+   "ch": "6aec9b753618c2977d914b21",
+   "postId": "6b15d66b8cb8b015972b1993",
+   "media": [
+    {
+     "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v916-ro.mp4?v=ae624b8d",
+     "type": "video/mp4",
+     "defaultThumb": ""
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover916-ro.jpg?v=607b0a3c",
+   "when": "2027-01-02T17:30:00.000Z"
+  }
+ ]
+}

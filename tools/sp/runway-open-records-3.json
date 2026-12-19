@@ -1,0 +1,19 @@
+{
+ "name": "runway-open-records-3",
+ "records": [
+  {
+   "post_key": "hv-2026-12-21",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v169-ro.mp4?v=b7c05392",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/v916-ro.mp4?v=1ea5fbf1",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-horoscope/cover169-ro.jpg?v=89628d67",
+   "notes": "Dec 19, 2026: 5.6-second Runway Howie cold open added (clip daily/runway/2026-12-21-hv-horoscope, hook overlay by tools/runway_open.py). Compare its score with other Howie videos."
+  },
+  {
+   "post_key": "hv-2027-01-02",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v169-ro.mp4?v=97bca590",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/v916-ro.mp4?v=ae624b8d",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-02-hv-rate-ad/cover169-ro.jpg?v=709b8374",
+   "notes": "Dec 19, 2026: 5.6-second Runway Howie cold open added (clip daily/runway/2027-01-02-hv-rate-ad, hook overlay by tools/runway_open.py). Compare its score with other Howie videos."
+  }
+ ]
+}
