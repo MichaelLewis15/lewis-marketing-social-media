@@ -1,0 +1,86 @@
+{
+ "name": "queue-runway-open-batch2-2026-12-19",
+ "records": [
+  {
+   "post_key": "hv-2026-12-23",
+   "status": "scheduled",
+   "made_by": "queue:runway-open-batch2-2026-12-19",
+   "hl_post_ids": "{\"6675b1152123b76d2cb7ec8d\": \"6b15d64cb4b1c58f5efb4094\", \"6675b1322123b7346cb7ecc4\": \"6b15d64cd947525307ed17f9\", \"6974f71315e87de6131f1713\": \"6b15d64d92a927a9c665f412\", \"68d68df020e681b7200fb3ae\": \"6b15d64e460b5d59b79f2618\", \"68d684430fc868ea55121fdf\": \"6b15d64e8cb8b015972adec6\", \"6675e2e22123b7a466b82e33\": \"6b15d650aa3fcd8280b3f40e\", \"68dc3e3bdc1b7a12e2779aab\": \"6b15d65059d6cf194483af48\", \"684183bc498afab8fb028089\": \"6b15d651921be2222cadcdd3\", \"6aec7ace67bad83a8dce3af3\": \"6b15d651921be2222cadce71\", \"67a286f2eaec938fc59d4a1f\": \"6b15d652921be2222cadcf02\", \"6aec9b753618c2977d914b21\": \"6b15d653a654b7de3a6208d0\"}",
+   "channels": [
+    "6675b1152123b76d2cb7ec8d",
+    "6675b1322123b7346cb7ecc4",
+    "6675e2e22123b7a466b82e33",
+    "67a286f2eaec938fc59d4a1f",
+    "684183bc498afab8fb028089",
+    "68d684430fc868ea55121fdf",
+    "68d68df020e681b7200fb3ae",
+    "68dc3e3bdc1b7a12e2779aab",
+    "6974f71315e87de6131f1713",
+    "6aec7ace67bad83a8dce3af3",
+    "6aec9b753618c2977d914b21"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-23T17:30:00.000Z",
+   "post_date": "2026-12-23",
+   "post_time": "11:30 AM"
+  },
+  {
+   "post_key": "hv-2027-01-05",
+   "status": "scheduled",
+   "made_by": "queue:runway-open-batch2-2026-12-19",
+   "hl_post_ids": "{\"6675b1152123b76d2cb7ec8d\": \"6b15d66d921be2222cadeaa5\", \"6675b1322123b7346cb7ecc4\": \"6b15d66d9b5e371bedb0dc7f\", \"6974f71315e87de6131f1713\": \"6b15d66e8b176ef19f93f6b4\", \"68d68df020e681b7200fb3ae\": \"6b15d66f8b176ef19f93f71a\", \"68d684430fc868ea55121fdf\": \"6b15d66f8b176ef19f93f807\", \"6675e2e22123b7a466b82e33\": \"6b15d6709b5e371bedb0e3ba\", \"68dc3e3bdc1b7a12e2779aab\": \"6b15d671aa3fcd8280b41810\", \"684183bc498afab8fb028089\": \"6b15d672a654b7de3a622bde\", \"6aec7ace67bad83a8dce3af3\": \"6b15d6728cb8b015972b2845\", \"67a286f2eaec938fc59d4a1f\": \"6b15d673a654b7de3a622cef\", \"6aec9b753618c2977d914b21\": \"6b15d674d947525307ed6319\"}",
+   "channels": [
+    "6675b1152123b76d2cb7ec8d",
+    "6675b1322123b7346cb7ecc4",
+    "6675e2e22123b7a466b82e33",
+    "67a286f2eaec938fc59d4a1f",
+    "684183bc498afab8fb028089",
+    "68d684430fc868ea55121fdf",
+    "68d68df020e681b7200fb3ae",
+    "68dc3e3bdc1b7a12e2779aab",
+    "6974f71315e87de6131f1713",
+    "6aec7ace67bad83a8dce3af3",
+    "6aec9b753618c2977d914b21"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-05T17:30:00.000Z",
+   "post_date": "2027-01-05",
+   "post_time": "11:30 AM"
+  },
+  {
+   "post_key": "hv-2027-01-07",
+   "status": "scheduled",
+   "made_by": "queue:runway-open-batch2-2026-12-19",
+   "hl_post_ids": "{\"6675b1152123b76d2cb7ec8d\": \"6b15d675dbb42329b142f6c8\", \"6675b1322123b7346cb7ecc4\": \"6b15d6760a47ac81745142f8\", \"6974f71315e87de6131f1713\": \"6b15d67692a927a9c6662390\", \"68d68df020e681b7200fb3ae\": \"6b15d677852a4e3792caf94d\", \"68d684430fc868ea55121fdf\": \"6b15d677460b5d59b79f54bc\", \"6675e2e22123b7a466b82e33\": \"6b15d67992a927a9c6662756\", \"68dc3e3bdc1b7a12e2779aab\": \"6b15d67921feb8e617375949\", \"684183bc498afab8fb028089\": \"6b15d67a460b5d59b79f5900\", \"6aec7ace67bad83a8dce3af3\": \"6b15d67a460b5d59b79f59d3\", \"67a286f2eaec938fc59d4a1f\": \"6b15d67b852a4e3792cb0048\", \"6aec9b753618c2977d914b21\": \"6b15d67c9b5e371bedb0f971\"}",
+   "channels": [
+    "6675b1152123b76d2cb7ec8d",
+    "6675b1322123b7346cb7ecc4",
+    "6675e2e22123b7a466b82e33",
+    "67a286f2eaec938fc59d4a1f",
+    "684183bc498afab8fb028089",
+    "68d684430fc868ea55121fdf",
+    "68d68df020e681b7200fb3ae",
+    "68dc3e3bdc1b7a12e2779aab",
+    "6974f71315e87de6131f1713",
+    "6aec7ace67bad83a8dce3af3",
+    "6aec9b753618c2977d914b21"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-07T17:30:00.000Z",
+   "post_date": "2027-01-07",
+   "post_time": "11:30 AM"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "name": "runway-open-batch2-2026-12-19",
+ "at": "2026-12-19T15:35:11.487041Z",
+ "results": [
+  {
+   "key": "hv-2026-12-23",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d64cb4b1c58f5efb4094",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d64cd947525307ed17f9",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d64d92a927a9c665f412",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d64e460b5d59b79f2618",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d64e8cb8b015972adec6",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d64faa3fcd8280b3f31c",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d650aa3fcd8280b3f40e",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "68dc3e3bdc1b7a12e2779aab",
+   "postId": "6b15d65059d6cf194483af48",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d651921be2222cadcdd3",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d651921be2222cadce71",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "67a286f2eaec938fc59d4a1f",
+   "postId": "6b15d652921be2222cadcf02",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-23",
+   "ch": "6aec9b753618c2977d914b21",
+   "postId": "6b15d653a654b7de3a6208d0",
+   "when": "2026-12-23T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d66d921be2222cadeaa5",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d66d9b5e371bedb0dc7f",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d66e8b176ef19f93f6b4",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d66f8b176ef19f93f71a",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d66f8b176ef19f93f807",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d670460b5d59b79f4ab4",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d6709b5e371bedb0e3ba",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "68dc3e3bdc1b7a12e2779aab",
+   "postId": "6b15d671aa3fcd8280b41810",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d672a654b7de3a622bde",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d6728cb8b015972b2845",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "67a286f2eaec938fc59d4a1f",
+   "postId": "6b15d673a654b7de3a622cef",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-05",
+   "ch": "6aec9b753618c2977d914b21",
+   "postId": "6b15d674d947525307ed6319",
+   "when": "2027-01-05T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "6675b1152123b76d2cb7ec8d",
+   "postId": "6b15d675dbb42329b142f6c8",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "6675b1322123b7346cb7ecc4",
+   "postId": "6b15d6760a47ac81745142f8",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "6974f71315e87de6131f1713",
+   "postId": "6b15d67692a927a9c6662390",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "68d68df020e681b7200fb3ae",
+   "postId": "6b15d677852a4e3792caf94d",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "68d684430fc868ea55121fdf",
+   "postId": "6b15d677460b5d59b79f54bc",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d678dbb42329b142f9b8",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "6675e2e22123b7a466b82e33",
+   "postId": "6b15d67992a927a9c6662756",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "68dc3e3bdc1b7a12e2779aab",
+   "postId": "6b15d67921feb8e617375949",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "684183bc498afab8fb028089",
+   "postId": "6b15d67a460b5d59b79f5900",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "6aec7ace67bad83a8dce3af3",
+   "postId": "6b15d67a460b5d59b79f59d3",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "67a286f2eaec938fc59d4a1f",
+   "postId": "6b15d67b852a4e3792cb0048",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2027-01-07",
+   "ch": "6aec9b753618c2977d914b21",
+   "postId": "6b15d67c9b5e371bedb0f971",
+   "when": "2027-01-07T17:30:00.000Z",
+   "edited": true
+  }
+ ]
+}

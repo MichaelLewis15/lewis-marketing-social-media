@@ -1,0 +1,18 @@
+{
+ "name": "queue-runway-open-batch2-2026-12-19",
+ "at": "2026-12-19T15:35:47Z",
+ "results": [
+  {
+   "post_key": "hv-2026-12-23",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"21d5ca88-9711-4cdd-88e7-a8f87881bf54\"}"
+  },
+  {
+   "post_key": "hv-2027-01-05",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"5a67ba21-d224-4df4-82fb-b75c931a4a53\"}"
+  },
+  {
+   "post_key": "hv-2027-01-07",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"d77d3599-72a7-469d-9054-26836abf0a77\"}"
+  }
+ ]
+}
