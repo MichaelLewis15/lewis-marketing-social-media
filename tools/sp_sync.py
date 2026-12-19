@@ -88,6 +88,8 @@ def main():
                         m.update(json.loads(props["hl_post_ids"])); props["hl_post_ids"] = json.dumps(m)
                     if "channels" in props and "channels" not in replace:
                         props["channels"] = sorted(set(old.get("channels") or []) | set(props["channels"]))
+                    if "channels" in props and set(props["channels"]) == set(old.get("channels") or []):
+                        props.pop("channels")  # HighLevel 422s on a record update that resends the multi-select unchanged
                     call("PUT", f"/objects/{KEY}/records/{have[k]}?locationId={LOC}", json={"properties": props})
                     res.append({"post_key": k, "id": have[k], "action": "updated"})
                 else:
