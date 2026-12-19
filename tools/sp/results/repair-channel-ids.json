@@ -1,0 +1,30 @@
+{
+ "name": "repair-channel-ids",
+ "at": "2026-12-19T15:59:32Z",
+ "results": [
+  {
+   "post_key": "hv-2026-12-23",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"8073e73f-f786-4763-ae65-7229aed59fb1\"}"
+  },
+  {
+   "post_key": "hv-2026-12-29",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"5d86fa20-6cd1-4704-a033-4d727b8e2905\"}"
+  },
+  {
+   "post_key": "hub-121",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"01c2884a-fd08-4761-8803-52201bebdf1f\"}"
+  },
+  {
+   "post_key": "hv-2027-01-02",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"c3a78831-7129-4f08-92d9-8443e02ba715\"}"
+  },
+  {
+   "post_key": "hv-2027-01-05",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"68c22eaf-c378-4831-a763-6eda6bf781af\"}"
+  },
+  {
+   "post_key": "hv-2027-01-07",
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"1314e443-215d-4b68-8e18-6ad06dc823ab\"}"
+  }
+ ]
+}
