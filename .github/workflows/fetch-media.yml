@@ -1,29 +1,40 @@
-name: Fetch media
-# Downloads files listed in tools/fetch/*.txt (one "name url" per line, HighLevel media storage only) into media/fetched/.
+name: Fetch media (Runway clips)
+
 on:
   push:
-    paths: ["tools/fetch/*.txt"]
+    branches: [main]
+    paths: ["tools/fetch/*.json"]
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download
+      - name: Download listed files
         run: |
-          mkdir -p media/fetched
-          for f in tools/fetch/*.txt; do
-            while read -r name url; do
-              [ -z "$name" ] && continue
-              case "$url" in https://assets.cdn.filesafe.space/*|https://storage.googleapis.com/*) ;; *) echo "skip $url"; continue;; esac
-              curl -sfL -o "media/fetched/$name" "$url" && echo "ok $name" || echo "FAILED $name"
-            done < "$f"
-          done
-      - name: Commit
+          python3 - <<'PY'
+          import json, glob, os, shutil, urllib.request
+          os.makedirs("tools/fetch/done", exist_ok=True)
+          for f in glob.glob("tools/fetch/*.json"):
+              d = json.load(open(f))
+              for it in d["files"]:
+                  dest = it["to"]
+                  assert dest.startswith("daily/runway/") and ".." not in dest
+                  os.makedirs(os.path.dirname(dest), exist_ok=True)
+                  urllib.request.urlretrieve(it["url"], dest)
+                  print(dest, os.path.getsize(dest))
+                  it["url"] = "(removed after download)"
+              json.dump(d, open("tools/fetch/done/" + os.path.basename(f), "w"), indent=1)
+              os.remove(f)
+          PY
+      - name: Save
         run: |
-          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add media/fetched
-          git diff --cached --quiet || git commit -m "Fetch media"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A daily/runway tools/fetch
+          git commit -m "Fetched Runway media" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
