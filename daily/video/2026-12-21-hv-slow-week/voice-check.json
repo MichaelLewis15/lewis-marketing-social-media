@@ -1,0 +1,59 @@
+[
+ {
+  "scene": 0,
+  "text": "Business slow this week? Perfect. Here are three marketing jobs to knock out before January.",
+  "spoken": "Business slow this week? Perfect. Here are three marketing jobs to knock out before January.",
+  "heard": "Business low this week. Perfect. Here are three marketing jobs to knock out before January.",
+  "match": 0.993,
+  "ok": true,
+  "diffs": [
+   "slow -> low"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Job one. Pick one number for twenty twenty-seven. Leads per month, or calls per week. Write it down.",
+  "spoken": "Job one. Pick one number for twenty twenty-seven. Leads per month, or calls per week. Write it down.",
+  "heard": "Job 1. Pick one number for 2027. Leads per month or calls per week. Write it down.",
+  "match": 0.82,
+  "ok": true,
+  "diffs": [
+   "one -> 1",
+   "twenty twenty seven -> 2027"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Job two. Find out where last year's customers came from. Then do more of what worked.",
+  "spoken": "Job two. Find out where last year's customers came from. Then do more of what worked.",
+  "heard": "Job 2. Find out where last year's customers came from. And do more of what worked.",
+  "match": 0.93,
+  "ok": true,
+  "diffs": [
+   "two -> 2",
+   "then -> and"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Job three. Schedule your first four January posts now, so the new year starts on autopilot.",
+  "spoken": "Job three. Schedule your first four January posts now, so the new year starts on autopilot.",
+  "heard": "Job 3. Schedule your first four January posts now so the new year starts on autopilot.",
+  "match": 0.958,
+  "ok": true,
+  "diffs": [
+   "three -> 3"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Which one are you doing first? Tell Howie in the comments.",
+  "spoken": "Which one are you doing first? Tell Howie in the comments.",
+  "heard": "Which one are you doing first? Tell how he in the comments.",
+  "match": 0.978,
+  "ok": true,
+  "diffs": [
+   "howie -> how he"
+  ]
+ }
+]

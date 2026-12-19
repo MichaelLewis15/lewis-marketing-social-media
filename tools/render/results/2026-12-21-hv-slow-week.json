@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-21-hv-slow-week.json",
+ "out": "daily/video/2026-12-21-hv-slow-week",
+ "ok": true,
+ "at": "2026-12-19T15:54:48.913013Z",
+ "seconds": 31.3,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "dbe6515df4",
+  "cover916.jpg": "bf17abc4d4",
+  "gbp.png": "fe2fd99b7c",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "9cd730dcf2",
+  "v916.mp4": "e78be938ec",
+  "voice-check.json": "550baf853c"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}
