@@ -1,0 +1,34 @@
+{
+ "name": "queue-dec21-slow-week-swap",
+ "records": [
+  {
+   "post_key": "hv-2026-12-21",
+   "status": "scheduled",
+   "made_by": "queue:dec21-slow-week-swap",
+   "hl_post_ids": "{\"facebook\": \"6b15d64459d6cf194483aa47\", \"instagram\": \"6b15d6448cb8b015972acb7f\", \"instagram_b\": \"6b15d64592a927a9c665eb86\", \"threads\": \"6b15d6458b176ef19f93ce76\", \"threads_b\": \"6b15d646460b5d59b79f1e8b\", \"linkedin\": \"6b15d6470a47ac8174511fbe\", \"linkedin_b\": \"6b15d64792a927a9c665eef0\", \"bluesky\": \"6b15d64859d6cf194483abb1\", \"youtube\": \"6b15d649dbb42329b142bd62\", \"youtube_b\": \"6b15d649460b5d59b79f216d\", \"tiktok\": \"6b15d64a852a4e3792cabe16\", \"tiktok_b\": \"6b15d64a59d6cf194483ac93\", \"gbp\": \"6b15d64bb4b1c58f5efb400c\"}",
+   "channels": [
+    "bluesky",
+    "facebook",
+    "gbp",
+    "instagram",
+    "instagram_b",
+    "linkedin",
+    "linkedin_b",
+    "threads",
+    "threads_b",
+    "tiktok",
+    "tiktok_b",
+    "youtube",
+    "youtube_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-21T17:30:00.000Z",
+   "post_date": "2026-12-21",
+   "post_time": "11:30 AM"
+  }
+ ]
+}

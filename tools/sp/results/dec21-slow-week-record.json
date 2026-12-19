@@ -1,10 +1,10 @@
 {
  "name": "dec21-slow-week-record",
- "at": "2026-12-19T15:56:53Z",
+ "at": "2026-12-19T15:57:35Z",
  "results": [
   {
    "post_key": "hv-2026-12-21",
-   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"76265459-7e69-4868-bf12-11e9dd94d019\"}"
+   "error": "422 {\"statusCode\":422,\"message\":\"We couldn't apply updates to Channels due to an unexpected format.\",\"error\":\"Unprocessable Entity\",\"traceId\":\"668e38cc-ba86-4897-8995-8cbb9858ab26\"}"
   }
  ]
 }

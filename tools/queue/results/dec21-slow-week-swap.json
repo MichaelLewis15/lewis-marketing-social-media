@@ -1,0 +1,97 @@
+{
+ "name": "dec21-slow-week-swap",
+ "at": "2026-12-19T15:57:11.977057Z",
+ "results": [
+  {
+   "key": "hv-2026-12-21",
+   "ch": "facebook",
+   "postId": "6b15d64459d6cf194483aa47",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "instagram",
+   "postId": "6b15d6448cb8b015972acb7f",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "instagram-b",
+   "postId": "6b15d64592a927a9c665eb86",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "threads",
+   "postId": "6b15d6458b176ef19f93ce76",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "threads-b",
+   "postId": "6b15d646460b5d59b79f1e8b",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "linkedin",
+   "postId": "6b15d6470a47ac8174511fbe",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "linkedin-b",
+   "postId": "6b15d64792a927a9c665eef0",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "bluesky",
+   "postId": "6b15d64859d6cf194483abb1",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "youtube",
+   "postId": "6b15d649dbb42329b142bd62",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "youtube-b",
+   "postId": "6b15d649460b5d59b79f216d",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "tiktok",
+   "postId": "6b15d64a852a4e3792cabe16",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "tiktok-b",
+   "postId": "6b15d64a59d6cf194483ac93",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "hv-2026-12-21",
+   "ch": "gbp",
+   "postId": "6b15d64bb4b1c58f5efb400c",
+   "when": "2026-12-21T17:30:00.000Z",
+   "edited": true
+  }
+ ]
+}
