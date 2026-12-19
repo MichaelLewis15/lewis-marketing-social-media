@@ -1,0 +1,19 @@
+{
+ "name": "runway-open-records",
+ "records": [
+  {
+   "post_key": "hv-2026-12-29",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v169-ro.mp4?v=d3ad4e51",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/v916-ro.mp4?v=6e58cab6",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-29-hv-glowup/cover169-ro.jpg?v=9973158b",
+   "notes": "Dec 19, 2026: 4-second Runway Howie cold open added (clip daily/runway/2026-12-19-howie-open, hook overlay by tools/runway_open.py). Compare its score with other Howie videos."
+  },
+  {
+   "post_key": "hub-121",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-01-new-year/v169-ro.mp4?v=f959314a",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-01-new-year/v916-ro.mp4?v=f1ed10b2",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-01-new-year/cover169-ro.jpg?v=ecc0a3a2",
+   "notes": "Dec 19, 2026: 4-second Runway Howie cold open added (clip daily/runway/2026-12-19-howie-open, hook overlay by tools/runway_open.py). Compare its score with other Howie videos."
+  }
+ ]
+}
