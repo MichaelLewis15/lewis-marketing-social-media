@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Put a Runway Howie clip in front of a finished engine video as a cold open, with the post's hook on top.
 
-usage: python3 tools/runway_open.py CLIP.mp4 VIDEO_DIR "Hook line one|line two" [--sizes 916,169]
+usage: python3 tools/runway_open.py CLIP.mp4 VIDEO_DIR "Hook line one|line two" [--sizes 916,169] [--box916 x,y,maxw]
 Writes VIDEO_DIR/v916-ro.mp4 and v169-ro.mp4 (+ cover916-ro.jpg, cover169-ro.jpg). Originals are kept.
 - 9:16: the clip fills the frame; hook text sits in the 9:16 safe zone (y 300+, x < 940).
 - 16:9: the clip sits centered over a blurred, enlarged copy of itself; hook text on the left.
@@ -36,12 +36,12 @@ def text_png(lines, W, H, box, size, out):
     im.save(out)
 
 
-def build(clip, vdir, lines, size):
+def build(clip, vdir, lines, size, box916=(70, 330, 470)):
     src = os.path.join(vdir, f"v{size}.mp4"); out = os.path.join(vdir, f"v{size}-ro.mp4")
     W, H = (1080, 1920) if size == "916" else (1920, 1080)
     tmp = tempfile.mkdtemp(); png = f"{tmp}/t.png"
     if size == "916":
-        text_png(lines, W, H, (70, 330, 470), 92, png)  # stays left of the door sign
+        text_png(lines, W, H, box916, 92, png)  # default stays left of the door sign; --box916 x,y,w to move it
         vclip = f"[0:v]scale={W}:{H}:flags=lanczos,fps=30,setsar=1,format=yuv420p[c0]"
     else:
         text_png(lines, W, H, (110, 400, 560), 84, png)
@@ -63,5 +63,6 @@ def build(clip, vdir, lines, size):
 if __name__ == "__main__":
     clip, vdir, hook = sys.argv[1], sys.argv[2], sys.argv[3]
     sizes = sys.argv[sys.argv.index("--sizes") + 1].split(",") if "--sizes" in sys.argv else ["916", "169"]
+    box = tuple(int(v) for v in sys.argv[sys.argv.index("--box916") + 1].split(",")) if "--box916" in sys.argv else (70, 330, 470)
     for s in sizes:
-        build(clip, vdir, hook.split("|"), s)
+        build(clip, vdir, hook.split("|"), s, box)

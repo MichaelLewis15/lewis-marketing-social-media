@@ -1,0 +1,26 @@
+{
+ "name": "runway-open-records-2",
+ "records": [
+  {
+   "post_key": "hv-2026-12-23",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v169-ro.mp4?v=cf589a31",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/v916-ro.mp4?v=54616be6",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-23-hv-reviews/cover169-ro.jpg?v=3723b844",
+   "notes": "Dec 19, 2026: 5.6-second Runway Howie cold open added (clip daily/runway/2026-12-23-hv-reviews, hook overlay by tools/runway_open.py). Compare its score with other Howie videos."
+  },
+  {
+   "post_key": "hv-2027-01-05",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v169-ro.mp4?v=beef2259",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/v916-ro.mp4?v=f9090fb4",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-05-hv-guess/cover169-ro.jpg?v=dc76d3ef",
+   "notes": "Dec 19, 2026: 5.6-second Runway Howie cold open added (clip daily/runway/2027-01-05-hv-guess, hook overlay by tools/runway_open.py). Compare its score with other Howie videos."
+  },
+  {
+   "post_key": "hv-2027-01-07",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v169-ro.mp4?v=57e90c9a",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/v916-ro.mp4?v=a109ffc9",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-07-hv-seo/cover169-ro.jpg?v=f93865fa",
+   "notes": "Dec 19, 2026: 5.6-second Runway Howie cold open added (clip daily/runway/2027-01-07-hv-seo, hook overlay by tools/runway_open.py). Compare its score with other Howie videos."
+  }
+ ]
+}
