@@ -1,0 +1,45 @@
+{
+ "voice": true,
+ "sizes": [
+  "916",
+  "169"
+ ],
+ "pace": 0.85,
+ "series": "howie-viral",
+ "format": "list",
+ "style": "holiday",
+ "music": 3,
+ "eyebrow": "SLOW WEEK TO-DO LIST",
+ "head1": "3 jobs for the",
+ "head2": "slowest week of the year",
+ "week": "Do these before January",
+ "items": [
+  {
+   "title": "Pick one number for 2027",
+   "why": "Leads per month or calls per week. Write it down.",
+   "short": "One number",
+   "vo": "Job one. Pick one number for twenty twenty-seven. Leads per month, or calls per week. Write it down."
+  },
+  {
+   "title": "Find where last year's customers came from",
+   "why": "Then do more of what worked.",
+   "short": "Where from",
+   "vo": "Job two. Find out where last year's customers came from. Then do more of what worked."
+  },
+  {
+   "title": "Schedule January's first 4 posts",
+   "why": "The new year starts on autopilot.",
+   "short": "4 posts",
+   "vo": "Job three. Schedule your first four January posts now, so the new year starts on autopilot."
+  }
+ ],
+ "cta": "Which one are you doing first?",
+ "cta2": "Tell Howie in the comments.",
+ "button": "",
+ "out": "daily/video/2026-12-21-hv-slow-week",
+ "idea": "slow-week",
+ "itemWord": "JOB",
+ "vo": {
+  "intro": "Business slow this week? Perfect. Here are three marketing jobs to knock out before January."
+ }
+}

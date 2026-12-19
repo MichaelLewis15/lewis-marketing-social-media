@@ -17,7 +17,7 @@ import json, glob, os, sys, statistics, datetime as dt
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 IDEAS = {
     "2026-12-08-hv-spot": "Spot the Mistake", "2026-12-12-hv-pick": "Pick One", "2026-12-15-hv-send": "Send This To",
-    "2026-12-19-hv-prompt": "Steal Howie's Prompt", "2026-12-21-hv-horoscope": "Business Horoscope",
+    "2026-12-19-hv-prompt": "Steal Howie's Prompt", "2026-12-21-hv-slow-week": "Slow Week To-Do List",
     "2026-12-23-hv-reviews": "Howie's 1-Star Reviews", "2026-12-26-hv-finish": "Finish the Sentence",
     "2026-12-29-hv-glowup": "Google Listing Glow-Up", "2027-01-02-hv-rate-ad": "Rate This Ad",
     "2027-01-05-hv-guess": "Guess the Business", "2027-01-07-hv-seo": "SEO for Grandpa", "2027-01-09-hv-algorithm": "Howie vs. the Algorithm",
