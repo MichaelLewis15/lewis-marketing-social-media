@@ -15,6 +15,7 @@ Last updated: Dec 18, 2026.
 - Professional, warm, confident and human. Plain words, short sentences, specific steps. Write as "we" for Lewis Marketing; LinkedIn may use Michael's first person.
 - Lead with the reader's problem. No hype, no buzzwords, no clickbait.
 - No emojis in captions, first comments or alt text. Emojis inside a graphic or video are fine where they fit.
+- No horoscope, zodiac or astrology themes in any post or video (Michael, Dec 19, 2026).
 - Spell names in full: "Piper Financial Group" (never "Piper"); the podcast is "The Marketing Lens" (never "The Lewis Marketing Lens").
 - Default post shape: hook on one specific problem, then a simple numbered how-to (3 to 5 steps), one short paragraph on how Lewis Marketing helps, the link in the first comment, then the hashtags.
 - Every post gets: per-channel copy, a first comment (one sentence plus the exact saved link), alt text (describe the graphic, keyword in it, mention Howie when he is in it) and a short Story tip.

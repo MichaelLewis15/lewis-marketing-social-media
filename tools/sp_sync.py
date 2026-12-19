@@ -11,7 +11,7 @@ schedule_at, slot, status, format, channels [list], series, pillar, topic, goal,
 youtube_title, first_comment, alt_text, media_url, media_916, gbp_image, cover_url, cta_link, hashtags, sources,
 hl_post_ids (JSON string), likes, comments, shares, score, performance (JSON string), qc, notes, made_by, spec_path,
 legacy_id). A record whose post_key already exists is updated (only the fields given; hl_post_ids and channels are merged, and
-fields listed in "_create_only" are only written when the record is new); otherwise it is created.
+fields listed in "_create_only" are only written when the record is new; fields listed in "_replace" are written as given, not merged); otherwise it is created.
 Results: tools/sp/results/<name>.json; the queue file moves to tools/sp/done/.
 Lewis Marketing only: the location is fixed and checked.
 """
@@ -76,16 +76,17 @@ def main():
             k = rec.get("post_key")
             try:
                 create_only = rec.pop("_create_only", [])
+                replace = rec.pop("_replace", [])  # fields written as given instead of merged (repairs)
                 props = clean(rec)
                 if k in have:
                     props.pop("post_key", None)
                     for c in create_only: props.pop(c, None)
                     old = PROPS.get(k, {})
-                    if "hl_post_ids" in props:  # merge channel -> postId maps
+                    if "hl_post_ids" in props and "hl_post_ids" not in replace:  # merge channel -> postId maps
                         try: m = json.loads(old.get("hl_post_ids") or "{}")
                         except Exception: m = {}
                         m.update(json.loads(props["hl_post_ids"])); props["hl_post_ids"] = json.dumps(m)
-                    if "channels" in props:
+                    if "channels" in props and "channels" not in replace:
                         props["channels"] = sorted(set(old.get("channels") or []) | set(props["channels"]))
                     call("PUT", f"/objects/{KEY}/records/{have[k]}?locationId={LOC}", json={"properties": props})
                     res.append({"post_key": k, "id": have[k], "action": "updated"})

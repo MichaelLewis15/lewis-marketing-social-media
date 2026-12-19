@@ -2,7 +2,8 @@
 """Create HighLevel Social Planner posts from queue files (Lewis Marketing sub-account only).
 
 Each tools/queue/<name>.json is {"name": str, "requests": [{"key": str, "ch": str, "body": {...create-post body...}}]}.
-A request with "op": "edit" and "postId" updates that existing scheduled post instead (PUT, full body); the post must still be
+A request with "op": "edit" and "postId" updates that existing scheduled post instead (PUT, full body; optional overrides:
+media, thumbnail, summary, followUpComment, youtubeTitle; "ch" should be the channel name, e.g. "instagram-b"); the post must still be
 scheduled in Lewis Marketing and every account must be on the allow-list (Michael, Nov 15, 2026: video refresh).
 Posts that already exist (same accounts, same time, same caption start) are not created twice.
 Results go to tools/queue/results/<name>.json and the queue file moves to tools/queue/done/.
@@ -73,6 +74,7 @@ def social_post_records(name, reqs, res):
         b = r.get("body") or {}
         rec = recs.setdefault(r["key"], {"post_key": r["key"], "status": "scheduled", "made_by": "queue:" + name,
                                          "hl_post_ids": {}, "channels": [], "_create_only": ["title", "hook", "format"]})
+        if r["ch"] not in CH and r.get("op") == "edit": continue  # edit queued by account id: channels already on the record
         ch = CH.get(r["ch"], r["ch"].replace("-", "_"))
         rec["hl_post_ids"][ch] = x["postId"]; rec["channels"].append(ch)
         when = x.get("when") or b.get("scheduleDate")
@@ -132,6 +134,8 @@ def main():
                     b["status"] = "scheduled"
                     b["userId"] = cp.get("createdBy") or "0T5YzQFGjmXmN5py288b"; b.setdefault("createdBy", b["userId"])
                     if r.get("summary"): b["summary"] = r["summary"]
+                    if r.get("followUpComment"): b["followUpComment"] = r["followUpComment"]
+                    if r.get("youtubeTitle") and b.get("youtubePostDetails"): b["youtubePostDetails"]["title"] = r["youtubeTitle"]
                     if r.get("thumbnail") and b["media"] and str(b["media"][0].get("type", "")).startswith("video"):
                         b["media"][0]["thumbnail"] = r["thumbnail"]
                 except Exception as e:
