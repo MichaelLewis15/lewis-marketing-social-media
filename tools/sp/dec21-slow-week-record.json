@@ -1,0 +1,62 @@
+{
+ "name": "dec21-slow-week-record",
+ "records": [
+  {
+   "post_key": "hv-2026-12-21",
+   "title": "Howie: Slow Week To-Do List",
+   "hook": "Slow week? Do these 3 marketing jobs before January.",
+   "topic": "2026-12-21-hv-slow-week",
+   "youtube_title": "3 Marketing Jobs for the Slowest Week of the Year",
+   "first_comment": "Want a hand with job one? Start here: https://lewismarketingoc.com?utm_source=social&utm_medium=comment&utm_campaign=howie-series&utm_content=p12-21-hv-slow-week",
+   "alt_text": "Howie, the Lewis Marketing robot, presents 3 marketing jobs for the slowest week of the year",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-slow-week/v169.mp4?v=dbc729ed",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-slow-week/v916.mp4?v=53d1be04",
+   "gbp_image": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-slow-week/gbp.png?v=ad835e74",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2026-12-21-hv-slow-week/cover169.jpg?v=13d5d785",
+   "spec_path": "daily-social/video-specs/2026-12-21-hv-slow-week.json",
+   "hl_post_ids": {
+    "facebook": "6b15d64459d6cf194483aa47",
+    "instagram": "6b15d6448cb8b015972acb7f",
+    "instagram_b": "6b15d64592a927a9c665eb86",
+    "threads": "6b15d6458b176ef19f93ce76",
+    "threads_b": "6b15d646460b5d59b79f1e8b",
+    "linkedin": "6b15d6470a47ac8174511fbe",
+    "linkedin_b": "6b15d64792a927a9c665eef0",
+    "bluesky": "6b15d64859d6cf194483abb1",
+    "youtube": "6b15d649dbb42329b142bd62",
+    "youtube_b": "6b15d649460b5d59b79f216d",
+    "tiktok": "6b15d64a852a4e3792cabe16",
+    "tiktok_b": "6b15d64a59d6cf194483ac93",
+    "gbp": "6b15d64bb4b1c58f5efb400c"
+   },
+   "channels": [
+    "bluesky",
+    "facebook",
+    "gbp",
+    "instagram",
+    "instagram_b",
+    "linkedin",
+    "linkedin_b",
+    "threads",
+    "threads_b",
+    "tiktok",
+    "tiktok_b",
+    "youtube",
+    "youtube_b"
+   ],
+   "_replace": [
+    "hl_post_ids",
+    "channels"
+   ],
+   "notes": "Dec 19, 2026: replaced the Business Horoscope video at Michael's request (no horoscopes). New topic: 3 marketing jobs for the slowest week of the year.",
+   "copy_facebook": "Slow week? Do these 3 marketing jobs before January.\n\n1. Pick one number for 2027. Leads per month or calls per week. Write it down.\n2. Find out where last year's customers came from, then do more of what worked.\n3. Schedule your first 4 January posts now so the new year starts on autopilot.\n\nWhich one are you doing first? Tell Howie in the comments.\n\n#Howie #SmallBusinessTips #MarketingTips #NWIowa",
+   "copy_instagram": "Slow week? Do these 3 marketing jobs before January.\n\n1. Pick one number for 2027. Leads per month or calls per week. Write it down.\n2. Find out where last year's customers came from, then do more of what worked.\n3. Schedule your first 4 January posts now so the new year starts on autopilot.\n\nWhich one are you doing first? Tell Howie in the comments.\n\n#SmallBusinessTips #MarketingTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+   "copy_threads": "Slow week? Do these 3 marketing jobs before January.\n\nWhich one are you doing first? Tell Howie in the comments. #MarketingTips",
+   "copy_linkedin": "Slow week? Do these 3 marketing jobs before January.\n\n1. Pick one number for 2027. Leads per month or calls per week. Write it down.\n2. Find out where last year's customers came from, then do more of what worked.\n3. Schedule your first 4 January posts now so the new year starts on autopilot.\n\nWhich one are you doing first? Tell Howie in the comments.\n\n#SmallBusiness #Marketing #NWIowa",
+   "copy_bluesky": "Slow week? Do these 3 marketing jobs before January. Pick one number for 2027, find where last year's customers came from, and schedule January's first 4 posts. Which one first?",
+   "copy_tiktok": "Slow week? Do these 3 marketing jobs before January.\n\nWhich one are you doing first? Tell Howie in the comments.\n\n#marketingtips #smallbusinesstips #smallbusinessowner #northwestiowa",
+   "copy_youtube": "Slow week? Do these 3 marketing jobs before January.\n\n1. Pick one number for 2027. Leads per month or calls per week. Write it down.\n2. Find out where last year's customers came from, then do more of what worked.\n3. Schedule your first 4 January posts now so the new year starts on autopilot.\n\nWhich one are you doing first? Tell Howie in the comments.\n\nWant a hand with job one? Start here: https://lewismarketingoc.com?utm_source=youtube&utm_medium=social&utm_campaign=howie-series&utm_content=p12-21-hv-slow-week",
+   "copy_gbp": "Slow week? Do these 3 marketing jobs before January: pick one number for 2027, find out where last year's customers came from, and schedule your first 4 January posts. Lewis Marketing in Orange City wishes every Northwest Iowa business a busy, merry week."
+  }
+ ]
+}
