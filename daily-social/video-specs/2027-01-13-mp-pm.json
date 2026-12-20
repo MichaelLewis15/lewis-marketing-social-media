@@ -1,0 +1,67 @@
+{
+ "format": "list",
+ "style": "bold",
+ "howie": true,
+ "music": 0,
+ "pace": 0.85,
+ "itemWord": "NEVER",
+ "eyebrow": "SMALL BUSINESS 2027",
+ "head1": "5 things I'd never do",
+ "head2": "as a small business owner in 2027.",
+ "sub2": "Number 5 is the one almost everyone does.",
+ "week": "Small business marketing, 2027",
+ "items": [
+  {
+   "title": "Let a new lead wait until tomorrow",
+   "why": "They're calling the next business today.",
+   "short": "Wait",
+   "vo": "One: let a new lead wait until *tomorrow*. They're calling the next business today."
+  },
+  {
+   "title": "Run ads without tracking calls",
+   "why": "Then you can't tell what works.",
+   "short": "Track",
+   "vo": "Two: run ads without *tracking* calls and forms."
+  },
+  {
+   "title": "Leave a review unanswered",
+   "why": "Every reply is read by the next customer.",
+   "short": "Reviews",
+   "vo": "Three: leave a review *unanswered*. The next customer reads your reply."
+  },
+  {
+   "title": "Pay for a website I can't update",
+   "why": "Hours, prices and photos change.",
+   "short": "Website",
+   "vo": "Four: pay for a website I can't update *myself*."
+  },
+  {
+   "title": "Post without a next step",
+   "why": "Tell people to call, book or visit.",
+   "short": "Next step",
+   "vo": "And five, the one almost everyone does: post without telling people what to do *next*."
+  }
+ ],
+ "cta": "Which one would you add?",
+ "cta2": "Send this to your business partner.",
+ "button": "",
+ "loop": {
+  "type": "domino",
+  "tease": "Wait for it...",
+  "payoff": "One fix at a time."
+ },
+ "vo": {
+  "intro": "Five things I'd *never* do as a small business owner in 2027. Number five is the one almost everyone does.",
+  "outro": "Which one would you add? Send this to your business partner."
+ },
+ "gbpTitle": "5 things I'd never do in 2027",
+ "out": "daily/video/2027-01-13-mp-pm",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169",
+  "45",
+  "11"
+ ],
+ "note": "Monthly planner Jan 2027 draft mp-2027-01-13-pm (review)"
+}

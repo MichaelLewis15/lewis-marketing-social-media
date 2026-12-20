@@ -1,0 +1,45 @@
+{
+ "format": "beforeafter",
+ "style": "cards",
+ "howie": true,
+ "music": 2,
+ "pace": 0.85,
+ "eyebrow": "CONTACT FORM FIX",
+ "head1": "Your contact form might be",
+ "head2": "the reason leads stop.",
+ "sub2": "Watch what changes when it goes from 9 fields to 4.",
+ "before": {
+  "title": "Before: 9 fields",
+  "points": [
+   "Nine fields to fill in",
+   "A button that says Submit",
+   "No idea what happens next"
+  ]
+ },
+ "after": {
+  "title": "After: 4 fields",
+  "points": [
+   "Name, phone, email, what you need",
+   "A button that says Get my quote",
+   "When they'll hear back",
+   "An instant text confirmation"
+  ]
+ },
+ "cta": "Take the free 60-second website test.",
+ "cta2": "Send this to whoever built your website.",
+ "button": "",
+ "vo": {
+  "intro": "Your contact form might be the reason leads *stop*. Watch what changes when it goes from nine fields to *four*.",
+  "outro": "Take our free sixty-second website test. And send this to whoever built your website."
+ },
+ "gbpTitle": "Contact form: before and after",
+ "out": "daily/video/2027-01-06-mp-pm",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169",
+  "45",
+  "11"
+ ],
+ "note": "Monthly planner Jan 2027 draft mp-2027-01-06-pm (review)"
+}

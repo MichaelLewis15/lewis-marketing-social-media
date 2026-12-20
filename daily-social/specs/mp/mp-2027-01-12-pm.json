@@ -1,0 +1,30 @@
+{
+ "eyebrow": "EMAIL TIP",
+ "head": [
+  [
+   "SUBJECT LINES",
+   "ink"
+  ],
+  [
+   "THAT GET OPENED",
+   "blue"
+  ]
+ ],
+ "dont": [
+  "Cute, vague lines",
+  "ALL CAPS",
+  "Newsletter #14",
+  "A fake Re:"
+ ],
+ "do": [
+  "Say what's inside",
+  "Name the benefit",
+  "Short enough for a phone",
+  "Your customers' words"
+ ],
+ "rows": [],
+ "sub": "",
+ "date": "mp-2027-01-12-pm",
+ "layout": "versus",
+ "howie": {}
+}

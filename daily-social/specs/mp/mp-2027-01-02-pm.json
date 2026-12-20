@@ -1,0 +1,40 @@
+{
+ "eyebrow": "WEEKEND MISSION",
+ "head": [
+  [
+   "CALL YOUR OWN",
+   "ink"
+  ],
+  [
+   "BUSINESS",
+   "ink"
+  ],
+  [
+   "AFTER HOURS.",
+   "blue"
+  ]
+ ],
+ "sub": "Hear what a new customer hears.",
+ "rows": [
+  [
+   "1",
+   "Say who they reached"
+  ],
+  [
+   "2",
+   "Say when you're back"
+  ],
+  [
+   "3",
+   "Tell them how to book or text"
+  ],
+  [
+   "4",
+   "Promise a callback time"
+  ]
+ ],
+ "bottom": "Thirty seconds can keep the lead.",
+ "date": "mp-2027-01-02-pm",
+ "layout": "note",
+ "howie": {}
+}

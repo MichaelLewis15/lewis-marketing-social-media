@@ -1,0 +1,40 @@
+{
+ "format": "beforeafter",
+ "style": "cards",
+ "howie": true,
+ "voice": true,
+ "music": 2,
+ "pace": 0.85,
+ "eyebrow": "FOLLOW-UP EMAIL",
+ "head1": "Does your follow-up say",
+ "head2": "\"Just checking in\"?",
+ "sub2": "Here's the version that's easier to answer.",
+ "week": "Copy the after version",
+ "before": {
+  "title": "\"Just checking in!\"",
+  "points": [
+   "Vague subject line",
+   "Three long paragraphs",
+   "No question to answer"
+  ],
+  "vo": "Before. Subject line: just checking in. Three long paragraphs, and *no* question to answer."
+ },
+ "after": {
+  "title": "\"Your kitchen remodel quote\"",
+  "points": [
+   "Subject says what it's about",
+   "One specific question",
+   "One next step, sent within a day"
+  ],
+  "vo": "After. The subject says what it's about. One *specific* question. One clear next step, sent within a day."
+ },
+ "cta": "Make it easy to reply.",
+ "cta2": "Send this to whoever sends your follow-ups.",
+ "button": "",
+ "vo": {
+  "intro": "Does your follow-up email say, just checking in? Here's the version that's *easier* to answer.",
+  "outro": "Make it easy to reply. Send this to whoever sends your follow-ups."
+ },
+ "gbpTitle": "Follow-up email: before and after",
+ "out": "daily/video/2027-01-20-mp-pm"
+}

@@ -1,0 +1,39 @@
+{
+ "eyebrow": "SLOW JANUARY FIX",
+ "head": [
+  [
+   "TEXT LAST",
+   "ink"
+  ],
+  [
+   "YEAR'S",
+   "ink"
+  ],
+  [
+   "CUSTOMERS.",
+   "blue"
+  ]
+ ],
+ "sub": "Your easiest work comes from people who already hired you.",
+ "rows": [
+  [
+   "1",
+   "Pull 2026 customers"
+  ],
+  [
+   "2",
+   "One personal text each"
+  ],
+  [
+   "3",
+   "Offer a specific time"
+  ]
+ ],
+ "message": "Hi Sara, it's Mike. Time for your yearly furnace check? We have openings next week.",
+ "reply": "Yes! Tuesday works.",
+ "from": "Your business",
+ "bottom": "Only text people who opted in.",
+ "date": "mp-2027-01-05-pm",
+ "layout": "phone",
+ "howie": {}
+}

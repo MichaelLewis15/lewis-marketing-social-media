@@ -1,0 +1,40 @@
+{
+ "eyebrow": "FRIDAY FIX",
+ "head": [
+  [
+   "YOUR EMAIL",
+   "ink"
+  ],
+  [
+   "SIGNATURE IS",
+   "ink"
+  ],
+  [
+   "A FREE AD.",
+   "blue"
+  ]
+ ],
+ "sub": "Every email you already send can bring the next customer.",
+ "rows": [
+  [
+   "1",
+   "One line on what you do and where"
+  ],
+  [
+   "2",
+   "A tap-to-call phone number"
+  ],
+  [
+   "3",
+   "Your booking link"
+  ],
+  [
+   "4",
+   "Your Google review link"
+  ]
+ ],
+ "bottom": "Ten minutes now. Every email after.",
+ "layout": "navy",
+ "date": "mp-2027-01-29-am",
+ "howie": {}
+}

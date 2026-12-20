@@ -1,0 +1,42 @@
+{
+ "eyebrow": "MYTH MONDAY",
+ "head": [
+  [
+   "YOUR WEBSITE",
+   "ink"
+  ],
+  [
+   "ISN'T EVER",
+   "ink"
+  ],
+  [
+   "DONE.",
+   "blue"
+  ]
+ ],
+ "sub": "A few check-ins a month keep it working.",
+ "rows": [
+  [
+   "1",
+   "Test your forms every month"
+  ],
+  [
+   "2",
+   "Update hours, services, photos"
+  ],
+  [
+   "3",
+   "Add a page for each service"
+  ],
+  [
+   "4",
+   "Check it on your phone"
+  ]
+ ],
+ "myth": "A website is a one-time project.",
+ "fact": "It's your best salesperson. It needs check-ins.",
+ "bottom": "Built once. Tended always.",
+ "layout": "myth",
+ "date": "mp-2027-01-25-am",
+ "howie": {}
+}

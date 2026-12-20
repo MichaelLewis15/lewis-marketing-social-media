@@ -1,0 +1,36 @@
+{
+ "eyebrow": "YOUR TURN",
+ "head": [
+  [
+   "TELL ME YOU RUN",
+   "ink"
+  ],
+  [
+   "A SMALL-TOWN",
+   "blue"
+  ],
+  [
+   "BUSINESS...",
+   "ink"
+  ]
+ ],
+ "sub": "...without telling me. We'll start:",
+ "rows": [
+  [
+   "1",
+   "You know customers by name"
+  ],
+  [
+   "2",
+   "Best marketing: the ballgame"
+  ],
+  [
+   "3",
+   "Weather is your sales report"
+  ]
+ ],
+ "prompt": "Your turn, in the comments...",
+ "layout": "question",
+ "date": "mp-2027-01-23-pm",
+ "howie": {}
+}

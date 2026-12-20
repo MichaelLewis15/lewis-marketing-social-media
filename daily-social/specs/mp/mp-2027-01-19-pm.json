@@ -1,0 +1,28 @@
+{
+ "eyebrow": "DO THIS, NOT THAT",
+ "head": [
+  [
+   "HOW DID YOU",
+   "ink"
+  ],
+  [
+   "HEAR ABOUT US?",
+   "blue"
+  ]
+ ],
+ "dont": [
+  "A free-text box nobody reads",
+  "Asking after the sale",
+  "Guessing at month end"
+ ],
+ "do": [
+  "A dropdown of your real channels",
+  "Asked on every form and call",
+  "Saved to the contact in your CRM"
+ ],
+ "layout": "versus",
+ "rows": [],
+ "sub": "",
+ "date": "mp-2027-01-19-pm",
+ "howie": {}
+}

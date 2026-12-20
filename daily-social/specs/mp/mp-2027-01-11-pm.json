@@ -1,0 +1,42 @@
+{
+ "eyebrow": "MYTH MONDAY",
+ "head": [
+  [
+   "SMALL TOWN?",
+   "ink"
+  ],
+  [
+   "GOOGLE ADS",
+   "ink"
+  ],
+  [
+   "CAN STILL WORK.",
+   "blue"
+  ]
+ ],
+ "sub": "You set the budget. Start small and tight.",
+ "myth": "Google Ads are too expensive for a small town.",
+ "fact": "You set the budget. Aim at the searches that mean buy.",
+ "rows": [
+  [
+   "1",
+   "Target the towns you serve"
+  ],
+  [
+   "2",
+   "Bid on exact phrases"
+  ],
+  [
+   "3",
+   "Add negative keywords"
+  ],
+  [
+   "4",
+   "Track calls and forms"
+  ]
+ ],
+ "bottom": "Tight beats big.",
+ "date": "mp-2027-01-11-pm",
+ "layout": "myth",
+ "howie": {}
+}

@@ -1,0 +1,38 @@
+{
+ "eyebrow": "FRIDAY FIX",
+ "head": [
+  [
+   "YOUR LINK",
+   "ink"
+  ],
+  [
+   "IN BIO",
+   "blue"
+  ],
+  [
+   "IN 10 MINUTES.",
+   "ink"
+  ]
+ ],
+ "sub": "Send profile visitors to one simple page, not your whole menu.",
+ "rows": [
+  [
+   "1",
+   "Three links, not twelve"
+  ],
+  [
+   "2",
+   "Book or call link first"
+  ],
+  [
+   "3",
+   "Test it on your phone"
+  ]
+ ],
+ "message": "Our links: Book a visit. See our services. Read our reviews.",
+ "reply": "Just booked for Tuesday.",
+ "bottom": "Fewer choices. More bookings.",
+ "layout": "phone",
+ "date": "mp-2027-01-15-am",
+ "howie": {}
+}

@@ -1,0 +1,34 @@
+{
+ "eyebrow": "SEO TIP",
+ "url": "search.google.com/search-console",
+ "head": [
+  [
+   "FREE GOOGLE TOOL:",
+   "ink"
+  ],
+  [
+   "3 REPORTS TO CHECK",
+   "blue"
+  ]
+ ],
+ "sub": "See what people search to find you, for free.",
+ "button": "Start now",
+ "rows": [
+  [
+   "1",
+   "Queries: what people searched"
+  ],
+  [
+   "2",
+   "Pages: which pages show up"
+  ],
+  [
+   "3",
+   "Indexing: what Google skipped"
+  ]
+ ],
+ "bottom": "Fifteen minutes a month.",
+ "layout": "browser",
+ "date": "mp-2027-01-14-am",
+ "howie": {}
+}

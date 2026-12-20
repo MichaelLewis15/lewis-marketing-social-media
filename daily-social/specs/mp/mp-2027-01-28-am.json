@@ -1,0 +1,39 @@
+{
+ "eyebrow": "AI SEARCH",
+ "head": [
+  [
+   "ASK CHATGPT",
+   "ink"
+  ],
+  [
+   "ABOUT YOUR",
+   "ink"
+  ],
+  [
+   "BUSINESS.",
+   "blue"
+  ]
+ ],
+ "sub": "45% of consumers now use AI for local recommendations (BrightLocal, 2026).",
+ "rows": [
+  [
+   "1",
+   "Complete your Google profile"
+  ],
+  [
+   "2",
+   "A clear page for every service"
+  ],
+  [
+   "3",
+   "Steady, recent reviews"
+  ]
+ ],
+ "message": "Who's the best plumber in Orange City?",
+ "reply": "Here are a few local options...",
+ "bottom": "Make sure you're in the answer.",
+ "layout": "phone",
+ "date": "mp-2027-01-28-am",
+ "howie": {},
+ "from": "ChatGPT"
+}

@@ -1,0 +1,39 @@
+{
+ "eyebrow": "WEEKEND MISSION",
+ "month": "FEB",
+ "day": "1",
+ "weekday": "Monday",
+ "head": [
+  [
+   "PLAN FEBRUARY",
+   "ink"
+  ],
+  [
+   "IN 20",
+   "blue"
+  ],
+  [
+   "MINUTES.",
+   "ink"
+  ]
+ ],
+ "sub": "Four posts a week, scheduled before Monday.",
+ "rows": [
+  [
+   "1",
+   "A tip and a photo of your work"
+  ],
+  [
+   "2",
+   "A customer story, with their OK"
+  ],
+  [
+   "3",
+   "A clear next step"
+  ]
+ ],
+ "bottom": "Then reply to every comment.",
+ "layout": "calendar",
+ "date": "mp-2027-01-30-am",
+ "howie": {}
+}

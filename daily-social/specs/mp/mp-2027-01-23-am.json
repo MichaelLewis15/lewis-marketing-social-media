@@ -1,0 +1,32 @@
+{
+ "eyebrow": "WEEKEND MISSION",
+ "head": [
+  [
+   "Steal your",
+   "ink"
+  ],
+  [
+   "customers' words:",
+   "blue"
+  ]
+ ],
+ "rows": [
+  [
+   "1",
+   "Read your last 10 reviews"
+  ],
+  [
+   "2",
+   "Circle the words they repeat"
+  ],
+  [
+   "3",
+   "Put them on your homepage"
+  ]
+ ],
+ "bottom": "They already wrote your best headline.",
+ "layout": "note",
+ "sub": "",
+ "date": "mp-2027-01-23-am",
+ "howie": {}
+}

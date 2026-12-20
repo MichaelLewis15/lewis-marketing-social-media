@@ -1,0 +1,36 @@
+{
+ "eyebrow": "YOUR TURN",
+ "head": [
+  [
+   "WHAT MARKETING",
+   "ink"
+  ],
+  [
+   "TASK DO YOU KEEP",
+   "ink"
+  ],
+  [
+   "PUTTING OFF?",
+   "blue"
+  ]
+ ],
+ "sub": "Tell us. We'll reply with the fastest first step.",
+ "rows": [
+  [
+   "1",
+   "Updating the website"
+  ],
+  [
+   "2",
+   "Asking for reviews"
+  ],
+  [
+   "3",
+   "Following up with leads"
+  ]
+ ],
+ "prompt": "Tell us in the comments...",
+ "layout": "question",
+ "date": "mp-2027-01-25-pm",
+ "howie": {}
+}

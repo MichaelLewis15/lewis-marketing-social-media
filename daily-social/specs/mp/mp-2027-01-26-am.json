@@ -1,0 +1,40 @@
+{
+ "eyebrow": "DATA PRIVACY WEEK",
+ "head": [
+  [
+   "IS YOUR WEBSITE",
+   "ink"
+  ],
+  [
+   "PRIVACY READY?",
+   "blue"
+  ]
+ ],
+ "sub": "Data Privacy Week runs Jan 25-29. Five quick checks.",
+ "rows": [
+  [
+   "1",
+   "Privacy policy linked in the footer"
+  ],
+  [
+   "2",
+   "Forms ask only what you need"
+  ],
+  [
+   "3",
+   "Site and forms use https"
+  ],
+  [
+   "4",
+   "Only the right people see records"
+  ],
+  [
+   "5",
+   "Text consent checkbox on forms"
+  ]
+ ],
+ "bottom": "Trust is part of your marketing.",
+ "layout": "checklist",
+ "date": "mp-2027-01-26-am",
+ "howie": {}
+}

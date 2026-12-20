@@ -1,0 +1,44 @@
+{
+ "format": "stat",
+ "style": "cards",
+ "howie": false,
+ "music": 3,
+ "pace": 0.85,
+ "eyebrow": "GOOGLE REVIEWS",
+ "head1": "How many Google reviews",
+ "head2": "do you need?",
+ "sub2": "Almost half of people have a number in mind.",
+ "stats": [
+  {
+   "value": "47%",
+   "label": "won't use a business with fewer than 20 reviews",
+   "source": "BrightLocal Local Consumer Review Survey 2026",
+   "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+   "vo": "Forty-seven percent won't use a business with fewer than *twenty* reviews."
+  },
+  {
+   "value": "31%",
+   "label": "only use a business rated 4.5 stars or higher, up from 17%",
+   "source": "BrightLocal Local Consumer Review Survey 2026",
+   "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+   "vo": "And thirty-one percent will only use a business rated four and a half stars or *higher*. Up from seventeen."
+  }
+ ],
+ "cta": "Aim for 20 recent reviews.",
+ "cta2": "Send this to whoever asks for reviews.",
+ "button": "",
+ "vo": {
+  "intro": "How many Google reviews do you need before people *call*? Almost half of people have a number in mind.",
+  "outro": "Aim for twenty recent reviews. Ask every happy customer the *same day*. And send this to whoever asks for reviews."
+ },
+ "gbpTitle": "How many Google reviews is enough?",
+ "out": "daily/video/2027-01-10-mp-pm",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169",
+  "45",
+  "11"
+ ],
+ "note": "Monthly planner Jan 2027 draft mp-2027-01-10-pm (review)"
+}

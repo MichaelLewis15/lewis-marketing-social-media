@@ -1,0 +1,36 @@
+{
+ "eyebrow": "MARKETING ANALYTICS",
+ "head": [
+  [
+   "WHICH POST BROUGHT",
+   "ink"
+  ],
+  [
+   "THAT LEAD?",
+   "blue"
+  ]
+ ],
+ "sub": "Tag your links and Google Analytics will tell you.",
+ "rows": [
+  [
+   "1",
+   "Open Google's Campaign URL Builder"
+  ],
+  [
+   "2",
+   "Add source, medium, campaign"
+  ],
+  [
+   "3",
+   "Share the tagged link every time"
+  ],
+  [
+   "4",
+   "Check Traffic acquisition"
+  ]
+ ],
+ "bottom": "Know what brings leads, not just likes.",
+ "date": "mp-2027-01-03-am",
+ "layout": "steps",
+ "howie": {}
+}

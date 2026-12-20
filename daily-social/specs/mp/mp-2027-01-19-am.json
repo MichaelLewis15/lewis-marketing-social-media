@@ -1,0 +1,37 @@
+{
+ "eyebrow": "WEBSITE TIP",
+ "big": "3",
+ "head": [
+  [
+   "FREE CHECKS",
+   "ink"
+  ],
+  [
+   "FOR A SLOW",
+   "ink"
+  ],
+  [
+   "WEBSITE",
+   "blue"
+  ]
+ ],
+ "sub": "Test your site the way customers see it: on a phone.",
+ "rows": [
+  [
+   "1",
+   "Run PageSpeed Insights (mobile)"
+  ],
+  [
+   "2",
+   "Open it on cellular data"
+  ],
+  [
+   "3",
+   "Shrink oversized photos"
+  ]
+ ],
+ "bottom": "Faster pages, fewer people giving up.",
+ "layout": "number",
+ "date": "mp-2027-01-19-am",
+ "howie": {}
+}

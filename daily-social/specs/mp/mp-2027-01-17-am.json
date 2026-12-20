@@ -1,0 +1,36 @@
+{
+ "eyebrow": "QUOTE FOLLOW-UP",
+ "head": [
+  [
+   "SENT A QUOTE AND",
+   "ink"
+  ],
+  [
+   "HEARD NOTHING?",
+   "blue"
+  ]
+ ],
+ "sub": "A simple plan so good quotes don't go cold.",
+ "rows": [
+  [
+   "1",
+   "Same day: thank-you text"
+  ],
+  [
+   "2",
+   "Day 2: answer a common question"
+  ],
+  [
+   "3",
+   "Day 5: a quick call"
+  ],
+  [
+   "4",
+   "Day 10: \"Close this out?\""
+  ]
+ ],
+ "bottom": "Automate it once. It runs every time.",
+ "layout": "steps",
+ "date": "mp-2027-01-17-am",
+ "howie": {}
+}

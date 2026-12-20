@@ -1,0 +1,43 @@
+{
+ "format": "list",
+ "style": "navy",
+ "howie": true,
+ "voice": true,
+ "music": 1,
+ "pace": 0.85,
+ "itemWord": "SETTING",
+ "eyebrow": "FACEBOOK LEAD ADS",
+ "head1": "Running Facebook lead ads?",
+ "head2": "Change these 3 settings.",
+ "sub2": "More leads isn't the goal. Leads who pick up are.",
+ "week": "For Facebook and Instagram ads",
+ "items": [
+  {
+   "title": "Pick Higher intent",
+   "why": "It adds a review step, so people check their info before they send it.",
+   "short": "Higher intent",
+   "vo": "Setting one: choose *Higher intent* as the form type. It adds a review step, so people check their info before they hit send."
+  },
+  {
+   "title": "Ask one qualifying question",
+   "why": "Your service area or their timeline, so you know who's ready.",
+   "short": "One question",
+   "vo": "Setting two: add *one* qualifying question, like your service area, or when they need it done."
+  },
+  {
+   "title": "Send leads to your CRM",
+   "why": "Then text them back in minutes, not days.",
+   "short": "Fast reply",
+   "vo": "Setting three: send every lead straight to your CRM, and text them back in *minutes*, not days."
+  }
+ ],
+ "cta": "Better leads, not just more.",
+ "cta2": "Send this to whoever runs your Facebook ads.",
+ "button": "",
+ "vo": {
+  "intro": "Running Facebook lead ads? Change these three settings. More leads isn't the goal. Leads who *pick up* are.",
+  "outro": "Better leads, not just more. Send this to whoever runs your Facebook ads."
+ },
+ "gbpTitle": "3 Facebook lead ad settings for better leads",
+ "out": "daily/video/2027-01-17-mp-pm"
+}

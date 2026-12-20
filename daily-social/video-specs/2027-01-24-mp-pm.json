@@ -1,0 +1,38 @@
+{
+ "format": "myth",
+ "style": "bold",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "music": 0,
+ "eyebrow": "LOCAL SEO MYTHS",
+ "head1": "3 local SEO myths,",
+ "head2": "with Google's own answers.",
+ "sub2": "Number 2 can get your profile suspended.",
+ "items": [
+  {
+   "myth": "Paying for Google Ads boosts your Maps ranking.",
+   "fact": "Google says there's no way to request or pay for a better local ranking.",
+   "vo": "Myth: paying for Google Ads boosts your Maps ranking. Fact: Google says there's *no way* to request or pay for a better local ranking."
+  },
+  {
+   "myth": "Adding keywords to your business name helps you rank.",
+   "fact": "Google says use your real-world name. Extra words can get a profile suspended.",
+   "vo": "Myth: adding keywords to your business name helps you rank. Fact: Google says use your *real-world* name. Extra words can get a profile suspended."
+  },
+  {
+   "myth": "Reviews only matter for your star rating.",
+   "fact": "Google says more reviews and helpful replies can help your local ranking.",
+   "vo": "Myth: reviews only matter for your star rating. Fact: Google says more reviews, and helpful *replies*, can help your local ranking."
+  }
+ ],
+ "cta": "Real name. Real reviews. Real replies.",
+ "cta2": "Send this to whoever runs your Google listing.",
+ "button": "",
+ "vo": {
+  "intro": "Three local SEO myths, with Google's *own* answers. Number two can get your profile suspended.",
+  "outro": "Real name, real reviews, real replies. Send this to whoever runs your Google listing."
+ },
+ "gbpTitle": "3 local SEO myths, with Google's own answers",
+ "out": "daily/video/2027-01-24-mp-pm"
+}

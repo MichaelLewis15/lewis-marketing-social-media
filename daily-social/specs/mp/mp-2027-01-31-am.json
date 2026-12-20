@@ -1,0 +1,51 @@
+{
+ "eyebrow": "WEBSITE TIP",
+ "head": [
+  [
+   "PUT FACES ON",
+   "ink"
+  ],
+  [
+   "YOUR ABOUT",
+   "ink"
+  ],
+  [
+   "PAGE.",
+   "blue"
+  ]
+ ],
+ "sub": "People hire people. Show them who they'll work with.",
+ "rows": [
+  [
+   "1",
+   "A real team photo"
+  ],
+  [
+   "2",
+   "One line per person"
+  ],
+  [
+   "3",
+   "Why you started"
+  ],
+  [
+   "4",
+   "The towns you serve"
+  ]
+ ],
+ "visual": {
+  "kind": "checklist",
+  "title": "ABOUT PAGE",
+  "items": [
+   "Team photo",
+   "Names and roles",
+   "Your story",
+   "Towns served",
+   "Book button"
+  ]
+ },
+ "bottom": "Faces build trust before the first call.",
+ "layout": "classic",
+ "date": "mp-2027-01-31-am",
+ "howie": {}
+}

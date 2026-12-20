@@ -1,0 +1,39 @@
+{
+ "eyebrow": "GOOGLE ADS TIP",
+ "head": [
+  [
+   "ARE YOUR ADS",
+   "ink"
+  ],
+  [
+   "COUNTING",
+   "ink"
+  ],
+  [
+   "PHONE CALLS?",
+   "blue"
+  ]
+ ],
+ "sub": "If calls are your best leads, Google Ads should count them.",
+ "rows": [
+  [
+   "1",
+   "Turn on call conversions"
+  ],
+  [
+   "2",
+   "Track website calls too"
+  ],
+  [
+   "3",
+   "Set a minimum call length"
+  ]
+ ],
+ "message": "Call from your ad: furnace repair Sioux Center, 2 min 40 sec",
+ "reply": "Counted as a conversion.",
+ "bottom": "Count what actually rings.",
+ "layout": "phone",
+ "date": "mp-2027-01-24-am",
+ "howie": {},
+ "from": "Google Ads"
+}

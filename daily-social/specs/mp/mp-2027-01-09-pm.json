@@ -1,0 +1,40 @@
+{
+ "eyebrow": "WEEKEND MISSION",
+ "head": [
+  [
+   "SEARCH YOUR BUSINESS",
+   "ink"
+  ],
+  [
+   "LIKE A STRANGER.",
+   "blue"
+  ]
+ ],
+ "sub": "Five checks on Google and Maps, on your phone.",
+ "rows": [
+  [
+   "1",
+   "Hours are right"
+  ],
+  [
+   "2",
+   "Photos are recent"
+  ],
+  [
+   "3",
+   "Phone calls in one tap"
+  ],
+  [
+   "4",
+   "Latest review has a reply"
+  ],
+  [
+   "5",
+   "Website link works"
+  ]
+ ],
+ "bottom": "Fix it before Monday.",
+ "date": "mp-2027-01-09-pm",
+ "layout": "checklist",
+ "howie": {}
+}

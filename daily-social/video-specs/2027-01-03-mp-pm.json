@@ -1,0 +1,72 @@
+{
+ "format": "list",
+ "style": "yearend",
+ "howie": true,
+ "music": 1,
+ "pace": 0.85,
+ "itemWord": "SLIDE",
+ "eyebrow": "YOUR BUSINESS, WRAPPED",
+ "head1": "Everyone posted their Wrapped.",
+ "head2": "Where's your business's?",
+ "sub2": "Five slides. Real numbers only.",
+ "week": "A year-in-review post in 5 slides",
+ "items": [
+  {
+   "title": "Customers you served in 2026",
+   "why": "Count them from your records.",
+   "tag": "Slide 1",
+   "short": "Served",
+   "vo": "Slide one: how many customers you *served* in 2026. Count them from your records."
+  },
+  {
+   "title": "Your favorite project",
+   "why": "Ask the customer before you share it.",
+   "tag": "Slide 2",
+   "short": "Favorite",
+   "vo": "Slide two: your *favorite* project of the year. Ask the customer before you share it."
+  },
+  {
+   "title": "Something new this year",
+   "why": "A team member, a service, a location.",
+   "tag": "Slide 3",
+   "short": "New",
+   "vo": "Slide three: something *new*. A team member, a service, a location."
+  },
+  {
+   "title": "A thank-you",
+   "why": "To the people who chose you.",
+   "tag": "Slide 4",
+   "short": "Thanks",
+   "vo": "Slide four: a *thank-you* to the people who chose you."
+  },
+  {
+   "title": "What's coming in 2027",
+   "why": "Give them a reason to follow along.",
+   "tag": "Slide 5",
+   "short": "Next",
+   "vo": "Slide five: what's coming in 2027. Give them a reason to *follow along*."
+  }
+ ],
+ "cta": "Post yours this week.",
+ "cta2": "Send this to whoever runs your Facebook page.",
+ "button": "",
+ "loop": {
+  "type": "toss",
+  "tease": "Wait for it...",
+  "payoff": "That's a wrap."
+ },
+ "vo": {
+  "intro": "Everyone posted their Wrapped. So where's your *business's*? Five slides. Real numbers only.",
+  "outro": "Post yours this week. And send this to whoever runs your Facebook page."
+ },
+ "gbpTitle": "Make a Wrapped post for your business",
+ "out": "daily/video/2027-01-03-mp-pm",
+ "voice": true,
+ "sizes": [
+  "916",
+  "169",
+  "45",
+  "11"
+ ],
+ "note": "Monthly planner Jan 2027 draft mp-2027-01-03-pm (review)"
+}

@@ -1,0 +1,21 @@
+{
+ "eyebrow": "WOULD YOU RATHER",
+ "head": [
+  [
+   "10 NEW REVIEWS OR",
+   "ink"
+  ],
+  [
+   "100 NEW FOLLOWERS?",
+   "blue"
+  ]
+ ],
+ "a": "10 new Google reviews",
+ "b": "100 new followers",
+ "ask": "Comment A or B",
+ "layout": "poll",
+ "rows": [],
+ "sub": "",
+ "date": "mp-2027-01-21-pm",
+ "howie": {}
+}

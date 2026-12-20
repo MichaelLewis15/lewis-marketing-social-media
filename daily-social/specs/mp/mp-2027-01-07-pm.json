@@ -1,0 +1,36 @@
+{
+ "eyebrow": "ASK ME ANYTHING",
+ "head": [
+  [
+   "WHAT DO YOU WANT",
+   "ink"
+  ],
+  [
+   "TO KNOW ABOUT",
+   "ink"
+  ],
+  [
+   "MARKETING IN 2027?",
+   "blue"
+  ]
+ ],
+ "sub": "Real questions. Real answers. Every one gets a reply.",
+ "rows": [
+  [
+   "1",
+   "Google Ads in a small town?"
+  ],
+  [
+   "2",
+   "How often should I post?"
+  ],
+  [
+   "3",
+   "What should my website do?"
+  ]
+ ],
+ "prompt": "Ask your question in the comments...",
+ "date": "mp-2027-01-07-pm",
+ "layout": "question",
+ "howie": {}
+}

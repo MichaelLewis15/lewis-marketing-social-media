@@ -1,0 +1,49 @@
+{
+ "format": "list",
+ "style": "bold",
+ "howie": true,
+ "voice": true,
+ "pace": 0.85,
+ "music": 2,
+ "itemWord": "TO-DO",
+ "eyebrow": "FEBRUARY CHECKLIST",
+ "head1": "Your February marketing checklist.",
+ "head2": "4 to-dos. Number 4 tells you what to do more of.",
+ "week": "Save this for Monday",
+ "items": [
+  {
+   "title": "Set Presidents' Day hours on Google",
+   "why": "Monday, Feb 15. Update special hours if yours change.",
+   "short": "Hours"
+  },
+  {
+   "title": "Plan Valentine's posts now",
+   "why": "Feb 14. Gifts, dining or date nights? Post the week before.",
+   "short": "Valentine's"
+  },
+  {
+   "title": "Ask January's customers for reviews",
+   "why": "Text your review link while the job is fresh.",
+   "short": "Reviews"
+  },
+  {
+   "title": "Check January's leads by source",
+   "why": "Google, Facebook, referral? Do more of what worked.",
+   "short": "Leads"
+  }
+ ],
+ "loop": {
+  "type": "toss",
+  "tease": "Wait for it...",
+  "payoff": "Nothing but net. February's ready."
+ },
+ "cta": "One to-do a week. February's done.",
+ "cta2": "Send this to your business partner.",
+ "button": "",
+ "vo": {
+  "intro": "Your February marketing checklist. Four to-dos, and number four tells you what to do *more* of.",
+  "outro": "One to-do a week, and February's done. Send this to your business partner."
+ },
+ "gbpTitle": "Your February marketing checklist",
+ "out": "daily/video/2027-01-31-mp-pm"
+}

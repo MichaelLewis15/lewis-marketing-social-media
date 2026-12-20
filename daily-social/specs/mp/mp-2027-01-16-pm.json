@@ -1,0 +1,36 @@
+{
+ "eyebrow": "YOUR TURN",
+ "head": [
+  [
+   "WHAT'S YOUR ONE",
+   "ink"
+  ],
+  [
+   "MARKETING GOAL",
+   "ink"
+  ],
+  [
+   "FOR 2027?",
+   "blue"
+  ]
+ ],
+ "sub": "Pick one. We'll reply with a first step.",
+ "rows": [
+  [
+   "1",
+   "More calls"
+  ],
+  [
+   "2",
+   "More Google reviews"
+  ],
+  [
+   "3",
+   "A better website"
+  ]
+ ],
+ "prompt": "Tell us in the comments...",
+ "layout": "question",
+ "date": "mp-2027-01-16-pm",
+ "howie": {}
+}
