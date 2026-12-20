@@ -1,0 +1,72 @@
+[
+ null,
+ {
+  "scene": 1,
+  "text": "Your February marketing checklist. Four to-dos, and number four tells you what to do more of.",
+  "spoken": "Your February marketing checklist. Four to-dos, and number four tells you what to do more of.",
+  "heard": "your February marketing checklist. For Tadaas and number four tells you what to do more of.",
+  "match": 0.959,
+  "ok": true,
+  "diffs": [
+   "four to dos -> for tadaas"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Set Presidents' Day hours on Google. Monday, Feb 15. Update special hours if yours change.",
+  "spoken": "Set Presidents' Day hours on Google. Monday, February 15. Update special hours if yours change.",
+  "heard": "Set President's Day Hours on Google. Monday, February 15. Update special hours if yours change.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "presidents -> president s"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Plan Valentine's posts now. Feb 14. Gifts, dining or date nights? Post the week before.",
+  "spoken": "Plan Valentine's posts now. February 14. Gifts, dining or date nights? Post the week before.",
+  "heard": "Plan Valentine's posts now. February 14. Gifts dining or date nights. Post the week before.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Ask January's customers for reviews. Text your review link while the job is fresh.",
+  "spoken": "Ask January's customers for reviews. Text your review link while the job is fresh.",
+  "heard": "Ask January's customers for reviews. Text your review link while the job is fresh.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "Check January's leads by source. Google, Facebook, referral? Do more of what worked.",
+  "spoken": "Check January's leads by source. Google, Facebook, referral? Do more of what worked.",
+  "heard": "Check January's leads by source. Google Facebook referral. Do more of what worked.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 6,
+  "text": "Nothing but net. February's ready.",
+  "spoken": "Nothing but net. February's ready.",
+  "heard": "Nothing but net. February's ready.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 7,
+  "text": "One to-do a week, and February's done. Send this to your business partner.",
+  "spoken": "One to-do a week, and February's done. Send this to your business partner.",
+  "heard": "one to do a week in February's done. Send this to your business partner.",
+  "match": 0.973,
+  "ok": true,
+  "diffs": [
+   "and -> in"
+  ]
+ }
+]

@@ -1,0 +1,86 @@
+[
+ null,
+ {
+  "scene": 1,
+  "text": "Five things I'd never do as a small business owner in 2027. Number five is the one almost everyone does.",
+  "spoken": "Five things I'd never do as a small business owner in 2027. Number five is the one almost everyone does.",
+  "heard": "Five things I'd never do as a small business owner in 2027. Number five is the one almost everyone does.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "One: let a new lead wait until tomorrow. They're calling the next business today.",
+  "spoken": "One: let a new lead wait until tomorrow. They're calling the next business today.",
+  "heard": "1a. Let a new lead wait until tomorrow. They're calling the next business today.",
+  "match": 0.961,
+  "ok": true,
+  "diffs": [
+   "one -> 1a"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Two: run ads without tracking calls and forms.",
+  "spoken": "Two: run ads without tracking calls and forms.",
+  "heard": "2. Run ads without tracking calls and forms.",
+  "match": 0.944,
+  "ok": true,
+  "diffs": [
+   "two -> 2"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Three: leave a review unanswered. The next customer reads your reply.",
+  "spoken": "Three: leave a review unanswered. The next customer reads your reply.",
+  "heard": "3. Leave a review unanswered. The next customer reads your reply.",
+  "match": 0.944,
+  "ok": true,
+  "diffs": [
+   "three -> 3"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Four: pay for a website I can't update myself.",
+  "spoken": "Four: pay for a website I can't update myself.",
+  "heard": "4. Pay for website I can't update myself.",
+  "match": 0.909,
+  "ok": true,
+  "diffs": [
+   "four -> 4",
+   "a -> "
+  ]
+ },
+ {
+  "scene": 6,
+  "text": "And five, the one almost everyone does: post without telling people what to do next.",
+  "spoken": "And five, the one almost everyone does: post without telling people what to do next.",
+  "heard": "in five the one almost everyone does. Post without telling people what to do next.",
+  "match": 0.977,
+  "ok": true,
+  "diffs": [
+   "and -> in"
+  ]
+ },
+ {
+  "scene": 7,
+  "text": "One fix at a time.",
+  "spoken": "One fix at a time.",
+  "heard": "One fix at a time.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 8,
+  "text": "Which one would you add? Send this to your business partner.",
+  "spoken": "Which one would you add? Send this to your business partner.",
+  "heard": "Which one would you add? Send this to your business partner.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

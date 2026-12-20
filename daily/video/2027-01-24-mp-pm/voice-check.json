@@ -1,0 +1,49 @@
+[
+ {
+  "scene": 0,
+  "text": "Three local SEO myths, with Google's own answers. Number two can get your profile suspended.",
+  "spoken": "Three local S.E.O. myths, with Google's own answers. Number two can get your profile suspended.",
+  "heard": "three local SEO myths with Google's own answers. Number two can get your profile suspended.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Myth: paying for Google Ads boosts your Maps ranking. Fact: Google says there's no way to request or pay for a better local ranking.",
+  "spoken": "Myth: paying for Google Ads boosts your Maps ranking. Fact: Google says there's no way to request or pay for a better local ranking.",
+  "heard": "Myth. Paying for Google Ads boost your maps ranking. Fact. Google says there's no way to request or pay for a better local ranking.",
+  "match": 0.995,
+  "ok": true,
+  "diffs": [
+   "boosts -> boost"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Myth: adding keywords to your business name helps you rank. Fact: Google says use your real-world name. Extra words can get a profile suspended.",
+  "spoken": "Myth: adding keywords to your business name helps you rank. Fact: Google says use your real-world name. Extra words can get a profile suspended.",
+  "heard": "Myth. Adding keywords to your business name helps you rank. Fact. Google says use your real -world name. Extra words can get a profile suspended.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Myth: reviews only matter for your star rating. Fact: Google says more reviews, and helpful replies, can help your local ranking.",
+  "spoken": "Myth: reviews only matter for your star rating. Fact: Google says more reviews, and helpful replies, can help your local ranking.",
+  "heard": "Myth. Reviews only matter for your star rating. Fact. Google says more reviews and helpful replies can help your local ranking.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Real name, real reviews, real replies. Send this to whoever runs your Google listing.",
+  "spoken": "Real name, real reviews, real replies. Send this to whoever runs your Google listing.",
+  "heard": "real name, real reviews, real replies. Send this to whoever runs your Google listing.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

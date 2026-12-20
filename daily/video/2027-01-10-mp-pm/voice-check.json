@@ -1,0 +1,47 @@
+[
+ {
+  "scene": 0,
+  "text": "How many Google reviews do you need before people call? Almost half of people have a number in mind.",
+  "spoken": "How many Google reviews do you need before people call? Almost half of people have a number in mind.",
+  "heard": "How many Google reviews do you need before people call? Almost half of people have a number in mind.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Forty-seven percent won't use a business with fewer than twenty reviews.",
+  "spoken": "Forty-seven percent won't use a business with fewer than twenty reviews.",
+  "heard": "47 % won't use a business with fewer than 20 reviews.",
+  "match": 0.727,
+  "ok": true,
+  "diffs": [
+   "forty seven percent -> 47",
+   "twenty -> 20"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "And thirty-one percent will only use a business rated four and a half stars or higher. Up from seventeen.",
+  "spoken": "And thirty-one percent will only use a business rated four and a half stars or higher. Up from seventeen.",
+  "heard": "And 31 % will only use a business rated 4 .5 stars or higher, up from 17.",
+  "match": 0.686,
+  "ok": false,
+  "diffs": [
+   "thirty one percent -> 31",
+   "four and a half -> 4 5",
+   "seventeen -> 17"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Aim for twenty recent reviews. Ask every happy customer the same day. And send this to whoever asks for reviews.",
+  "spoken": "Aim for twenty recent reviews. Ask every happy customer the same day. And send this to whoever asks for reviews.",
+  "heard": "aim for 20 recent reviews. Ask every happy customer the same day. And send this to whoever asks for reviews.",
+  "match": 0.955,
+  "ok": true,
+  "diffs": [
+   "twenty -> 20"
+  ]
+ }
+]

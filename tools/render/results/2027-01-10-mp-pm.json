@@ -1,0 +1,43 @@
+{
+ "spec": "daily-social/video-specs/2027-01-10-mp-pm.json",
+ "out": "daily/video/2027-01-10-mp-pm",
+ "ok": true,
+ "at": "2026-12-20T22:26:45.860312Z",
+ "seconds": 25.5,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover11.jpg": "2bd48869f1",
+  "cover169.jpg": "1b99334a4f",
+  "cover45.jpg": "57219d3d79",
+  "cover916.jpg": "131f563713",
+  "gbp.png": "24fa41c218",
+  "qc.json": "71ed98afbe",
+  "v11.mp4": "03b6bed116",
+  "v169.mp4": "e381b0c1e6",
+  "v45.mp4": "bca0c23527",
+  "v916.mp4": "f9b95224ed",
+  "voice-check.json": "d68c4b41f1"
+ },
+ "voiceCheck": {
+  "ok": false,
+  "flagged": [
+   {
+    "scene": 2,
+    "text": "And thirty-one percent will only use a business rated four and a half stars or higher. Up from seventeen.",
+    "spoken": "And thirty-one percent will only use a business rated four and a half stars or higher. Up from seventeen.",
+    "heard": "And 31 % will only use a business rated 4 .5 stars or higher, up from 17.",
+    "match": 0.686,
+    "ok": false,
+    "diffs": [
+     "thirty one percent -> 31",
+     "four and a half -> 4 5",
+     "seventeen -> 17"
+    ]
+   }
+  ]
+ }
+}

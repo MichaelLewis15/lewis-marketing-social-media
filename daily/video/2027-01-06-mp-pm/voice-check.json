@@ -1,0 +1,44 @@
+[
+ {
+  "scene": 0,
+  "text": "Your contact form might be the reason leads stop. Watch what changes when it goes from nine fields to four.",
+  "spoken": "Your contact form might be the reason leads stop. Watch what changes when it goes from nine fields to four.",
+  "heard": "Your contact form might be the reason leads stop. Watch what changes when it goes from nine fields to four.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Before. Before: 9 fields. Nine fields to fill in. A button that says Submit. No idea what happens next.",
+  "spoken": "Before. Before: 9 fields. Nine fields to fill in. A button that says Submit. No idea what happens next.",
+  "heard": "before, before, nine fields, nine fields to fill in, a button that says submit, no idea what happens next.",
+  "match": 0.969,
+  "ok": true,
+  "diffs": [
+   "9 -> nine"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "After. After: 4 fields. Name, phone, email, what you need. A button that says Get my quote. When they'll hear back. An instant text confirmation.",
+  "spoken": "After. After: 4 fields. Name, phone, email, what you need. A button that says Get my quote. When they'll hear back. An instant text confirmation.",
+  "heard": "After, after, four fields. Name phone email what you need. A button that says get my quote. When they'll hear back, an instant text confirmation.",
+  "match": 0.978,
+  "ok": true,
+  "diffs": [
+   "4 -> four"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Take our free sixty-second website test. And send this to whoever built your website.",
+  "spoken": "Take our free sixty-second website test. And send this to whoever built your website.",
+  "heard": "Take our free 60 -second website test and send this to whoever built your website.",
+  "match": 0.948,
+  "ok": true,
+  "diffs": [
+   "sixty -> 60"
+  ]
+ }
+]

@@ -1,0 +1,85 @@
+[
+ null,
+ {
+  "scene": 1,
+  "text": "Everyone posted their Wrapped. So where's your business's? Five slides. Real numbers only.",
+  "spoken": "Everyone posted their Wrapped. So where's your business's? Five slides. Real numbers only.",
+  "heard": "Everyone posted their wrapped. So where's your businesses? Five slides, real numbers only.",
+  "match": 0.993,
+  "ok": true,
+  "diffs": [
+   "business s -> businesses"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Slide one: how many customers you served in 2026. Count them from your records.",
+  "spoken": "Slide one: how many customers you served in 2026. Count them from your records.",
+  "heard": "Slide 1. How many customers you served in 2026? Count them from your records.",
+  "match": 0.968,
+  "ok": true,
+  "diffs": [
+   "one -> 1"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Slide two: your favorite project of the year. Ask the customer before you share it.",
+  "spoken": "Slide two: your favorite project of the year. Ask the customer before you share it.",
+  "heard": "Slide two, your favorite project of the year. Ask the customer before you share it.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Slide three: something new. A team member, a service, a location.",
+  "spoken": "Slide three: something new. A team member, a service, a location.",
+  "heard": "Slide 3. Something new. A team member a service a location.",
+  "match": 0.938,
+  "ok": true,
+  "diffs": [
+   "three -> 3"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Slide four: a thank-you to the people who chose you.",
+  "spoken": "Slide four: a thank-you to the people who chose you.",
+  "heard": "Slide 4, a thank you to the people who chose you.",
+  "match": 0.935,
+  "ok": true,
+  "diffs": [
+   "four -> 4"
+  ]
+ },
+ {
+  "scene": 6,
+  "text": "Slide five: what's coming in 2027. Give them a reason to follow along.",
+  "spoken": "Slide five: what's coming in 2027. Give them a reason to follow along.",
+  "heard": "Slide 5. What's coming in 2027. Give them a reason to follow along.",
+  "match": 0.952,
+  "ok": true,
+  "diffs": [
+   "five -> 5"
+  ]
+ },
+ {
+  "scene": 7,
+  "text": "That's a wrap.",
+  "spoken": "That's a wrap.",
+  "heard": "That's a wrap.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 8,
+  "text": "Post yours this week. And send this to whoever runs your Facebook page.",
+  "spoken": "Post yours this week. And send this to whoever runs your Facebook page.",
+  "heard": "Post yours this week, and send this to whoever runs your Facebook page.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

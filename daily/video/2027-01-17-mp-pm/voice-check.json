@@ -1,0 +1,50 @@
+[
+ {
+  "scene": 0,
+  "text": "Running Facebook lead ads? Change these three settings. More leads isn't the goal. Leads who pick up are.",
+  "spoken": "Running Facebook lead ads? Change these three settings. More leads isn't the goal. Leads who pick up are.",
+  "heard": "Running Facebook lead ads. Change these three settings. More leads isn't the goal. Lead to pick up R.",
+  "match": 0.963,
+  "ok": true,
+  "diffs": [
+   "leads who -> lead to",
+   "are -> r"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Setting one: choose Higher intent as the form type. It adds a review step, so people check their info before they hit send.",
+  "spoken": "Setting one: choose Higher intent as the form type. It adds a review step, so people check their info before they hit send.",
+  "heard": "Setting one, choose higher intent as the form type. It adds a review step so people check their info before they hit send.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Setting two: add one qualifying question, like your service area, or when they need it done.",
+  "spoken": "Setting two: add one qualifying question, like your service area, or when they need it done.",
+  "heard": "Setting two, add one qualifying question like your service area or when they need it done.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Setting three: send every lead straight to your CRM, and text them back in minutes, not days.",
+  "spoken": "Setting three: send every lead straight to your C.R.M., and text them back in minutes, not days.",
+  "heard": "Setting three. Send every lead straight to your CRM and text them back in minutes, not days.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Better leads, not just more. Send this to whoever runs your Facebook ads.",
+  "spoken": "Better leads, not just more. Send this to whoever runs your Facebook ads.",
+  "heard": "Better leads not just more. Send this to whoever runs your Facebook ads.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

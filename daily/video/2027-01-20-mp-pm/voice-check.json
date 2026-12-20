@@ -1,0 +1,40 @@
+[
+ {
+  "scene": 0,
+  "text": "Does your follow-up email say, just checking in? Here's the version that's easier to answer.",
+  "spoken": "Does your follow-up email say, just checking in? Here's the version that's easier to answer.",
+  "heard": "Does your follow -up emails say just checking in? Here's the version that's easier to answer.",
+  "match": 0.993,
+  "ok": true,
+  "diffs": [
+   "email -> emails"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Before. Subject line: just checking in. Three long paragraphs, and no question to answer.",
+  "spoken": "Before. Subject line: just checking in. Three long paragraphs, and no question to answer.",
+  "heard": "Before. Subject line. Just checking in. Three long paragraphs and no question to answer.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "After. The subject says what it's about. One specific question. One clear next step, sent within a day.",
+  "spoken": "After. The subject says what it's about. One specific question. One clear next step, sent within a day.",
+  "heard": "After, the subject says what it's about, one specific question, one clear next step sent within a day.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Make it easy to reply. Send this to whoever sends your follow-ups.",
+  "spoken": "Make it easy to reply. Send this to whoever sends your follow-ups.",
+  "heard": "Make it easy to reply. Send this to whoever sends your follow -ups.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

@@ -1,0 +1,29 @@
+{
+ "spec": "daily-social/video-specs/2027-01-03-mp-pm.json",
+ "out": "daily/video/2027-01-03-mp-pm",
+ "ok": true,
+ "at": "2026-12-20T22:15:41.523531Z",
+ "seconds": 44.6,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover11.jpg": "143dba6323",
+  "cover169.jpg": "01a5620fda",
+  "cover45.jpg": "12186a2d08",
+  "cover916.jpg": "51ebc45f4b",
+  "gbp.png": "c70a7da07d",
+  "qc.json": "71ed98afbe",
+  "v11.mp4": "2b8f627443",
+  "v169.mp4": "381d1b45db",
+  "v45.mp4": "3d338a7361",
+  "v916.mp4": "ef0922e222",
+  "voice-check.json": "85d34dc219"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}
