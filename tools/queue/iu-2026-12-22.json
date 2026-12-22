@@ -1,0 +1,118 @@
+{
+ "name": "iu-2026-12-22",
+ "requests": [
+  {
+   "key": "iu-2026-12-22",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-23T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "reel",
+    "summary": "Traffic down? Google Analytics can now tell you if it's just you.\n\nOn Dec 21, Google announced that Ask Advisor, the AI assistant in Google Analytics, now pulls in search interest data from Google Trends. That means you can ask whether your organic traffic dropped at the same time people stopped searching for what you sell.\n\nTry it this week:\n1. Open your Google Analytics property and click the Ask Advisor icon in the top-right corner.\n2. Ask: \"Did Google Search interest in my category slow down while my organic traffic dropped?\"\n3. If the whole market dipped, it's likely seasonal. If only your traffic dropped, check your website and Google listing.\n\nIt's in beta for English-language Analytics properties, so you may not see it yet. Google's announcement is linked in the first comment.\n\n#GoogleAnalytics #SEO #NWIowa",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-update/reel.mp4?v=661c96c9",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Google's announcement: https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/\nHow to open Ask Advisor: https://support.google.com/analytics/answer/16675569\n\nOnly your traffic dropped? Run our free website test: https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=industry-update&utm_content=piu-2026-12-22",
+    "facebookPostDetails": {
+     "type": "reel"
+    }
+   }
+  },
+  {
+   "key": "iu-2026-12-22",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-23T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "reel",
+    "summary": "Traffic down? Google Analytics can now tell you if it's just you.\n\nOn Dec 21, Google announced that Ask Advisor, the AI assistant in Google Analytics, now pulls in search interest data from Google Trends. That means you can ask whether your organic traffic dropped at the same time people stopped searching for what you sell.\n\nTry it this week:\n1. Open your Google Analytics property and click the Ask Advisor icon in the top-right corner.\n2. Ask: \"Did Google Search interest in my category slow down while my organic traffic dropped?\"\n3. If the whole market dipped, it's likely seasonal. If only your traffic dropped, check your website and Google listing.\n\nIt's in beta for English-language Analytics properties, so you may not see it yet. Google's announcement is linked in the first comment.\n\n#GoogleAnalytics #SmallBusinessTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-update/reel.mp4?v=661c96c9",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Google's announcement: https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/\nHow to open Ask Advisor: https://support.google.com/analytics/answer/16675569\n\nOnly your traffic dropped? Run our free website test: https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=industry-update&utm_content=piu-2026-12-22"
+   }
+  },
+  {
+   "key": "iu-2026-12-22",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-23T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Traffic down? Google Analytics can now tell you if it's just you. Ask Advisor, its AI assistant, now pulls in Google Trends data, so you can ask if search interest in your category fell when your organic traffic did. Whole market down: likely seasonal. Only you: check your site and Google listing. In beta for English-language properties. #GoogleAnalytics",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-update/reel.mp4?v=661c96c9",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": ""
+   }
+  },
+  {
+   "key": "iu-2026-12-22",
+   "ch": "linkedin",
+   "body": {
+    "accountIds": [
+     "6675e2e22123b7a466b82e33_Auzaxxusb4MezZd78QIC_98983841_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-23T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Traffic down? Google Analytics can now tell you if it's just you.\n\nOn Dec 21, Google announced that Ask Advisor, the Gemini-powered assistant in Google Analytics, now brings Google Trends search interest into its answers. For business owners, that answers the first question after any traffic drop: is it us, or is the whole market moving?\n\nHow to use it:\n1. Open Ask Advisor from the icon in the top-right corner of your Analytics property.\n2. Ask: \"Did Google Search interest in my category slow down while my organic traffic dropped?\"\n3. Market down too? It's likely seasonal, so plan around it. Only your traffic down? Look at your website, rankings and Google Business Profile.\n\nIt's in beta for English-language properties. Google's announcement is in the first comment.\n\n#GoogleAnalytics #SEO #SmallBusiness",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-update/reel.mp4?v=661c96c9",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Google's announcement: https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/\nHow to open Ask Advisor: https://support.google.com/analytics/answer/16675569\n\nOnly your traffic dropped? Run our free website test: https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=industry-update&utm_content=piu-2026-12-22"
+   }
+  },
+  {
+   "key": "iu-2026-12-22",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-23T01:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Traffic down? Google Analytics' Ask Advisor now pulls in Google Trends data, so you can ask if search interest in your category dropped too. Whole market down: likely seasonal. Only you: check your site. #GoogleAnalytics",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-update/reel.mp4?v=661c96c9",
+      "type": "video/mp4"
+     }
+    ],
+    "followUpComment": "Google's announcement: https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/\nHow to open Ask Advisor: https://support.google.com/analytics/answer/16675569\n\nOnly your traffic dropped? Run our free website test: https://lewismarketingoc.com/test-your-website/?utm_source=social&utm_medium=comment&utm_campaign=industry-update&utm_content=piu-2026-12-22"
+   }
+  }
+ ]
+}
