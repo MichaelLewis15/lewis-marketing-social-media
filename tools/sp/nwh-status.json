@@ -1,0 +1,14 @@
+{
+ "name": "nwh-status",
+ "records": [
+  {
+   "post_key": "nwh-2027-01-04",
+   "status": "scheduled",
+   "post_date": "2026-12-23",
+   "post_time": "7:00 PM",
+   "schedule_at": "2026-12-24T01:00:00.000Z",
+   "slot": "evening",
+   "notes": "Michael asked Dec 22 to post it as soon as the calendar allows. Scheduled Wed Dec 23 7:00 PM on Facebook, Instagram, Threads and Bluesky; LinkedIn Mon Jan 4 3:30 PM (LinkedIn already had 2 posts on Dec 23, and Dec 24 to Jan 1 is no-promotion). Media: 28 s reel showing the live site."
+  }
+ ]
+}
