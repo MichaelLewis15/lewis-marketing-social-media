@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-22-update",
+ "theme": "update",
+ "eyebrow": "WHAT CHANGED",
+ "tag": "GOOGLE ANALYTICS",
+ "date_line": "Announced Dec 21, 2026 by Google",
+ "head": [
+  [
+   "TRAFFIC DOWN?",
+   "ink"
+  ],
+  [
+   "ASK GOOGLE IF",
+   "ink"
+  ],
+  [
+   "IT'S JUST YOU.",
+   "blue"
+  ]
+ ],
+ "sub": "Ask Advisor, the AI assistant in Google Analytics, now checks Google Trends search interest for you.",
+ "slides": [
+  {
+   "title": "What changed",
+   "body": "Ask Advisor in Google Analytics can now bring Google Trends search interest into its answers.\nYou can ask if your organic traffic dropped while search interest in your category dropped too.",
+   "tip": "It's in beta for English-language Analytics properties."
+  },
+  {
+   "title": "Who it affects",
+   "body": "Any business that uses Google Analytics and gets customers from Google search.\nEspecially seasonal businesses, where a slow month can look like a website problem."
+  },
+  {
+   "title": "What to do this week",
+   "body": "Open Ask Advisor from the icon in the top-right corner of your Analytics property.\nAsk: \"Did Google Search interest in my category slow down while my organic traffic dropped?\"",
+   "tip": "Market down too? Don't panic. Only your traffic down? Check your site and Google listing."
+  }
+ ],
+ "cta": {
+  "head": "Questions about this change?",
+  "sub": "Google's announcement is linked in the first comment.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "Google Keyword blog, Dec 21, 2026",
+  "Google Analytics Help: Ask Advisor (Beta)"
+ ]
+}
