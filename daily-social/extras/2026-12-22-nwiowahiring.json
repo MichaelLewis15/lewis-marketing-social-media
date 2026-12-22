@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-22-nwiowahiring",
+ "theme": "playbook",
+ "eyebrow": "NEW FROM LEWIS MARKETING",
+ "tag": "NW IOWA HIRING",
+ "head": [
+  [
+   "HIRING IN",
+   "ink"
+  ],
+  [
+   "NORTHWEST",
+   "ink"
+  ],
+  [
+   "IOWA?",
+   "blue"
+  ]
+ ],
+ "sub": "NW Iowa Hiring is a job board built for local employers and the people who live here. Your first jobs post free.",
+ "slides": [
+  {
+   "title": "Built for local employers",
+   "body": "Post a job, keep track of applicants in your employer dashboard and book interviews in one place.\nYour first jobs are free.",
+   "tip": "Start at nwiowahiring.com/post-a-job"
+  },
+  {
+   "title": "Search by drive time",
+   "body": "Job seekers search by how far they want to drive, from 10 to 60 minutes from their town.\nApplying takes about 60 seconds."
+  },
+  {
+   "title": "Free tools for job seekers",
+   "body": "A free resume builder in English or Spanish, a paycheck calculator, a shift carpool board, and text or email job alerts.",
+   "tip": "Student and seasonal jobs have their own page."
+  },
+  {
+   "title": "About 40 towns",
+   "body": "From Orange City, Sioux Center, Sheldon and Le Mars to Spencer, Storm Lake, Spirit Lake, Sioux City and Sioux Falls."
+  }
+ ],
+ "cta": {
+  "head": "Hiring in 2027?",
+  "sub": "Post your first jobs free.",
+  "button": "nwiowahiring.com"
+ },
+ "sources": []
+}

@@ -1,0 +1,43 @@
+{
+ "name": "nwh-2027-01-04",
+ "records": [
+  {
+   "post_key": "nwh-2027-01-04",
+   "title": "NW Iowa Hiring: hiring in Northwest Iowa?",
+   "post_date": "2027-01-04",
+   "post_time": "1:00 PM",
+   "schedule_at": "2027-01-04T19:00:00.000Z",
+   "slot": "afternoon",
+   "status": "review",
+   "format": "carousel",
+   "channels": [
+    "facebook",
+    "instagram",
+    "threads",
+    "bluesky",
+    "linkedin"
+   ],
+   "series": "Lewis Marketing news",
+   "pillar": "Local",
+   "topic": "nwiowahiring-launch",
+   "goal": "Get Northwest Iowa employers to post their first jobs free on NW Iowa Hiring and job seekers to search it.",
+   "hook": "Hiring in Northwest Iowa? Your first job posts are free.",
+   "first_comment": "Post a job free: https://www.nwiowahiring.com/post-a-job/?utm_source=social&utm_medium=comment&utm_campaign=nwiowahiring-launch&utm_content=pnwh-2027-01-04\nFind jobs near you: https://www.nwiowahiring.com/jobs-search/?utm_source=social&utm_medium=comment&utm_campaign=nwiowahiring-launch&utm_content=pnwh-2027-01-04",
+   "alt_text": "Six-slide Lewis Marketing carousel about NW Iowa Hiring. The navy cover reads Hiring in Northwest Iowa? with Howie the robot. Slides cover tools for local employers, searching jobs by drive time, free tools for job seekers, the roughly 40 towns covered, and a last slide reading Hiring in 2027? Post your first jobs free at nwiowahiring.com.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-nwiowahiring/reel.mp4?v=b6e22f37",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-nwiowahiring/s1.png?v=f1a124f4",
+   "cta_link": "https://www.nwiowahiring.com/post-a-job/",
+   "hashtags": "#NWIowa #NowHiring #IowaSmallBusiness #Siouxland #LewisMarketing #Recruiting",
+   "sources": "nwiowahiring.com home page, checked Dec 22, 2026",
+   "qc": "tools/qc.py copy and video: ok, 0 errors, 0 warnings (Dec 22, 2026)",
+   "made_by": "claude",
+   "spec_path": "daily-social/extras/2026-12-22-nwiowahiring.json",
+   "notes": "Michael asked Dec 22 to turn nwiowahiring.com into a post. Draft for his approval; proposed Mon Jan 4 afternoon (Dec 24 to Jan 1 is no-promotion). Media: 20.6 s swipe reel of the 6 slides.",
+   "copy_facebook": "Hiring in Northwest Iowa? Your first job posts are free.\n\nWe built NW Iowa Hiring, a job board just for Northwest Iowa employers and the people who live here.\n\nFor employers:\n1. Post a job and track applicants from one employer dashboard.\n2. Book interviews right from the board.\n3. Your first jobs post free.\n\nFor job seekers: search by drive time, 10 to 60 minutes from your town, and apply in about 60 seconds. There's also a free resume builder in English or Spanish, a paycheck calculator, a shift carpool board and job alerts by text or email.\n\nIt covers about 40 towns, from Orange City, Sioux Center and Le Mars to Spencer, Spirit Lake, Sioux City and Sioux Falls.\n\nKnow a business that's hiring this year? Tag them below. Links are in the first comment.\n\n#NWIowa #NowHiring #IowaSmallBusiness",
+   "copy_instagram": "Hiring in Northwest Iowa? Your first job posts are free.\n\nWe built NW Iowa Hiring, a job board just for Northwest Iowa employers and the people who live here.\n\nFor employers:\n1. Post a job and track applicants from one employer dashboard.\n2. Book interviews right from the board.\n3. Your first jobs post free.\n\nFor job seekers: search by drive time, 10 to 60 minutes from your town, and apply in about 60 seconds. There's also a free resume builder in English or Spanish, a paycheck calculator, a shift carpool board and job alerts by text or email.\n\nIt covers about 40 towns, from Orange City, Sioux Center and Le Mars to Spencer, Spirit Lake, Sioux City and Sioux Falls.\n\nKnow a business that's hiring this year? Tag them below. Links are in the first comment.\n\n#NowHiring #NWIowa #Siouxland #IowaSmallBusiness #LewisMarketing",
+   "copy_threads": "Hiring in Northwest Iowa? Your first job posts are free. We built NW Iowa Hiring for Northwest Iowa employers and job seekers: search by drive time, apply in about 60 seconds, free resume builder in English or Spanish. About 40 towns, Orange City to Sioux Falls. nwiowahiring.com #NowHiring",
+   "copy_bluesky": "Hiring in Northwest Iowa? We built NW Iowa Hiring: search jobs by drive time, apply in about 60 seconds, and employers' first job posts are free. About 40 towns, Orange City to Sioux Falls. #NWIowa",
+   "copy_linkedin": "Hiring in Northwest Iowa? Your first job posts are free.\n\nWe built NW Iowa Hiring. It's a job board just for Northwest Iowa employers and the people who live here.\n\nFor employers: post a job, track applicants from one dashboard and book interviews, and your first jobs post free.\nFor job seekers: search by drive time from your town, apply in about 60 seconds, and use the free resume builder in English or Spanish, paycheck calculator, carpool board and job alerts.\n\nIt covers about 40 towns, from Orange City and Sioux Center to Spencer, Spirit Lake, Sioux City and Sioux Falls.\n\nHiring in 2027? Links are in the first comment.\n\n#NowHiring #Recruiting #NWIowa"
+  }
+ ]
+}
