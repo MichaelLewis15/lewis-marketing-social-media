@@ -1,0 +1,36 @@
+{
+ "name": "queue-nwh-2026-12-23",
+ "records": [
+  {
+   "post_key": "nwh-2026-12-23",
+   "status": "scheduled",
+   "made_by": "queue:nwh-2026-12-23",
+   "hl_post_ids": "{\"facebook\": \"6b2afcdd285647c255b71878\", \"instagram\": \"6b2afcde97806024a956e865\", \"threads\": \"6b2afcdff3a705d2abb03953\", \"bluesky\": \"6b2afcdf1b05645428048897\", \"linkedin\": \"6b2afce078962a2d1a1ab5e1\"}",
+   "channels": [
+    "bluesky",
+    "facebook",
+    "instagram",
+    "linkedin",
+    "threads"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-24T01:00:00.000Z",
+   "post_date": "2026-12-23",
+   "post_time": "7:00 PM",
+   "copy_facebook": "Hiring in Northwest Iowa? Your first job posts are free.\n\nWe built NW Iowa Hiring, a job board just for Northwest Iowa employers and the people who live here.\n\nFor employers:\n1. Post a job and track applicants from one employer dashboard.\n2. Book interviews right from the board.\n3. Your first jobs post free.\n\nFor job seekers: search by drive time, 10 to 60 minutes from your town, and apply in about 60 seconds. There's also a free resume builder in English or Spanish, a paycheck calculator, a shift carpool board and job alerts by text or email.\n\nIt covers about 40 towns, from Orange City, Sioux Center and Le Mars to Spencer, Spirit Lake, Sioux City and Sioux Falls.\n\nKnow a business that's hiring this year? Tag them below. Links are in the first comment.\n\n#NWIowa #NowHiring #IowaSmallBusiness",
+   "hook": "Hiring in Northwest Iowa? Your first job posts are free.",
+   "title": "Hiring in Northwest Iowa? Your first job posts are free.",
+   "first_comment": "Post a job free: https://www.nwiowahiring.com/post-a-job/?utm_source=social&utm_medium=comment&utm_campaign=nwiowahiring-launch&utm_content=pnwh-2027-01-04\nFind jobs near you: https://www.nwiowahiring.com/jobs-search/?utm_source=social&utm_medium=comment&utm_campaign=nwiowahiring-launch&utm_content=pnwh-2027-01-04",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-22-nwiowahiring/reel.mp4?v=b02bb3dc",
+   "format": "video",
+   "copy_instagram": "Hiring in Northwest Iowa? Your first job posts are free.\n\nWe built NW Iowa Hiring, a job board just for Northwest Iowa employers and the people who live here.\n\nFor employers:\n1. Post a job and track applicants from one employer dashboard.\n2. Book interviews right from the board.\n3. Your first jobs post free.\n\nFor job seekers: search by drive time, 10 to 60 minutes from your town, and apply in about 60 seconds. There's also a free resume builder in English or Spanish, a paycheck calculator, a shift carpool board and job alerts by text or email.\n\nIt covers about 40 towns, from Orange City, Sioux Center and Le Mars to Spencer, Spirit Lake, Sioux City and Sioux Falls.\n\nKnow a business that's hiring this year? Tag them below. Links are in the first comment.\n\n#NowHiring #NWIowa #Siouxland #IowaSmallBusiness #LewisMarketing",
+   "copy_threads": "Hiring in Northwest Iowa? Your first job posts are free. We built NW Iowa Hiring for Northwest Iowa employers and job seekers: search by drive time, apply in about 60 seconds, free resume builder in English or Spanish. About 40 towns, Orange City to Sioux Falls. nwiowahiring.com #NowHiring",
+   "copy_bluesky": "Hiring in Northwest Iowa? We built NW Iowa Hiring: search jobs by drive time, apply in about 60 seconds, and employers' first job posts are free. About 40 towns, Orange City to Sioux Falls. #NWIowa",
+   "copy_linkedin": "Hiring in Northwest Iowa? Your first job posts are free.\n\nWe built NW Iowa Hiring. It's a job board just for Northwest Iowa employers and the people who live here.\n\nFor employers: post a job, track applicants from one dashboard and book interviews, and your first jobs post free.\nFor job seekers: search by drive time from your town, apply in about 60 seconds, and use the free resume builder in English or Spanish, paycheck calculator, carpool board and job alerts.\n\nIt covers about 40 towns, from Orange City and Sioux Center to Spencer, Spirit Lake, Sioux City and Sioux Falls.\n\nHiring in 2027? Links are in the first comment.\n\n#NowHiring #Recruiting #NWIowa"
+  }
+ ]
+}
