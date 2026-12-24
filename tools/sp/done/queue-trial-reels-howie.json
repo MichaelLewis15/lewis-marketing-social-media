@@ -1,0 +1,112 @@
+{
+ "name": "queue-trial-reels-howie",
+ "records": [
+  {
+   "post_key": "hv-2026-12-26",
+   "status": "scheduled",
+   "made_by": "queue:trial-reels-howie",
+   "hl_post_ids": "{\"instagram\": \"6b15d65592a927a9c665ff01\"}",
+   "channels": [
+    "instagram"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-26T17:30:00.000Z",
+   "post_date": "2026-12-26",
+   "post_time": "11:30 AM"
+  },
+  {
+   "post_key": "hv-2026-12-29",
+   "status": "scheduled",
+   "made_by": "queue:trial-reels-howie",
+   "hl_post_ids": "{\"instagram\": \"6b15d65d21feb8e6173736ef\", \"instagram_b\": \"6b15d65e92a927a9c6660aa9\"}",
+   "channels": [
+    "instagram",
+    "instagram_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-29T17:30:00.000Z",
+   "post_date": "2026-12-29",
+   "post_time": "11:30 AM"
+  },
+  {
+   "post_key": "hv-2027-01-02",
+   "status": "scheduled",
+   "made_by": "queue:trial-reels-howie",
+   "hl_post_ids": "{\"instagram\": \"6b15d665b4b1c58f5efb59f4\", \"instagram_b\": \"6b15d666921be2222cade2cf\"}",
+   "channels": [
+    "instagram",
+    "instagram_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-02T17:30:00.000Z",
+   "post_date": "2027-01-02",
+   "post_time": "11:30 AM"
+  },
+  {
+   "post_key": "hv-2027-01-05",
+   "status": "scheduled",
+   "made_by": "queue:trial-reels-howie",
+   "hl_post_ids": "{\"instagram\": \"6b15d66d9b5e371bedb0dc7f\", \"instagram_b\": \"6b15d66e8b176ef19f93f6b4\"}",
+   "channels": [
+    "instagram",
+    "instagram_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-05T17:30:00.000Z",
+   "post_date": "2027-01-05",
+   "post_time": "11:30 AM"
+  },
+  {
+   "post_key": "hv-2027-01-07",
+   "status": "scheduled",
+   "made_by": "queue:trial-reels-howie",
+   "hl_post_ids": "{\"instagram\": \"6b15d6760a47ac81745142f8\", \"instagram_b\": \"6b15d67692a927a9c6662390\"}",
+   "channels": [
+    "instagram",
+    "instagram_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-07T17:30:00.000Z",
+   "post_date": "2027-01-07",
+   "post_time": "11:30 AM"
+  },
+  {
+   "post_key": "hv-2027-01-09",
+   "status": "scheduled",
+   "made_by": "queue:trial-reels-howie",
+   "hl_post_ids": "{\"instagram\": \"6b15d67e921be2222cadfba7\", \"instagram_b\": \"6b15d67eb4b1c58f5efb6f74\"}",
+   "channels": [
+    "instagram",
+    "instagram_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-09T17:30:00.000Z",
+   "post_date": "2027-01-09",
+   "post_time": "11:30 AM"
+  }
+ ]
+}
