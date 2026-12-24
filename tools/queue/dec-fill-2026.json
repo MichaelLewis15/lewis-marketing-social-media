@@ -1,0 +1,772 @@
+{
+ "name": "dec-fill-2026",
+ "requests": [
+  {
+   "key": "df-2026-12-25-pm",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-25T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Who worked today so you could rest?\n\nNurses, plow drivers, gas stations, the diner that stayed open, the folks keeping the lights on. Christmas doesn't stop for them.\n\nTag a local business or someone on shift today and say thank you.\n\n#NWIowa #ShopLocal #MerryChristmas",
+    "followUpComment": "Our thanks to everyone working today. Who are you thankful for?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-25-pm.png?v=a5e6c083",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking who worked today so you could rest, with prompts to tag a local business and say thank you, and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-25-pm",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-25T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Who worked today so you could rest?\n\nNurses, plow drivers, gas stations, the diner that stayed open. Christmas doesn't stop for them.\n\nTag a local business or someone on shift today and say thank you.\n\n#ShopLocal #SmallBusinessOwner #NWIowa #Siouxland #LewisMarketing",
+    "followUpComment": "Our thanks to everyone working today. Who are you thankful for?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-25-pm.png?v=a5e6c083",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking who worked today so you could rest, with prompts to tag a local business and say thank you, and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-25-pm",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-25T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Who worked today so you could rest? Nurses, plow drivers, gas stations, the diner that stayed open. Tag a local business or someone on shift today and say thank you. #ShopLocal",
+    "followUpComment": "Our thanks to everyone working today. Who are you thankful for?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-25-pm.png?v=a5e6c083",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking who worked today so you could rest, with prompts to tag a local business and say thank you, and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-25-pm",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-25T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Who worked today so you could rest? Nurses, plow drivers, gas stations, the diner that stayed open. Tag someone on shift today and say thank you. #NWIowa",
+    "followUpComment": "Our thanks to everyone working today. Who are you thankful for?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-25-pm.png?v=a5e6c083",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking who worked today so you could rest, with prompts to tag a local business and say thank you, and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-26-pm",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-26T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Got a gift card from a local shop? Here's how to pay it forward for free.\n\n1. Leave them a Google review\n2. Share one of their posts\n3. Tag them when you use it\n4. Tell one friend about them\n\nSmall towns run on word of mouth, and none of these cost a dime.\n\n#ShopLocal #NWIowa #SmallBusiness",
+    "followUpComment": "Which local shop are you leaving a review for this week?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-26-pm.png?v=35f78746",
+      "type": "image/png",
+      "altText": "Lewis Marketing checklist graphic: 3 ways to help a local shop this week, leave a Google review, share a post, tag them, tell a friend, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-26-pm",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-26T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Got a gift card from a local shop? Here's how to pay it forward for free.\n\n1. Leave them a Google review\n2. Share one of their posts\n3. Tag them when you use it\n4. Tell one friend about them\n\nSmall towns run on word of mouth.\n\n#ShopLocal #SmallBusinessOwner #NWIowa #Siouxland #LewisMarketing",
+    "followUpComment": "Which local shop are you leaving a review for this week?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-26-pm.png?v=35f78746",
+      "type": "image/png",
+      "altText": "Lewis Marketing checklist graphic: 3 ways to help a local shop this week, leave a Google review, share a post, tag them, tell a friend, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-26-pm",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-26T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Got a gift card from a local shop? Pay it forward for free: leave them a Google review, share one of their posts, tag them when you use it, tell one friend. Small towns run on word of mouth. #ShopLocal",
+    "followUpComment": "Which local shop are you leaving a review for this week?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-26-pm.png?v=35f78746",
+      "type": "image/png",
+      "altText": "Lewis Marketing checklist graphic: 3 ways to help a local shop this week, leave a Google review, share a post, tag them, tell a friend, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-26-pm",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-26T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Got a gift card from a local shop? Pay it forward for free: leave a Google review, share their post, tag them, tell a friend. Small towns run on word of mouth. #ShopLocal",
+    "followUpComment": "Which local shop are you leaving a review for this week?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-26-pm.png?v=35f78746",
+      "type": "image/png",
+      "altText": "Lewis Marketing checklist graphic: 3 ways to help a local shop this week, leave a Google review, share a post, tag them, tell a friend, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-am",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Planning 2027 marketing? Answer these 3 questions first.\n\n1. Where did our best customers come from this year?\n2. What made people call us?\n3. What did we try that didn't work?\n\nGrab a cup of coffee and write the answers down before you spend a dollar next year. Plan from what worked, not from guesses.\n\n#MarketingPlan #SmallBusiness #NWIowa",
+    "followUpComment": "Which question was hardest to answer? Tell us below.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-am.png?v=0337d78d",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: 3 questions before you plan 2027 marketing, where did our best customers come from, what made people call us, what did we try that didn't work, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-am",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Planning 2027 marketing? Answer these 3 questions first.\n\n1. Where did our best customers come from?\n2. What made people call us?\n3. What did we try that didn't work?\n\nPlan from what worked, not from guesses.\n\n#MarketingPlan #SmallBusinessTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "followUpComment": "Which question was hardest to answer? Tell us below.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-am.png?v=0337d78d",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: 3 questions before you plan 2027 marketing, where did our best customers come from, what made people call us, what did we try that didn't work, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-am",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Planning 2027 marketing? Answer 3 questions first: where did our best customers come from, what made people call us, and what didn't work? Plan from what worked, not guesses. #MarketingPlan",
+    "followUpComment": "Which question was hardest to answer? Tell us below.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-am.png?v=0337d78d",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: 3 questions before you plan 2027 marketing, where did our best customers come from, what made people call us, what did we try that didn't work, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-am",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Planning 2027 marketing? Answer 3 questions first: where did our best customers come from, what made people call, and what didn't work? #SmallBusiness",
+    "followUpComment": "Which question was hardest to answer? Tell us below.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-am.png?v=0337d78d",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: 3 questions before you plan 2027 marketing, where did our best customers come from, what made people call us, what did we try that didn't work, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-am",
+   "ch": "gbp",
+   "body": {
+    "accountIds": [
+     "667a3352ceefda726b068695_Auzaxxusb4MezZd78QIC_16686709381460546882"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Planning 2027 marketing for your business in Orange City, Sioux Center or Northwest Iowa? Start with three questions: where did your best customers come from this year, what made people call you, and what did you try that didn't work? Plan next year from what worked, not from guesses. Lewis Marketing helps local businesses build marketing plans around real results.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/gbp/df-2026-12-27-am.png?v=ce50051f",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: 3 questions before you plan 2027 marketing, where did our best customers come from, what made people call us, what did we try that didn't work, with Howie the robot"
+     }
+    ],
+    "gmbPostDetails": {
+     "gmbEventType": "STANDARD",
+     "actionType": "learn_more",
+     "url": "https://lewismarketingoc.com/?utm_source=google&utm_medium=organic&utm_campaign=daily-social&utm_content=pdf-2026-12-27-am"
+    }
+   }
+  },
+  {
+   "key": "df-2026-12-27-pm",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "2027 question: what will you try more of?\n\nA: Short videos\nB: An email newsletter\n\nComment A or B, and tell us what's been holding you back.\n\n#MarketingTips #SmallBusiness #NWIowa",
+    "followUpComment": "We'll share our answer in the comments too.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-pm.png?v=5231256f",
+      "type": "image/png",
+      "altText": "Lewis Marketing this-or-that graphic: what will you try more of in 2027, A short videos or B an email newsletter, comment A or B, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-pm",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "2027 question: what will you try more of?\n\nA: Short videos\nB: An email newsletter\n\nComment A or B below.\n\n#MarketingTips #SmallBusinessTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "followUpComment": "We'll share our answer in the comments too.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-pm.png?v=5231256f",
+      "type": "image/png",
+      "altText": "Lewis Marketing this-or-that graphic: what will you try more of in 2027, A short videos or B an email newsletter, comment A or B, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-pm",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "2027 question: what will you try more of? A: short videos. B: an email newsletter. Comment A or B. #MarketingTips",
+    "followUpComment": "We'll share our answer in the comments too.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-pm.png?v=5231256f",
+      "type": "image/png",
+      "altText": "Lewis Marketing this-or-that graphic: what will you try more of in 2027, A short videos or B an email newsletter, comment A or B, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-27-pm",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-27T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "2027 question: what will you try more of? A: short videos. B: an email newsletter. Reply A or B. #SmallBusiness",
+    "followUpComment": "We'll share our answer in the comments too.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-27-pm.png?v=5231256f",
+      "type": "image/png",
+      "altText": "Lewis Marketing this-or-that graphic: what will you try more of in 2027, A short videos or B an email newsletter, comment A or B, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-am",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Myth: nobody's looking in January.\n\nFact: January is when a lot of people plan their year, from home projects to new services. Be easy to find when they start looking.\n\n1. Update your Google profile\n2. Post your January hours\n3. Answer every message fast\n4. Plan your first 4 posts\n\n#MythMonday #SmallBusiness #NWIowa",
+    "followUpComment": "Is January busy or slow for your business?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-am.png?v=03e46cc9",
+      "type": "image/png",
+      "altText": "Lewis Marketing Myth Monday graphic: myth, nobody's looking in January; fact, people plan their new year now, with four steps and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-am",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Myth: nobody's looking in January.\n\nFact: January is when a lot of people plan their year. Be easy to find.\n\n1. Update your Google profile\n2. Post your January hours\n3. Answer every message fast\n4. Plan your first 4 posts\n\n#MythMonday #SmallBusinessTips #SmallBusinessOwner #NWIowa #LewisMarketing",
+    "followUpComment": "Is January busy or slow for your business?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-am.png?v=03e46cc9",
+      "type": "image/png",
+      "altText": "Lewis Marketing Myth Monday graphic: myth, nobody's looking in January; fact, people plan their new year now, with four steps and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-am",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Myth: nobody's looking in January. Fact: it's when a lot of people plan their year. Update your Google profile, post your January hours, answer messages fast and plan your first 4 posts. #MythMonday",
+    "followUpComment": "Is January busy or slow for your business?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-am.png?v=03e46cc9",
+      "type": "image/png",
+      "altText": "Lewis Marketing Myth Monday graphic: myth, nobody's looking in January; fact, people plan their new year now, with four steps and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-am",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Myth: nobody's looking in January. Fact: it's when people plan their year. Update your Google profile, post January hours, answer messages fast. #MythMonday",
+    "followUpComment": "Is January busy or slow for your business?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-am.png?v=03e46cc9",
+      "type": "image/png",
+      "altText": "Lewis Marketing Myth Monday graphic: myth, nobody's looking in January; fact, people plan their new year now, with four steps and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-am",
+   "ch": "linkedin",
+   "body": {
+    "accountIds": [
+     "6675e2e22123b7a466b82e33_Auzaxxusb4MezZd78QIC_98983841_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Myth: nobody's looking in January.\n\nIt's easy to coast through the first weeks of the year. But January is when a lot of customers plan their year, and they'll pick the business that's easy to find and quick to answer.\n\nFour things worth doing this week:\n1. Update your Google Business Profile\n2. Post your January hours\n3. Answer every message the same day\n4. Plan your first four posts of the year\n\n#SmallBusiness #Marketing #NWIowa",
+    "followUpComment": "Is January busy or slow for your business?",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-am.png?v=03e46cc9",
+      "type": "image/png",
+      "altText": "Lewis Marketing Myth Monday graphic: myth, nobody's looking in January; fact, people plan their new year now, with four steps and Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-am",
+   "ch": "gbp",
+   "body": {
+    "accountIds": [
+     "667a3352ceefda726b068695_Auzaxxusb4MezZd78QIC_16686709381460546882"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T14:30:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Myth: nobody's looking in January. Fact: January is when a lot of people in Northwest Iowa plan their year. Businesses in Orange City, Sioux Center and Sheldon can get ahead now: update the Google Business Profile, post January hours, answer every message fast and plan the first four posts of the year.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/gbp/df-2026-12-28-am.png?v=092a2bdf",
+      "type": "image/png",
+      "altText": "Lewis Marketing Myth Monday graphic: myth, nobody's looking in January; fact, people plan their new year now, with four steps and Howie the robot"
+     }
+    ],
+    "gmbPostDetails": {
+     "gmbEventType": "STANDARD",
+     "actionType": "learn_more",
+     "url": "https://lewismarketingoc.com/?utm_source=google&utm_medium=organic&utm_campaign=daily-social&utm_content=pdf-2026-12-28-am"
+    }
+   }
+  },
+  {
+   "key": "df-2026-12-28-pm",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Before 2027 starts, save these 4 things.\n\n1. Export your customer list\n2. Download your best photos\n3. Back up your website\n4. Save your 2026 numbers (sales, leads, reviews)\n\nTen minutes now saves a headache later.\n\n#SmallBusinessTips #NWIowa #NewYear",
+    "followUpComment": "Which one have you never done? Be honest.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-pm.png?v=69607d80",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: save these 4 things before 2027, export your customer list, download your best photos, back up your website, save your 2026 numbers, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-pm",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Before 2027 starts, save these 4 things.\n\n1. Export your customer list\n2. Download your best photos\n3. Back up your website\n4. Save your 2026 numbers\n\nTen minutes now saves a headache later.\n\n#SmallBusinessTips #SmallBusinessOwner #NWIowa #Siouxland #LewisMarketing",
+    "followUpComment": "Which one have you never done? Be honest.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-pm.png?v=69607d80",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: save these 4 things before 2027, export your customer list, download your best photos, back up your website, save your 2026 numbers, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-pm",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Before 2027 starts, save 4 things: export your customer list, download your best photos, back up your website and save your 2026 numbers. Ten minutes now saves a headache later. #SmallBusinessTips",
+    "followUpComment": "Which one have you never done? Be honest.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-pm.png?v=69607d80",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: save these 4 things before 2027, export your customer list, download your best photos, back up your website, save your 2026 numbers, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-pm",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Before 2027 starts, save 4 things: your customer list, your best photos, a website backup and your 2026 numbers. Ten minutes now saves a headache later. #SmallBusiness",
+    "followUpComment": "Which one have you never done? Be honest.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-pm.png?v=69607d80",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: save these 4 things before 2027, export your customer list, download your best photos, back up your website, save your 2026 numbers, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-28-pm",
+   "ch": "linkedin",
+   "body": {
+    "accountIds": [
+     "6675e2e22123b7a466b82e33_Auzaxxusb4MezZd78QIC_98983841_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-28T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "Before 2027 starts, save these four things:\n\n1. Export your customer list from your CRM or point-of-sale system\n2. Download your best photos from your phone and social accounts\n3. Back up your website\n4. Save your 2026 numbers: sales, leads and new reviews\n\nTen minutes now means nothing gets lost and you have a real baseline for next year.\n\n#SmallBusiness #Marketing #NWIowa",
+    "followUpComment": "Which one have you never done? Be honest.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-28-pm.png?v=69607d80",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic: save these 4 things before 2027, export your customer list, download your best photos, back up your website, save your 2026 numbers, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-31-pm",
+   "ch": "facebook",
+   "body": {
+    "accountIds": [
+     "6675b1152123b76d2cb7ec8d_Auzaxxusb4MezZd78QIC_124357354103962_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-31T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "What was one win your business had in 2026?\n\nBig or small. A new hire, a great review, a busy month, a project you're proud of. Brag a little in the comments. You earned it, and we'll cheer for every one.\n\n#SmallBusiness #NWIowa #NewYearsEve",
+    "followUpComment": "We'll start: we got to help more Northwest Iowa businesses than ever this year. Your turn.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-31-pm.png?v=7ac77fad",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking what was one win in 2026, big or small, brag a little, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-31-pm",
+   "ch": "instagram",
+   "body": {
+    "accountIds": [
+     "6675b1322123b7346cb7ecc4_Auzaxxusb4MezZd78QIC_17841464797997853"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-31T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "What was one win your business had in 2026?\n\nBig or small. A new hire, a great review, a busy month. Brag a little in the comments. We'll cheer for every one.\n\n#SmallBusinessOwner #SmallBusinessTips #NWIowa #Siouxland #LewisMarketing",
+    "followUpComment": "We'll start: we got to help more Northwest Iowa businesses than ever this year. Your turn.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-31-pm.png?v=7ac77fad",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking what was one win in 2026, big or small, brag a little, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-31-pm",
+   "ch": "threads",
+   "body": {
+    "accountIds": [
+     "68d68df020e681b7200fb3ae_Auzaxxusb4MezZd78QIC_24504201975874302_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-31T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "What was one win your business had in 2026? Big or small. A new hire, a great review, a busy month. Brag a little below. We'll cheer for every one. #SmallBusiness",
+    "followUpComment": "We'll start: we got to help more Northwest Iowa businesses than ever this year. Your turn.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-31-pm.png?v=7ac77fad",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking what was one win in 2026, big or small, brag a little, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-31-pm",
+   "ch": "bluesky",
+   "body": {
+    "accountIds": [
+     "68dc3e3bdc1b7a12e2779aab_Auzaxxusb4MezZd78QIC_did:plc:i3zzvh6smkiehpyclum7joqx_profile"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-31T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "What was one win your business had in 2026? Big or small, brag a little below. We'll cheer for every one. #SmallBusiness",
+    "followUpComment": "We'll start: we got to help more Northwest Iowa businesses than ever this year. Your turn.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-31-pm.png?v=7ac77fad",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking what was one win in 2026, big or small, brag a little, with Howie the robot"
+     }
+    ]
+   }
+  },
+  {
+   "key": "df-2026-12-31-pm",
+   "ch": "linkedin",
+   "body": {
+    "accountIds": [
+     "6675e2e22123b7a466b82e33_Auzaxxusb4MezZd78QIC_98983841_page"
+    ],
+    "status": "scheduled",
+    "scheduleDate": "2026-12-31T19:00:00.000Z",
+    "userId": "0T5YzQFGjmXmN5py288b",
+    "createdBy": "0T5YzQFGjmXmN5py288b",
+    "type": "post",
+    "summary": "What was one win your business had in 2026?\n\nBig or small: a new hire, a great review, a record month, a project you're proud of. Share it in the comments. Year-end is a good time to notice what went right.\n\n#SmallBusiness #Leadership #NWIowa",
+    "followUpComment": "We'll start: we got to help more Northwest Iowa businesses than ever this year. Your turn.",
+    "media": [
+     {
+      "url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/df-2026-12-31-pm.png?v=7ac77fad",
+      "type": "image/png",
+      "altText": "Lewis Marketing graphic asking what was one win in 2026, big or small, brag a little, with Howie the robot"
+     }
+    ]
+   }
+  }
+ ]
+}

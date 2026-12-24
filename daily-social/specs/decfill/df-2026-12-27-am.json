@@ -1,0 +1,36 @@
+{
+ "eyebrow": "SUNDAY QUESTIONS",
+ "head": [
+  [
+   "3 QUESTIONS",
+   "ink"
+  ],
+  [
+   "BEFORE YOU PLAN",
+   "ink"
+  ],
+  [
+   "2027 MARKETING",
+   "blue"
+  ]
+ ],
+ "sub": "Answer these with a cup of coffee before you spend a dollar next year.",
+ "rows": [
+  [
+   "1",
+   "Where did our best customers come from?"
+  ],
+  [
+   "2",
+   "What made people call us?"
+  ],
+  [
+   "3",
+   "What did we try that didn't work?"
+  ]
+ ],
+ "bottom": "Plan from what worked, not from guesses.",
+ "layout": "steps",
+ "date": "df-2026-12-27-am",
+ "howie": {}
+}

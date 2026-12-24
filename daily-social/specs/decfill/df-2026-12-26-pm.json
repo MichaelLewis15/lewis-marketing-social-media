@@ -1,0 +1,40 @@
+{
+ "eyebrow": "NO MONEY NEEDED",
+ "head": [
+  [
+   "3 WAYS TO HELP",
+   "ink"
+  ],
+  [
+   "A LOCAL SHOP",
+   "ink"
+  ],
+  [
+   "THIS WEEK",
+   "blue"
+  ]
+ ],
+ "sub": "Got a gift card or a gift from a local business? Pay it forward for free.",
+ "rows": [
+  [
+   "1",
+   "Leave them a Google review"
+  ],
+  [
+   "2",
+   "Share one of their posts"
+  ],
+  [
+   "3",
+   "Tag them when you use it"
+  ],
+  [
+   "4",
+   "Tell one friend about them"
+  ]
+ ],
+ "bottom": "Small towns run on word of mouth.",
+ "layout": "checklist",
+ "date": "df-2026-12-26-pm",
+ "howie": {}
+}

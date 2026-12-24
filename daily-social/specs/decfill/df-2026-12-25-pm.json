@@ -1,0 +1,36 @@
+{
+ "eyebrow": "LOCAL SHOUT-OUT",
+ "head": [
+  [
+   "WHO WORKED",
+   "ink"
+  ],
+  [
+   "TODAY SO YOU",
+   "ink"
+  ],
+  [
+   "COULD REST?",
+   "blue"
+  ]
+ ],
+ "sub": "Nurses, plow drivers, gas stations, the diner that stayed open. Give them some love.",
+ "rows": [
+  [
+   "1",
+   "Tag a local business"
+  ],
+  [
+   "2",
+   "Tag someone on shift today"
+  ],
+  [
+   "3",
+   "Say thank you"
+  ]
+ ],
+ "prompt": "Tag them in the comments...",
+ "layout": "question",
+ "date": "df-2026-12-25-pm",
+ "howie": {}
+}
