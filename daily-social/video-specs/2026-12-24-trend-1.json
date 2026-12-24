@@ -1,0 +1,46 @@
+{
+ "format": "stat",
+ "style": "yearend",
+ "howie": true,
+ "voice": true,
+ "sizes": ["916", "169"],
+ "pace": 0.85,
+ "music": 2,
+ "eyebrow": "HOW PEOPLE SEARCHED IN 2026",
+ "head1": "Google shared how people searched in 2026.",
+ "head2": "3 numbers for your website.",
+ "week": "Straight from Google, Dec 9, 2026",
+ "stats": [
+  {
+   "value": "3x",
+   "label": "Searches longer than 15 words tripled this year",
+   "source": "Google, Liz Reid, Dec 9, 2026",
+   "url": "https://blog.google/products-and-platforms/products/search/how-people-searched-in-new-ways-in-2026/",
+   "vo": "Searches longer than *fifteen* words tripled this year. People are typing full questions now."
+  },
+  {
+   "value": "1 in 5",
+   "label": "searches worldwide were voice, image or document searches",
+   "source": "Google, Liz Reid, Dec 9, 2026",
+   "url": "https://blog.google/products-and-platforms/products/search/how-people-searched-in-new-ways-in-2026/",
+   "vo": "One in five searches worldwide used a voice, a photo, or a document instead of typing."
+  },
+  {
+   "value": "3x longer",
+   "label": "AI Mode questions run about 3 times longer than regular searches",
+   "source": "Google, Liz Reid, Dec 9, 2026",
+   "url": "https://blog.google/products-and-platforms/products/search/how-people-searched-in-new-ways-in-2026/",
+   "vo": "And in Google's AI Mode, questions run about *three* times longer than a regular search."
+  }
+ ],
+ "cta": "Answer real questions on your pages.",
+ "cta2": "Source in the first comment.",
+ "button": "",
+ "vo": {
+  "intro": "Google just shared how people searched in 2026. Three numbers matter for your website. And the first one changes how you should write your service pages.",
+  "outro": "So answer the full questions your customers ask, right on your pages. The source is in the first comment."
+ },
+ "gbpTitle": "How people searched in 2026: 3 numbers from Google",
+ "out": "daily/video/2026-12-24-trend-1",
+ "note": "Trend radar 2026-12-24, idea 5 (stat, double hook in the intro). Draft for Tue Dec 29, 7 PM CT (review). Source: Google, 'How people searched in new ways in 2026', Liz Reid, Dec 9, 2026 https://blog.google/products-and-platforms/products/search/how-people-searched-in-new-ways-in-2026/"
+}

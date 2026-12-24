@@ -1,0 +1,41 @@
+{
+ "format": "beforeafter",
+ "style": "navy",
+ "howie": true,
+ "voice": true,
+ "sizes": ["916", "169"],
+ "pace": 0.85,
+ "music": 3,
+ "eyebrow": "THEN VS NOW",
+ "head1": "Small-business marketing:",
+ "head2": "2016 vs 2026",
+ "week": "What changed, and what to do about it",
+ "before": {
+  "title": "2016",
+  "points": [
+   "Post and hope people see it",
+   "Short keywords: plumber Sioux Center",
+   "One Facebook page felt like enough",
+   "Website updated once a year"
+  ]
+ },
+ "after": {
+  "title": "2026",
+  "points": [
+   "Short videos with real people",
+   "Pages that answer full questions",
+   "Show up on Google, social and AI answers",
+   "Fresh pages, checked every season"
+  ]
+ },
+ "cta": "Which one still sounds like your business?",
+ "cta2": "Save this for your 2027 plan.",
+ "button": "",
+ "vo": {
+  "intro": "Everyone is posting twenty sixteen throwbacks. So here's small-business marketing, *then* versus now.",
+  "outro": "Which one still sounds like your business? Save this for your twenty twenty-seven plan."
+ },
+ "gbpTitle": "Small-business marketing: 2016 vs 2026",
+ "out": "daily/video/2026-12-24-trend-2",
+ "note": "Trend radar 2026-12-24, idea 4 (Howie piece). Joins TikTok's top 2026 trend '2026 is the New 2016' (Year on TikTok 2026). Draft for Thu Dec 31, 1:00 PM CT (review). No statistics on screen."
+}
