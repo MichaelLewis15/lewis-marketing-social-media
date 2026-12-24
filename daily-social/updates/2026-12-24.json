@@ -1,0 +1,113 @@
+{
+ "updates": [
+  {
+   "id": "u20261221-ga4-ask-advisor-google-trends",
+   "platform": "Google Analytics",
+   "headline": "Ask Advisor in Google Analytics can now pull in Google Trends search interest",
+   "announced": "2026-12-21",
+   "what": "Google announced that Ask Advisor, the AI assistant in Google Analytics, can now bring Google Trends search interest into its answers. Owners can ask whether their organic traffic fell at the same time searches for their category fell. It is in beta for English-language properties.",
+   "who": "Businesses that use Google Analytics and get customers from Google search.",
+   "todo": [
+    "Open Ask Advisor from the top-right icon in your Analytics property.",
+    "Ask whether search interest in your category dropped when your organic traffic did."
+   ],
+   "impact": "medium",
+   "source": {
+    "name": "Google Keyword blog",
+    "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+   },
+   "also": [
+    {
+     "name": "Google Analytics Help: Ask Advisor (Beta)",
+     "url": "https://support.google.com/analytics/answer/16675569"
+    }
+   ],
+   "status": "drafted",
+   "dailyId": "iu-2026-12-22",
+   "note": "Recorded after the fact: drafted Dec 22 from a link Michael sent and scheduled with his approval (commit ee04ff4); it was not in any updates file yet.",
+   "at": "2026-12-24T15:55:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261218-gbp-order-online-logo",
+   "platform": "Google Business Profile",
+   "headline": "Reports say your logo now shows next to direct Order online links on Google",
+   "announced": "2026-12-18",
+   "what": "Search Engine Roundtable reports a Google Business Profile post on X saying a business's logo now shows next to direct Order online links instead of a generic globe icon. It reportedly appears when the ordering link uses the profile's own website domain and the site has a square favicon. Google's help page on online ordering does not mention it yet.",
+   "who": "Restaurants and other businesses that take orders through their own website.",
+   "todo": [
+    "Make sure your Order online link points to your own website domain.",
+    "Check that your website has a square favicon (site icon)."
+   ],
+   "impact": "low",
+   "source": {
+    "name": "Google Business Profile Help: Manage online ordering options",
+    "url": "https://support.google.com/business/answer/10842217"
+   },
+   "also": [
+    {
+     "name": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html"
+    }
+   ],
+   "status": "watch",
+   "note": "Watch: the official source is a Google Business Profile post on X that could not be opened from here; the help page does not mention it yet.",
+   "at": "2026-12-24T15:55:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261218-youtube-video-banners-collabs",
+   "platform": "YouTube",
+   "headline": "Reports say YouTube channel banners can now be a looping video, and collabs will show on partners' channels in January",
+   "announced": "2026-12-18",
+   "what": "Trade press reports that creators can now replace the channel banner with a silent looping 16:9 clip from one of their own videos (desktop and mobile; TVs keep the still image), rolling out from Dec 15. A YouTube Insider video on Dec 18 also said joint videos will appear on each accepted collaborator's channel tabs by default starting January 2027, with an opt-out. YouTube's channel branding help page still describes only image banners.",
+   "who": "Businesses and organizations that run a YouTube channel.",
+   "todo": [
+    "Check YouTube Studio > Customization for the video banner option.",
+    "Review past collaborations before January if you would rather opt out."
+   ],
+   "impact": "low",
+   "source": {
+    "name": "YouTube Insider video (Dec 18, 2026)",
+    "url": "https://www.youtube.com/watch?v=CPsqCjjG47o"
+   },
+   "also": [
+    {
+     "name": "PPC Land",
+     "url": "https://ppc.land/youtube-channel-banners-can-now-loop-video-but-tvs-still-get-the-still/"
+    },
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/"
+    }
+   ],
+   "status": "watch",
+   "note": "Watch: the YouTube video could not be opened from here and the help page is not updated yet.",
+   "at": "2026-12-24T15:55:00Z",
+   "addedBy": "industry-updates"
+  }
+ ],
+ "log": {
+  "id": "2026-12-24-0955-updates",
+  "at": "2026-12-24T15:55:00Z",
+  "mode": "industry-updates",
+  "summary": "No new high-impact item and no requested items, so no post drafted. Recorded the Dec 21 Google Analytics Ask Advisor change (already drafted and scheduled as iu-2026-12-22). 2 low items on watch: Google Business Profile logo next to Order online links; YouTube video banners and collab visibility. Location confirmed Lewis Marketing. Pause off.",
+  "created": [
+   "u20261221-ga4-ask-advisor-google-trends",
+   "u20261218-gbp-order-online-logo",
+   "u20261218-youtube-video-banners-collabs"
+  ],
+  "scheduled": [],
+  "skipped": [
+   "December 2026 core update completed Dec 18 (Search Status Dashboard): already tracked as u20261124 and u20261216.",
+   "Google Business Profile age-restricted storefront rule: long-standing guideline, not a new change.",
+   "Google Ads help-doc edits (canceled accounts, removing AI-generated assets), new branded searches metric for YouTube/Demand Gen, Search Insights AI breakdowns, Smart Bidding Exploration for Shopping, Commerce Audiences policy: low relevance for small businesses or trade press only.",
+   "Google Business Profile Reviews API v1 alpha: developer-only.",
+   "LinkedIn connection export change (Dec 20): already on watch as u20261127; a LinkedIn help page (answer a1339364) now appears to describe it but could not be opened here.",
+   "HighLevel get-posts not checked: no post needed a slot this run."
+  ],
+  "flags": [
+   "Hub is a read-only archive since Dec 16 (SKILL.md); nothing written there. The scheduled task prompt still says to write to the hub."
+  ]
+ }
+}
