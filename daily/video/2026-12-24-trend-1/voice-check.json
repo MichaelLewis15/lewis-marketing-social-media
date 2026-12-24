@@ -1,0 +1,50 @@
+[
+ {
+  "scene": 0,
+  "text": "Google just shared how people searched in 2026. Three numbers matter for your website. And the first one changes how you should write your service pages.",
+  "spoken": "Google just shared how people searched in 2026. Three numbers matter for your website. And the first one changes how you should write your service pages.",
+  "heard": "Google just shared how people searched in 2026. Three numbers matter for your website. And the first one changes how you should write your service pages.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "Searches longer than fifteen words tripled this year. People are typing full questions now.",
+  "spoken": "Searches longer than fifteen words tripled this year. People are typing full questions now.",
+  "heard": "Search is longer than 50 words tripled this year. People are typing full questions now.",
+  "match": 0.925,
+  "ok": true,
+  "diffs": [
+   "searches -> search is",
+   "fifteen -> 50"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "One in five searches worldwide used a voice, a photo, or a document instead of typing.",
+  "spoken": "One in five searches worldwide used a voice, a photo, or a document instead of typing.",
+  "heard": "One in five searches worldwide used a voice, a photo, or a document instead of typing.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "And in Google's AI Mode, questions run about three times longer than a regular search.",
+  "spoken": "And in Google's A.I. Mode, questions run about three times longer than a regular search.",
+  "heard": "And in Google's AI mode, questions run about three times longer than a regular search.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "So answer the full questions your customers ask, right on your pages. The source is in the first comment.",
+  "spoken": "So answer the full questions your customers ask, right on your pages. The source is in the first comment.",
+  "heard": "So, answer the full questions your customers ask, right on your pages. The source is in the first comment.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

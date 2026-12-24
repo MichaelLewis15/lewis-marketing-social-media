@@ -1,0 +1,46 @@
+[
+ {
+  "scene": 0,
+  "text": "Everyone is posting twenty sixteen throwbacks. So here's small-business marketing, then versus now.",
+  "spoken": "Everyone is posting twenty sixteen throwbacks. So here's small-business marketing, then versus now.",
+  "heard": "Everyone is posting 2016 throwbacks. So here's small business marketing, then versus now.",
+  "match": 0.89,
+  "ok": true,
+  "diffs": [
+   "twenty sixteen -> 2016"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Before. 2016. Post and hope people see it. Short keywords: plumber Sioux Center. One Facebook page felt like enough. Website updated once a year.",
+  "spoken": "Before. 2016. Post and hope people see it. Short keywords: plumber Soo Center. One Facebook page felt like enough. Website updated once a year.",
+  "heard": "Before 2016, post and hope people see it, short keywords, plumber shoe center, one Facebook page felt like enough, website updated once a year.",
+  "match": 0.987,
+  "ok": true,
+  "diffs": [
+   "soo -> shoe"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "After. 2026. Short videos with real people. Pages that answer full questions. Show up on Google, social and AI answers. Fresh pages, checked every season.",
+  "spoken": "After. 2026. Short videos with real people. Pages that answer full questions. Show up on Google, social and A.I. answers. Fresh pages, checked every season.",
+  "heard": "After, 2026. Short videos with real people. Pages that answer full questions. Show up on Google's social and AI answers. Fresh pages checked every season.",
+  "match": 0.996,
+  "ok": true,
+  "diffs": [
+   " -> s"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Which one still sounds like your business? Save this for your twenty twenty-seven plan.",
+  "spoken": "Which one still sounds like your business? Save this for your twenty twenty-seven plan.",
+  "heard": "which one still sounds like your business. Save this for your 2027 plan.",
+  "match": 0.837,
+  "ok": true,
+  "diffs": [
+   "twenty twenty seven -> 2027"
+  ]
+ }
+]
