@@ -3,7 +3,7 @@
 
 Each tools/queue/<name>.json is {"name": str, "requests": [{"key": str, "ch": str, "body": {...create-post body...}}]}.
 A request with "op": "edit" and "postId" updates that existing scheduled post instead (PUT, full body; optional overrides:
-media, thumbnail, summary, followUpComment, youtubeTitle, gmbUrl; "ch" should be the channel name, e.g. "instagram-b"); the post must still be
+media, thumbnail, summary, followUpComment, youtubeTitle, gmbUrl, instagramPostDetails (merged, e.g. {"type":"reel","trialReel":{"enabled":true,"graduationStrategy":"SS_PERFORMANCE"}}); "ch" should be the channel name, e.g. "instagram-b"); the post must still be
 scheduled in Lewis Marketing and every account must be on the allow-list (Michael, Nov 15, 2026: video refresh).
 Posts that already exist (same accounts, same time, same caption start) are not created twice.
 Results go to tools/queue/results/<name>.json and the queue file moves to tools/queue/done/.
@@ -137,6 +137,7 @@ def main():
                     if r.get("followUpComment"): b["followUpComment"] = r["followUpComment"]
                     if r.get("youtubeTitle") and b.get("youtubePostDetails"): b["youtubePostDetails"]["title"] = r["youtubeTitle"]
                     if r.get("gmbUrl") and b.get("gmbPostDetails"): b["gmbPostDetails"]["url"] = r["gmbUrl"]
+                    if r.get("instagramPostDetails"): b["instagramPostDetails"] = {**(b.get("instagramPostDetails") or {}), **r["instagramPostDetails"]}
                     if r.get("thumbnail") and b["media"] and str(b["media"][0].get("type", "")).startswith("video"):
                         b["media"][0]["thumbnail"] = r["thumbnail"]
                 except Exception as e:
