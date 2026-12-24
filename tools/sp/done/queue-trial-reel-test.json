@@ -1,0 +1,22 @@
+{
+ "name": "queue-trial-reel-test",
+ "records": [
+  {
+   "post_key": "hv-2026-12-26",
+   "status": "scheduled",
+   "made_by": "queue:trial-reel-test",
+   "hl_post_ids": "{\"instagram_b\": \"6b15d655852a4e3792cac817\"}",
+   "channels": [
+    "instagram_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-26T17:30:00.000Z",
+   "post_date": "2026-12-26",
+   "post_time": "11:30 AM"
+  }
+ ]
+}
