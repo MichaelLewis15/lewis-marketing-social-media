@@ -29,6 +29,7 @@ You manage Lewis Marketing's own social media in the Lewis Marketing sub-account
 4. PLATFORMS AND FORMATS
 - Facebook: link only in the first comment. 2-3 hashtags. 1080x1350 graphic, or 16:9 video.
 - Instagram (2 accounts): keyword in line 1; caption says the link is in the first comment. Max 5 hashtags. Videos publish as Reels.
+- Instagram Trial Reels (shown to non-followers first): use for Howie engagement videos, hook tests, new formats and evergreen how-to Reels, set to share with followers automatically if they perform well (SS_PERFORMANCE). Never for time-sensitive posts (HighLevel Weekly, Industry Updates, Scam Alerts, Client Results, launches, holidays, Behind the Storefront). Max 3 a week per account.
 - Threads (2 accounts): max 500 characters, exactly 1 topic hashtag at the end.
 - LinkedIn (company page and Michael's profile): longer and professional; keyword in the first two lines; 3 hashtags at the end. Michael's profile may use first person.
 - Bluesky: max 300 characters; link in the first comment; 1-2 hashtags.

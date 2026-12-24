@@ -110,6 +110,9 @@ One extra post at 1:00 PM Central on the 1st of each month celebrating the PREVI
 ## Open loop hook, now and then (Michael's request, Dec 6, 2026)
 About 1 in 6 engine videos gets `"loop"` (cold-open toss or domino, payoff at the end). Never two in a row; skip it on HighLevel Weekly, Client Results, podcast clips and scam alerts. Details in hl-weekly/VIDEO-ENGINE.md.
 
+## Instagram Trial Reels (Michael, Dec 24, 2026)
+For Instagram Reels meant to reach new people (Howie engagement videos, hook tests, new formats, evergreen how-tos) add `instagramPostDetails: {type:"reel", trialReel:{enabled:true, graduationStrategy:"SS_PERFORMANCE"}}` (MANUAL only for two-version hook tests). Never on time-sensitive posts (HighLevel Weekly, Industry Updates, Scam Alerts, Client Results, launches, holidays, Behind the Storefront); max 3 a week per account. Full rule: RULES.md.
+
 ## Video sizes by channel (Michael's standard, Dec 15, 2026)
 When a video has both sizes, the 16:9 version goes to Facebook, both Instagrams, both Threads, both LinkedIns, Bluesky and both YouTube channels (regular uploads with a title, not Shorts). The 9:16 version goes to TikTok (both accounts) only. Google Business Profile gets the 1200x900 graphic. Instagram publishes every video as a Reel, so 16:9 shows with bars in the Reels tab; that is expected.
 Videos that only exist in 9:16 (Remix/Stitch clips, swipe reels, phone-loop trend cuts) stay vertical everywhere, and YouTube gets them as Shorts. Never post a still image to TikTok or YouTube.

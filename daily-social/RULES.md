@@ -45,6 +45,12 @@ Last updated: Dec 18, 2026.
 | TikTok (2 accounts) | Caption starts with the exact search phrase | 3-5 incl. 1 local | Portrait (9:16) video only |
 | YouTube (2 channels) | Keyword-first title under 70 characters; 3 hashtags in the description | 3 | 16:9 as a regular video with a title; 9:16-only videos as Shorts |
 
+### Instagram Trial Reels (Michael, Dec 24, 2026)
+- Trial Reels are shown to non-followers first. Use them for Reels whose job is reaching new people: Howie engagement videos, hook tests, new formats and evergreen how-to Reels.
+- Default sharing: SS_PERFORMANCE (Instagram shares it with followers automatically if it performs well). Use MANUAL only when testing two versions of a hook, then share the winner.
+- Never for posts followers must see on time: HighLevel Weekly, Industry Updates, Scam Alerts, the monthly Client Results recap, launches and announcements, holiday and observance posts, Behind the Storefront episodes. Not possible for images or carousels.
+- At most 3 Trial Reels a week per Instagram account, so followers still get regular Reels.
+- HighLevel API: instagramPostDetails {"type":"reel","trialReel":{"enabled":true,"graduationStrategy":"SS_PERFORMANCE"}}.
 - Never post a still image to TikTok or YouTube. Videos only.
 - Video sizes (standard since Dec 15, 2026): when a 16:9 version exists it goes to Facebook, both Instagrams, both Threads, both LinkedIns, Bluesky and both YouTube channels (regular uploads). The 9:16 version goes to TikTok only. Google Business gets the 1200x900 graphic. Videos that only exist in 9:16 (remix/stitch clips, swipe reels, trend cuts) stay vertical everywhere, with YouTube as Shorts.
 - Never use generic hashtags (#reels, #fyp, #viral, #explore). Hashtags go at the end, never mid-sentence.
