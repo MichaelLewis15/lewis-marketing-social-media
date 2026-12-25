@@ -42,23 +42,22 @@
   "scene": 4,
   "text": "And the big one: in Ad Manager, you can now require a text message passcode before a Meta lead form submits. That filters out fake and mistyped phone numbers.",
   "spoken": "And the big one: in Ad Manager, you can now require a text message passcode before a Meta lead form submits. That filters out fake and mistyped phone numbers.",
-  "heard": "and the big one. In Ad Manager, you can now require a text message passcode before a meta -lead form submits. That filters out fake and mis -typed phone numbers.",
-  "match": 1.0,
+  "heard": "and the big one. In Add Manager, you can now require a text message passcode before a meta -lead form that filters out fake and mis -typed phone numbers.",
+  "match": 0.967,
   "ok": true,
   "diffs": [
+   "ad -> add",
+   "submits -> ",
    "mistyped -> mis typed"
   ]
  },
  {
   "scene": 5,
-  "text": "Send this to whoever runs your HighLevel account. And Merry Christmas from all of us at Lewis Marketing.",
-  "spoken": "Send this to whoever runs your High Level account. And Merry Christmas from all of us at Lewis Marketing.",
-  "heard": "Send this to whoever runs your high -level account, and marry Christmas from all of us at",
-  "match": 0.897,
-  "ok": false,
-  "diffs": [
-   "merry -> marry",
-   "lewis marketing -> "
-  ]
+  "text": "Merry Christmas from all of us at Lewis Marketing. And send this to whoever runs your HighLevel account.",
+  "spoken": "Merry Christmas from all of us at Lewis Marketing. And send this to whoever runs your High Level account.",
+  "heard": "Merry Christmas from all of us at Lewis Marketing. And send this to whoever runs your high -level account.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
  }
 ]
