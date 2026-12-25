@@ -1,0 +1,40 @@
+{
+ "name": "extra-series-2026-12-28-playbook",
+ "records": [
+  {
+   "post_key": "xs-2026-12-28-playbook",
+   "title": "Industry Playbook: hobby and niche communities",
+   "post_date": "2026-12-28",
+   "post_time": "7:00 PM",
+   "schedule_at": "2026-12-29T01:00:00.000Z",
+   "slot": "evening",
+   "status": "review",
+   "format": "carousel",
+   "channels": [
+    "facebook",
+    "instagram",
+    "threads",
+    "bluesky"
+   ],
+   "series": "Industry Playbook",
+   "pillar": "Industry Playbook \u00b7 Teach",
+   "topic": "industry-playbook-hobby-niche",
+   "goal": "Give hobby shops, clubs, studios and niche businesses five practical marketing moves to reach the people already passionate about their hobby, so they see Lewis Marketing as the agency that understands community-driven businesses.",
+   "hook": "Hobby business marketing: your best customers are already gathering. The question is whether you're there.",
+   "copy_facebook": "Hobby business marketing: your best customers are already gathering. The question is whether you're there.\n\nFive moves for hobby shops, clubs, studios and niche businesses in Northwest Iowa:\n\n1. Show up where the hobby talks. Start or link a Facebook Group and run it as your Page. Meta lets a Page link up to 200 Groups.\n2. Teach on YouTube. Pew Research found 84% of U.S. adults use YouTube, and hobbyists search there for how-to help.\n3. Put every class, league night and meetup on Google as its own Event post.\n4. Prove you know the niche: the brands you carry, the skill levels you teach, real photos of your shelves and space.\n5. Track who comes back. Regulars pay the bills, so count repeat visits, signups and RSVPs.\n\nSwipe through the playbook. Sources are in the first comment.\n\n#SmallBusinessMarketing #HobbyShop #NWIowa",
+   "copy_instagram": "Hobby business marketing: 5 moves to reach the people who already love what you do.\n\n1. Run a Facebook Group for your hobby as your Page.\n2. Teach on YouTube. Pew Research found 84% of U.S. adults use it.\n3. Post every class and meetup as a Google Event.\n4. Show the brands, skill levels and real shelves that prove you know the niche.\n5. Count repeat visits, not just new followers.\n\nSwipe for the full playbook. Sources are in the first comment.\n\n#HobbyShop #CommunityMarketing #SmallBusinessMarketing #NWIowa #LewisMarketing",
+   "copy_threads": "Hobby business marketing, in 5 moves: run a Facebook Group for your hobby as your Page, teach on YouTube, post every class and meetup as a Google Event, show the brands and skill levels that prove you know the niche, and count repeat visits instead of new followers. Swipe for the full playbook.\n\n#SmallBusinessMarketing",
+   "copy_bluesky": "Hobby business marketing: run a Facebook Group for your hobby, teach on YouTube, post every class as a Google Event, show you know the niche, and count repeat visits, not followers.\n\n#SmallBusinessMarketing #NWIowa",
+   "first_comment": "More on building a local community online, for when you're ready: https://www.lewismarketingoc.com/content-marketing/?utm_source=social&utm_medium=comment&utm_campaign=daily-social&utm_content=pxs-2026-12-28-playbook\n\nSources:\nPew Research Center, Americans' Social Media Use 2025: https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/\nMeta for Creators, Groups: https://creators.facebook.com/tools/groups\nGoogle Business Profile Help, posts and events: https://support.google.com/business/answer/7342169\nGoogle Search Central, Event structured data: https://developers.google.com/search/docs/appearance/structured-data/event",
+   "alt_text": "Seven-slide Lewis Marketing Industry Playbook carousel on hobby business marketing for hobby and niche communities. The navy cover reads Your regulars are already gathering, with Howie the robot pointing at the headline. Slides cover five moves: show up where the hobby talks in Facebook Groups, teach on YouTube, put every event on Google, prove you know the niche, and track who comes back, each with a one-line tip. The blue last slide reads Save this for the new year, lists the sources, and shows Howie waving.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2026-12-28-playbook/s1.png",
+   "cta_link": "https://www.lewismarketingoc.com/content-marketing/",
+   "hashtags": "#HobbyShop #CommunityMarketing #SmallBusinessMarketing #NWIowa #LewisMarketing",
+   "sources": "Pew Research Center, Americans' Social Media Use 2025 (Nov 20, 2025): https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/ | Meta for Creators, Groups: https://creators.facebook.com/tools/groups | Google Business Profile Help, Create and manage posts: https://support.google.com/business/answer/7342169 | Google Search Central, Event structured data: https://developers.google.com/search/docs/appearance/structured-data/event",
+   "qc": "tools/qc.py copy: ok, 0 errors, 0 warnings; image check on all 7 slides: ok (Dec 25, 2026)",
+   "made_by": "extra-series",
+   "spec_path": "daily-social/extras/2026-12-28-playbook.json",
+   "notes": "Draft for Michael's approval; not scheduled. Industry: Hobby and niche communities. Dated Mon Dec 28 at 7 PM because Tue Dec 29 7 PM already holds the trend radar draft tr-2026-12-24-1. Dec 28 sits in the Dec 24 to Jan 1 quiet stretch (settings.quietDates), so the carousel and copy carry no sales CTA (last slide: Save this for the new year); move it or decline it in the hub if you would rather keep Dec 28 clear."
+  }
+ ]
+}

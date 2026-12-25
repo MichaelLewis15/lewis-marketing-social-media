@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-28-playbook",
+ "theme": "playbook",
+ "eyebrow": "INDUSTRY PLAYBOOK",
+ "tag": "HOBBY AND NICHE COMMUNITIES",
+ "head": [["YOUR REGULARS", "ink"], ["ARE ALREADY", "ink"], ["GATHERING", "blue"]],
+ "sub": "Five moves for hobby shops, clubs, studios and niche businesses to get found by the people who already love what they do.",
+ "slides": [
+  {
+   "title": "Show up where the hobby talks",
+   "body": "Hobbyists trade tips in Facebook Groups. Meta lets your Page link up to 200 Groups, and shows Group Insights once a group you run has 250+ members.\nStart or link a group for your hobby and run it as your Page.",
+   "tip": "Post one helpful weekly thread, not a weekly sales pitch."
+  },
+  {
+   "title": "Teach on YouTube",
+   "body": "Pew Research found 84% of U.S. adults use YouTube.\nHobbyists search for how-to help: show builds, techniques, setups and gear in short, practical videos.",
+   "tip": "Title each video with the exact question people type."
+  },
+  {
+   "title": "Put every event on Google",
+   "body": "Google Business Profile has Event posts with a title, start and end dates and times.\nOn your website, Google's Event structured data helps classes, meetups and tournaments show up in Search.",
+   "tip": "Post each class, league night or meetup as its own event."
+  },
+  {
+   "title": "Prove you know the niche",
+   "body": "Niche buyers want specifics: brands you carry, skill levels you teach, what is in stock.\nMake your Google categories, services and products match, and show real photos of your shelves and space.",
+   "tip": "Swap stock photos for pictures of your own gear and people."
+  },
+  {
+   "title": "Track who comes back",
+   "body": "Followers are nice; regulars pay the bills. Track class signups, event RSVPs and repeat customers.\nAsk How did you hear about us? and check the calls, directions and website clicks on your Google profile.",
+   "tip": "Count repeat visits each month, not just new followers."
+  }
+ ],
+ "cta": {
+  "head": "Save this for the new year",
+  "sub": "Pick one move and start it in January.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "Pew Research Center, Americans' Social Media Use 2025 (Nov 2025); Meta for Creators, Groups; Google Business Profile Help; Google Search Central"
+ ]
+}
