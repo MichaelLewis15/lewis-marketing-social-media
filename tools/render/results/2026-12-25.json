@@ -1,0 +1,42 @@
+{
+ "spec": "daily-social/hl-weekly/specs/2026-12-25.json",
+ "out": "daily/hl-weekly/2026-12-25",
+ "ok": true,
+ "at": "2026-12-25T18:03:17.464625Z",
+ "seconds": 51.6,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover11.jpg": "f89ecc4434",
+  "cover169.jpg": "c93e01d6ac",
+  "cover45.jpg": "959c7c80ca",
+  "cover916.jpg": "f6437ad7cc",
+  "gbp.png": "4db13d4b8c",
+  "qc.json": "71ed98afbe",
+  "v11.mp4": "b6ea669c33",
+  "v169.mp4": "f417d30b0d",
+  "v45.mp4": "4de5b0f8bc",
+  "v916.mp4": "3dbe18ce7c",
+  "voice-check.json": "4760731640"
+ },
+ "voiceCheck": {
+  "ok": false,
+  "flagged": [
+   {
+    "scene": 5,
+    "text": "Send this to whoever runs your HighLevel account. And Merry Christmas from all of us at Lewis Marketing.",
+    "spoken": "Send this to whoever runs your High Level account. And Merry Christmas from all of us at Lewis Marketing.",
+    "heard": "Send this to whoever runs your high -level account, and marry Christmas from all of us at",
+    "match": 0.897,
+    "ok": false,
+    "diffs": [
+     "merry -> marry",
+     "lewis marketing -> "
+    ]
+   }
+  ]
+ }
+}

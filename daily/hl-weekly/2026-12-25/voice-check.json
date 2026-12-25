@@ -1,0 +1,64 @@
+[
+ {
+  "scene": 0,
+  "text": "Four HighLevel updates shipped this week. And one of them stops fake phone numbers in your Meta leads.",
+  "spoken": "Four High Level updates shipped this week. And one of them stops fake phone numbers in your Meta leads.",
+  "heard": "for high -level updates shipped this week. And one of them stops fake phone numbers in your metaleeds.",
+  "match": 0.982,
+  "ok": true,
+  "diffs": [
+   "four -> for",
+   "meta leads -> metaleeds"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "In Conversations, you can now see when a teammate is typing, so two people don't answer the same customer at once.",
+  "spoken": "In Conversations, you can now see when a teammate is typing, so two people don't answer the same customer at once.",
+  "heard": "In conversations, you can now see when a teammate is typing, so two people don't answer the same customer at once.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 2,
+  "text": "Attendees of in-person events can now save their ticket to Apple Wallet or Google Wallet, with the same QR code your staff scan at the door.",
+  "spoken": "Attendees of in-person events can now save their ticket to Apple Wallet or Google Wallet, with the same QR code your staff scan at the door.",
+  "heard": "Attendees of in -person events can now save their ticket to Apple Wallet or Google Wallet, with the same QR code your staff scan at the door.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Workflows get a new Event Registration trigger, plus actions that sign contacts up for ticketed or RSVP events automatically.",
+  "spoken": "Workflows get a new Event Registration trigger, plus actions that sign contacts up for ticketed or RSVP events automatically.",
+  "heard": "Workflows get a new event registration trigger, plus actions that sign contacts up for ticketed or RSVP events automatically.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "And the big one: in Ad Manager, you can now require a text message passcode before a Meta lead form submits. That filters out fake and mistyped phone numbers.",
+  "spoken": "And the big one: in Ad Manager, you can now require a text message passcode before a Meta lead form submits. That filters out fake and mistyped phone numbers.",
+  "heard": "and the big one. In Ad Manager, you can now require a text message passcode before a meta -lead form submits. That filters out fake and mis -typed phone numbers.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "mistyped -> mis typed"
+  ]
+ },
+ {
+  "scene": 5,
+  "text": "Send this to whoever runs your HighLevel account. And Merry Christmas from all of us at Lewis Marketing.",
+  "spoken": "Send this to whoever runs your High Level account. And Merry Christmas from all of us at Lewis Marketing.",
+  "heard": "Send this to whoever runs your high -level account, and marry Christmas from all of us at",
+  "match": 0.897,
+  "ok": false,
+  "diffs": [
+   "merry -> marry",
+   "lewis marketing -> "
+  ]
+ }
+]
