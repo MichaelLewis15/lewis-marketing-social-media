@@ -1,0 +1,49 @@
+{
+ "name": "queue-hl-weekly-2026-12-25",
+ "records": [
+  {
+   "post_key": "hlw-2026-12-25",
+   "status": "scheduled",
+   "made_by": "queue:hl-weekly-2026-12-25",
+   "hl_post_ids": "{\"facebook\": \"6b2eb2a88276351a7c9e49bc\", \"instagram\": \"6b2eb2a9495164a00c01e0f5\", \"instagram_b\": \"6b2eb2a9a84d33346ff9f828\", \"threads\": \"6b2eb2aa62e116eeab615ba6\", \"threads_b\": \"6b2eb2aa19a739ae12785665\", \"linkedin\": \"6b2eb2ab74fcfb57d3d5dd3e\", \"bluesky\": \"6b2eb2ac6605805ea099ca70\", \"youtube\": \"6b2eb2acb8d6b164fd780c43\", \"tiktok\": \"6b2eb2ad1c7f3c7bb8ee9320\", \"gbp\": \"6b2eb2ae6759c595b00706e0\"}",
+   "channels": [
+    "bluesky",
+    "facebook",
+    "gbp",
+    "instagram",
+    "instagram_b",
+    "linkedin",
+    "threads",
+    "threads_b",
+    "tiktok",
+    "youtube"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2026-12-25T20:30:00.000Z",
+   "post_date": "2026-12-25",
+   "post_time": "2:30 PM",
+   "copy_facebook": "4 HighLevel updates shipped this week.\nOne of them stops fake phone numbers in your Meta leads.\n\n1. Conversations now shows when a teammate is typing a reply, so two people don't answer the same customer at once. Teammates see that you're typing, not what you wrote.\n2. Attendees of in-person events can save their ticket to Apple Wallet or Google Wallet, with the same QR code your staff scan at check-in.\n3. Workflows get a new Event Registration trigger, plus actions that register contacts for ticketed or RSVP events automatically.\n4. In Ad Manager, you can now require an SMS passcode before a Meta lead form submits, which filters out fake and mistyped phone numbers. It works on Higher intent forms that ask for a phone number.\n\nSend this to whoever runs your HighLevel account. Full release notes are in the first comment.\n\nMerry Christmas from all of us at Lewis Marketing.\n\n#HighLevel #MarketingAutomation #NWIowa",
+   "hook": "4 HighLevel updates shipped this week.",
+   "title": "4 HighLevel updates shipped this week.",
+   "first_comment": "This week's HighLevel release notes: https://highlevel.canny.io/changelog",
+   "alt_text": "Widescreen video: What's new in HighLevel, Dec 21-25, 2026, in Lewis Marketing's bold color-block look (navy, brand blue and yellow, giant numerals) with Howie, the Lewis Marketing robot, and a voiceover with captions. Four updates: See when a teammate is already replying; Event tickets in Apple and Google Wallet; Automate your event registrations; Stop fake phone numbers on Meta lead forms.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v169.mp4",
+   "format": "video",
+   "copy_instagram": "4 HighLevel updates shipped this week.\nOne of them stops fake phone numbers in your Meta leads.\n\n1. Conversations now shows when a teammate is typing a reply, so two people don't answer the same customer at once. Teammates see that you're typing, not what you wrote.\n2. Attendees of in-person events can save their ticket to Apple Wallet or Google Wallet, with the same QR code your staff scan at check-in.\n3. Workflows get a new Event Registration trigger, plus actions that register contacts for ticketed or RSVP events automatically.\n4. In Ad Manager, you can now require an SMS passcode before a Meta lead form submits, which filters out fake and mistyped phone numbers. It works on Higher intent forms that ask for a phone number.\n\nSend this to whoever runs your HighLevel account. Full release notes are in the first comment.\n\nMerry Christmas from all of us at Lewis Marketing.\n\n#HighLevel #GoHighLevel #MarketingAutomation #NWIowa #LewisMarketing",
+   "copy_threads": "4 HighLevel updates shipped this week.\nOne of them stops fake phone numbers in your Meta leads.\n\nAlso new: live typing indicators in Conversations, event tickets in Apple and Google Wallet, and workflows that register contacts for events.\n\nMerry Christmas from Lewis Marketing. #HighLevel",
+   "copy_linkedin": "4 HighLevel updates shipped this week. One of them stops fake phone numbers in your Meta leads.\n\nEvery Friday I go through the HighLevel changelog so you don't have to. Even on Christmas week, here is what shipped:\n\n1. Real-time typing indicators in Conversations.\n2. Event tickets in Apple Wallet and Google Wallet.\n3. An Event Registration trigger and register-for-event actions in Workflows.\n4. SMS passcode verification on Meta lead forms built in Ad Manager.\n\nThe one I'd look at first is number 4. If you run Meta lead ads, junk and mistyped phone numbers waste your team's follow-up time. You can now require a text message passcode before the form submits. It only works on Higher intent forms that ask for a phone number, and it is set when you build the form, not on forms that are already published.\n\nNumber 1 matters for any team sharing one inbox: you can see when a coworker is already replying, so customers don't get two answers.\n\nThe full release notes are in the first comment. Merry Christmas from all of us at Lewis Marketing.\n\n#HighLevel #MarketingAutomation #SmallBusiness",
+   "copy_bluesky": "4 HighLevel updates this week: SMS passcodes on Meta lead forms, live typing indicators in Conversations, event tickets in Apple and Google Wallet, and event registration in Workflows. #HighLevel",
+   "copy_youtube": "4 HighLevel updates shipped this week. One of them stops fake phone numbers in your Meta leads.\n\nEvery Friday I go through the HighLevel changelog so you don't have to. Even on Christmas week, here is what shipped:\n\n1. Real-time typing indicators in Conversations.\n2. Event tickets in Apple Wallet and Google Wallet.\n3. An Event Registration trigger and register-for-event actions in Workflows.\n4. SMS passcode verification on Meta lead forms built in Ad Manager.\n\nThe one I'd look at first is number 4. If you run Meta lead ads, junk and mistyped phone numbers waste your team's follow-up time. You can now require a text message passcode before the form submits. It only works on Higher intent forms that ask for a phone number, and it is set when you build the form, not on forms that are already published.\n\nNumber 1 matters for any team sharing one inbox: you can see when a coworker is already replying, so customers don't get two answers.\n\nMerry Christmas from all of us at Lewis Marketing.\n\nThis week's HighLevel release notes: https://highlevel.canny.io/changelog\n\n#HighLevel #GoHighLevel #MarketingAutomation",
+   "youtube_title": "What's New in HighLevel: Dec 21-25, 2026",
+   "copy_tiktok": "HighLevel updates this week. 4 HighLevel updates shipped this week.\nOne of them stops fake phone numbers in your Meta leads.\n\n1. Conversations now shows when a teammate is typing a reply, so two people don't answer the same customer at once. Teammates see that you're typing, not what you wrote.\n2. Attendees of in-person events can save their ticket to Apple Wallet or Google Wallet, with the same QR code your staff scan at check-in.\n3. Workflows get a new Event Registration trigger, plus actions that register contacts for ticketed or RSVP events automatically.\n4. In Ad Manager, you can now require an SMS passcode before a Meta lead form submits, which filters out fake and mistyped phone numbers. It works on Higher intent forms that ask for a phone number.\n\nSend this to whoever runs your HighLevel account. Merry Christmas from Lewis Marketing.\n\n#HighLevel #GoHighLevel #MarketingAutomation #SmallBusinessTips #NWIowa",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v916.mp4",
+   "copy_gbp": "New in HighLevel this week: you can now require an SMS passcode before a Meta lead form submits, which filters out fake and mistyped phone numbers. Conversations shows when a teammate is typing a reply, event tickets can be saved to Apple Wallet or Google Wallet, and Workflows can now register contacts for events. Merry Christmas from Lewis Marketing in Orange City.",
+   "gbp_image": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/gbp.png",
+   "cta_link": "https://highlevel.canny.io/changelog"
+  }
+ ]
+}
