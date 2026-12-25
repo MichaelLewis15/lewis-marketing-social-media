@@ -1,0 +1,27 @@
+{
+ "name": "hlw-2026-12-25-details",
+ "records": [
+  {
+   "post_key": "hlw-2026-12-25",
+   "title": "HighLevel Weekly: Dec 21-25, 2026",
+   "series": "HighLevel Weekly",
+   "pillar": "Teach",
+   "slot": "afternoon",
+   "status": "scheduled",
+   "format": "video",
+   "goal": "Show HighLevel users what shipped this week (informational, Christmas Day)",
+   "hook": "4 HighLevel updates shipped this week.",
+   "double_hook": "One of them stops fake phone numbers in your Meta leads.",
+   "spec_path": "daily-social/hl-weekly/specs/2026-12-25.json",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/cover916.jpg",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v916.mp4",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v169.mp4",
+   "gbp_image": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/gbp.png",
+   "hashtags": "#HighLevel #GoHighLevel #MarketingAutomation #NWIowa #LewisMarketing",
+   "sources": "https://highlevel.canny.io/changelog https://highlevel.canny.io/announcements/introducing-real-time-typing-indicators-in-conversations https://highlevel.canny.io/announcements/add-event-tickets-to-apple-wallet-and-google-wallet https://highlevel.canny.io/announcements/automate-your-event-registrations-with-workflows https://highlevel.canny.io/announcements/phone-number-otp-sms-verification-on-meta-lead-forms",
+   "qc": "copy qc ok (0 errors, 0 warnings); render qc ok",
+   "made_by": "highlevel-weekly",
+   "notes": "{\"style\": \"bold\", \"format\": \"list\", \"howie\": true, \"voice\": true, \"music\": 0, \"sizes\": {\"916\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v916.mp4\", \"169\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v169.mp4\", \"45\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v45.mp4\", \"11\": \"https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2026-12-25/v11.mp4\"}, \"media_by_channel\": \"16:9 to Facebook, Instagram, Threads, LinkedIn, Bluesky, YouTube (Dec 15 standard); 9:16 to TikTok; gbp.png to Google Business\", \"render\": \"tools/render/results/2026-12-25.json ok, qc clean, voiceCheck ok (second render; first render's outro missed the closing words, narration reordered)\", \"localcal\": \"Dec 24-25 Christmas, promo none: informational only, no sales CTA, no end-card button, no lewismarketingoc.com link\"}"
+  }
+ ]
+}
