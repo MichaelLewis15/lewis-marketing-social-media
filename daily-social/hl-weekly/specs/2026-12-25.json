@@ -1,0 +1,32 @@
+{
+ "week": "Dec 21-25, 2026",
+ "format": "list",
+ "style": "bold",
+ "itemWord": "UPDATE",
+ "music": 0,
+ "voice": true,
+ "howie": true,
+ "button": "",
+ "out": "daily/hl-weekly/2026-12-25",
+ "eyebrow": "NEW IN HIGHLEVEL",
+ "head1": "4 HighLevel updates",
+ "head2": "One stops fake phone numbers",
+ "items": [
+  {"title": "See when a teammate is already replying", "short": "Typing", "why": "The shared inbox now shows who is typing, so two people don't answer the same customer at once.", "tag": "New",
+   "vo": "In Conversations, you can now see when a teammate is *typing*, so two people don't answer the same customer at once."},
+  {"title": "Event tickets in Apple and Google Wallet", "short": "Wallet", "why": "In-person attendees can save their ticket to their phone, with the same QR code your staff scan at check-in.", "tag": "New",
+   "vo": "Attendees of in-person events can now save their ticket to Apple Wallet or Google Wallet, with the same QR code your staff scan at the *door*."},
+  {"title": "Automate your event registrations", "short": "Events", "why": "A new Event Registration trigger, plus workflow actions that sign contacts up for ticketed or RSVP events.", "tag": "New",
+   "vo": "Workflows get a new Event Registration trigger, plus actions that sign contacts up for ticketed or RSVP events *automatically*."},
+  {"title": "Stop fake phone numbers on Meta lead forms", "short": "Lead check", "why": "Require a text message passcode before a Meta lead form submits. Works on Higher intent forms with a phone question.", "tag": "New",
+   "vo": "And the big one: in Ad Manager, you can now require a text message *passcode* before a Meta lead form submits. That filters out fake and mistyped phone numbers."}
+ ],
+ "cta": "Send this to whoever runs your HighLevel account.",
+ "cta2": "Merry Christmas from all of us at Lewis Marketing.",
+ "vo": {
+  "intro": "Four HighLevel updates shipped this week. And one of them stops *fake* phone numbers in your Meta leads.",
+  "outro": "Send this to whoever runs your HighLevel account. And Merry Christmas from all of us at Lewis Marketing."
+ },
+ "gbpTitle": "4 updates from this week",
+ "note": "Bold look (navy on the Dec 24 video, light on Dec 26; bold last used for this series Dec 11). Howie in (in Dec 18). No hook test this week (Dec 18 had one). Double hook (Dec 11 and Dec 18 were single). Dec 25 is a localcal promo-none date and office closure: purely informational, no sales CTA, no end-card button. Sources: HighLevel changelog Dec 23, 2026."
+}
