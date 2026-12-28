@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T13:18:09Z",
+ "updated": "2026-12-28T13:21:16Z",
  "baselinePerPost": 0.04,
- "baselinePosts": 174,
+ "baselinePosts": 195,
  "ranking": [
   {
    "idea": "Spot the Mistake",
@@ -37,7 +37,7 @@
     "https://www.youtube.com/shorts/q866_rHb1YU"
    ],
    "perPost": 0.15,
-   "vsBaseline": 3.73,
+   "vsBaseline": 4.18,
    "bestChannel": "tiktok"
   },
   {
@@ -74,7 +74,7 @@
     "https://bsky.app/profile/did:plc:i3zzvh6smkiehpyclum7joqx/post/3n4igqurt4h2t"
    ],
    "perPost": 0.08,
-   "vsBaseline": 1.99,
+   "vsBaseline": 2.23,
    "bestChannel": "youtube"
   },
   {
@@ -149,12 +149,119 @@
    "perPost": 0.0,
    "vsBaseline": 0.0,
    "bestChannel": ""
+  },
+  {
+   "idea": "Slow Week To-Do List",
+   "date": "2026-12-21",
+   "posts": 13,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "score": 0,
+   "channels": {
+    "tiktok": 0,
+    "instagram": 0,
+    "youtube": 0,
+    "threads": 0,
+    "facebook": 0,
+    "linkedin": 0,
+    "gbp": 0,
+    "bluesky": 0
+   },
+   "links": [
+    "https://www.tiktok.com/@michaellewisoc/video/7721812716305861901",
+    "https://www.instagram.com/reel/DhOBwStxnDX/",
+    "https://www.instagram.com/reel/DhOBmY_iUSC/",
+    "https://www.youtube.com/watch?v=7vX-UVXetgQ",
+    "https://www.threads.com/@lewismarketingoc/post/DhOBXODh9Wb",
+    "https://www.facebook.com/reel/1203437295501271/",
+    "https://www.threads.com/@therealmichaellewis/post/DhOBSwwqcWt",
+    "https://www.youtube.com/watch?v=wgOQ3YmIg0g",
+    "https://www.tiktok.com/@lewismarketingoc/video/7721811308726783262",
+    "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540831492516622336",
+    "https://local.google.com/place?id=10759782165410170516&use=posts&lpsid=CAIQACoeChxtc3BfaDpNejd0TlhxY0RoY3lnZEJpbEIyQzZB",
+    "https://bsky.app/profile/did:plc:i3zzvh6smkiehpyclum7joqx/post/3n572xsf4w72w",
+    "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540831356763750400"
+   ],
+   "perPost": 0.0,
+   "vsBaseline": 0.0,
+   "bestChannel": ""
+  },
+  {
+   "idea": "Howie's 1-Star Reviews",
+   "date": "2026-12-23",
+   "posts": 13,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "score": 0,
+   "channels": {
+    "instagram": 0,
+    "tiktok": 0,
+    "threads": 0,
+    "youtube": 0,
+    "bluesky": 0,
+    "linkedin": 0,
+    "facebook": 0,
+    "gbp": 0
+   },
+   "links": [
+    "https://www.instagram.com/reel/DhTLU9dBVAo/",
+    "https://www.tiktok.com/@michaellewisoc/video/7722554444944067853",
+    "https://www.threads.com/@lewismarketingoc/post/DhTLA40S77K",
+    "https://www.instagram.com/reel/DhTLAeFNeHE/",
+    "https://www.youtube.com/watch?v=c-B9SJSIXmM",
+    "https://www.threads.com/@therealmichaellewis/post/DhTK8OOqJFu",
+    "https://bsky.app/profile/did:plc:i3zzvh6smkiehpyclum7joqx/post/3n5e3wxsu742l",
+    "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541556361856335872",
+    "https://www.tiktok.com/@lewismarketingoc/video/7722553360682929421",
+    "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541556298279038977",
+    "https://www.facebook.com/reel/3559452487576908/",
+    "https://local.google.com/place?id=10759782165410170516&use=posts&lpsid=CAIQACoeChxtc3BfaDpVaGlJZkNOTjBzYVB3VF9faWZSQW5n",
+    "https://www.youtube.com/watch?v=SDAinvp645M"
+   ],
+   "perPost": 0.0,
+   "vsBaseline": 0.0,
+   "bestChannel": ""
+  },
+  {
+   "idea": "Finish the Sentence",
+   "date": "2026-12-26",
+   "posts": 12,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "score": 0,
+   "channels": {
+    "tiktok": 0,
+    "instagram": 0,
+    "linkedin": 0,
+    "threads": 0,
+    "bluesky": 0,
+    "youtube": 0,
+    "facebook": 0,
+    "gbp": 0
+   },
+   "links": [
+    "https://www.tiktok.com/@lewismarketingoc/video/7723667617231211806",
+    "https://www.tiktok.com/@michaellewisoc/video/7723667394085915918",
+    "https://www.instagram.com/reel/Dha5Xe9hp8N/",
+    "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542643499532234752",
+    "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542643500065050624",
+    "https://www.threads.com/@therealmichaellewis/post/Dha5VBtzZvc",
+    "https://bsky.app/profile/did:plc:i3zzvh6smkiehpyclum7joqx/post/3n5lnczyzbz2g",
+    "https://www.threads.com/@lewismarketingoc/post/Dha5SjusfRM",
+    "https://www.youtube.com/watch?v=vofSN7-6gEc",
+    "https://www.facebook.com/reel/2109103153116898/",
+    "https://local.google.com/place?id=10759782165410170516&use=posts&lpsid=CAIQACoeChxtc3BfaDpJek9UWU9oY18zOTZGallSUXZKY2Nn",
+    "https://www.youtube.com/watch?v=WAQiZRydyBs"
+   ],
+   "perPost": 0.0,
+   "vsBaseline": 0.0,
+   "bestChannel": ""
   }
  ],
  "notYetPosted": [
-  "Slow Week To-Do List (2026-12-21)",
-  "Howie's 1-Star Reviews (2026-12-23)",
-  "Finish the Sentence (2026-12-26)",
   "Google Listing Glow-Up (2026-12-29)",
   "Rate This Ad (2027-01-02)",
   "Guess the Business (2027-01-05)",

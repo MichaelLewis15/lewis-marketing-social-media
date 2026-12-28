@@ -40,8 +40,13 @@ def mapping():
     m = {}
     for f in glob.glob(os.path.join(ROOT, "tools/queue/results/howie-series-2026-12*.json")):
         for r in json.load(open(f)).get("results", []):
-            if r.get("postId"): m[r["postId"]] = (r["key"], r["ch"])
+            if r.get("postId"): m[r["postId"]] = (KEY_ALIASES.get(r["key"], r["key"]), r["ch"])
     return m
+
+
+# The Dec 21 slot was scheduled as "hv-horoscope" and swapped to the Slow Week video on Dec 19
+# (tools/queue/results/dec21-slow-week-swap.json edited the same post ids).
+KEY_ALIASES = {"2026-12-21-hv-horoscope": "2026-12-21-hv-slow-week"}
 
 
 def score(ins, own_comment):
