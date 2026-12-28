@@ -1,0 +1,101 @@
+{
+ "updates": [
+  {
+   "id": "u20261223-google-ads-smart-campaigns-pmax",
+   "platform": "Google Ads",
+   "headline": "Google Ads now points new Smart campaigns to Performance Max",
+   "announced": "2026-12-23",
+   "what": "Google's Smart campaign help pages now open with the note \"Smart campaigns have been upgraded to Performance Max.\" Existing Smart campaigns can still be managed as before, and new campaigns are sent to the Performance Max setup. Google has not given an end date or said existing Smart campaigns will be converted automatically.",
+   "who": "Small businesses that run, or planned to start, a Smart campaign (the simple Google Ads setup many local businesses use).",
+   "todo": [
+    "If you run a Smart campaign, leave it running and note how many calls and form fills it brings in each month.",
+    "Before starting anything new, plan a Performance Max campaign with conversion tracking, your own photos and a clear location target."
+   ],
+   "impact": "medium",
+   "source": {
+    "name": "Google Ads Help: About Smart campaigns benefits and features",
+    "url": "https://support.google.com/google-ads/answer/7457632?hl=en"
+   },
+   "also": [
+    {"name": "Google Ads Help: Create a Performance Max campaign", "url": "https://support.google.com/google-ads/answer/10724896"},
+    {"name": "Google Ads Developer Blog: Changes to support for Smart campaigns (Jun 23, 2026)", "url": "https://developers.google.com/ads/blog/posts/2026/06/changes-to-support-for-smart-campaigns"},
+    {"name": "Search Engine Land", "url": "https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952"},
+    {"name": "PPC Land", "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"}
+   ],
+   "status": "new",
+   "note": "Help-page change only, no blog announcement; 'announced' is the date it was first reported (Dec 23). Rated medium: no action required for running campaigns and no deadline. Good candidate if Michael wants a post (press Make a post).",
+   "at": "2026-12-28T16:05:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261224-gbp-faster-verification",
+   "platform": "Google Business Profile",
+   "headline": "Google Business Profile marks some phone and email verification options as Faster",
+   "announced": "2026-12-24",
+   "what": "Google's verification help page now says you may see a \"Faster\" label next to a phone number or email address when verifying a Business Profile, and choosing that option can verify the profile faster. Google adds that it may use phone numbers or email addresses from a trusted source to speed things up.",
+   "who": "New businesses and organizations verifying a Google Business Profile, or re-verifying after an edit.",
+   "todo": [
+    "When verifying, pick the phone or email option labeled Faster if you see one.",
+    "Make sure the phone and email on your website and other listings match what you use for the profile."
+   ],
+   "impact": "low",
+   "source": {
+    "name": "Google Business Profile Help: Verify your business on Google",
+    "url": "https://support.google.com/business/answer/7107242?hl=en"
+   },
+   "also": [
+    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html"}
+   ],
+   "status": "new",
+   "note": "'announced' is the date first reported; the help page gives no date.",
+   "at": "2026-12-28T16:05:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261227-gbp-suspension-spike",
+   "platform": "Google Business Profile",
+   "headline": "Reports of more Business Profile suspensions over Christmas",
+   "announced": "2026-12-27",
+   "what": "Search Engine Roundtable reports a rise in Google Business Profile suspension posts in Google's help forums starting around Dec 23. One tracker shows a peak on Dec 25 of about 2.7 times its 90-day average, and some suspended profiles used coworking or virtual office addresses. Google has not commented.",
+   "who": "Businesses with a Google Business Profile, especially service-area businesses or those listed at a shared or virtual office address.",
+   "todo": [
+    "Open your Business Profile this week and confirm it is not suspended.",
+    "Keep proof of your address and business ready (utility bill, signage photo, license) in case you need to appeal."
+   ],
+   "impact": "medium",
+   "source": {
+    "name": "Google Business Profile Help: Business Profile suspensions",
+    "url": "https://support.google.com/business/answer/4569145"
+   },
+   "also": [
+    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html"}
+   ],
+   "status": "watch",
+   "note": "Watch: forum reports only; Google has not confirmed a change or a sweep. Not posted.",
+   "at": "2026-12-28T16:05:00Z",
+   "addedBy": "industry-updates"
+  }
+ ],
+ "log": {
+  "id": "2026-12-28-1005-updates",
+  "at": "2026-12-28T16:05:00Z",
+  "mode": "industry-updates",
+  "summary": "No new high-impact item and no requested items, so no post drafted. 2 new: Google Ads Smart campaigns now point to Performance Max (medium); Google Business Profile Faster verification labels (low). 1 on watch: reported spike in Business Profile suspensions over Christmas. Location confirmed Lewis Marketing. Pause off.",
+  "created": [
+   "u20261223-google-ads-smart-campaigns-pmax",
+   "u20261224-gbp-faster-verification",
+   "u20261227-gbp-suspension-spike"
+  ],
+  "scheduled": [],
+  "skipped": [
+   "Google inauthentic 'mentions' and AI visibility abuse (SER Dec 23): cites existing, undated Search Central docs; overlaps u20261124-google-gen-ai-controls-docs.",
+   "Instagram AI label preview explained by Mosseri (Dec 22): follow-up to the Dec 2 change already on watch (u20261202-meta-ai-labels-recommendations).",
+   "Google Ads dark mode, AI campaign translation languages, more detailed ad descriptions in AI Overviews, Merchant Center image FAQ, Search Console MCP: low relevance for small businesses.",
+   "No new Search Status Dashboard incident since the December core update completed (already tracked).",
+   "HighLevel get-posts not checked: no post needed a slot this run."
+  ],
+  "flags": [
+   "Hub is a read-only archive since Dec 16 (SKILL.md); nothing written there. The scheduled task prompt still says to write to the hub."
+  ]
+ }
+}
