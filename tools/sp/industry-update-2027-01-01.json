@@ -1,0 +1,47 @@
+{
+ "name": "industry-update-2027-01-01",
+ "records": [
+  {
+   "post_key": "iu-2027-01-01",
+   "title": "Running Google Ads? Check one setting before Jan 30",
+   "post_date": "2027-01-01",
+   "post_time": "7:00 PM",
+   "schedule_at": "2027-01-02T01:00:00.000Z",
+   "slot": "evening",
+   "status": "review",
+   "format": "carousel",
+   "channels": [
+    "facebook",
+    "instagram",
+    "threads",
+    "bluesky",
+    "linkedin"
+   ],
+   "series": "Industry Update",
+   "pillar": "Industry Update · Teach",
+   "topic": "google-ads-pause-uncertified-restricted-ads",
+   "goal": "Explain Google's Dec 30 account pausing policy change in plain words with one check to do before Jan 30.",
+   "hook": "Running Google Ads? Check one setting before Jan 30.",
+   "copy_facebook": "Running Google Ads? Check one setting before Jan 30.\n\nOn Dec 30, Google said it will pause accounts that run restricted ads without the certification those ads require. Until now, that only applied to gambling ads. Now it covers every ad category where Google asks for a certification or verification, such as certain healthcare and financial services.\n\nWhat it means: if one of those ads runs without approval, the whole account can be paused, and editing or deleting the ad won't undo it. Only getting the certification will.\n\nOne thing to do this week:\n1. Open Google Ads and go to Policy manager.\n2. Look for any ad marked as needing a certification.\n3. Apply for it, or remove those ads before Jan 30.\n\nMost local businesses aren't in these categories, so for many of you this is a two-minute check. Google's update is linked in the first comment.\n\n#GoogleAds #SmallBusiness #NWIowa",
+   "copy_instagram": "Running Google Ads? Check one setting before Jan 30.\n\nOn Dec 30, Google said it will pause accounts that run restricted ads without the certification those ads require. Until now, that only applied to gambling ads. Now it covers every ad category where Google asks for a certification or verification, such as certain healthcare and financial services.\n\nWhat it means: if one of those ads runs without approval, the whole account can be paused, and editing or deleting the ad won't undo it. Only getting the certification will.\n\nOne thing to do this week:\n1. Open Google Ads and go to Policy manager.\n2. Look for any ad marked as needing a certification.\n3. Apply for it, or remove those ads before Jan 30.\n\nMost local businesses aren't in these categories, so for many of you this is a two-minute check. Google's update is linked in the first comment.\n\n#GoogleAds #PPC #SmallBusinessOwner #NWIowa #LewisMarketing",
+   "copy_threads": "Running Google Ads? Google will pause accounts that run restricted ads without the certification they need, starting in January. Editing or deleting the ad won't undo a pause. Check Policy manager this week, then get certified or remove those ads before Jan 30. Most local businesses aren't affected, but it's a two-minute check. #GoogleAds",
+   "copy_bluesky": "Running Google Ads? Starting in January, Google will pause accounts that run restricted ads without the certification they need. Check Policy manager, then get certified or remove those ads before Jan 30. #GoogleAds",
+   "copy_linkedin": "Running Google Ads? Check one setting before Jan 30.\n\nOn Dec 30, Google updated its account pausing policy. Accounts that run ads for restricted content or features without the required certification or verification will be paused. This used to apply only to gambling ads. Enforcement starts in January 2027 and rolls out over the following weeks.\n\nWhy it matters: the pause is account-wide, and editing or deleting the ad doesn't lift it. The account comes back only after the certification is approved.\n\nWhat to do this week:\n1. Open Policy manager in Google Ads.\n2. Look for ads marked as needing a certification (for example certain healthcare or financial services).\n3. Apply through your industry's policy page, or remove those ads before Jan 30.\n\nFor most local businesses this is a quick check, not a project. Google's update is in the first comment.\n\n#GoogleAds #DigitalMarketing #SmallBusiness",
+   "first_comment": "Google's policy update: https://support.google.com/adspolicy/answer/19018884?hl=en\n\nIf an ad is flagged, the certification is requested from your industry's policy page, which Google links from that update.",
+   "alt_text": "Five-slide Lewis Marketing carousel with Howie the robot smiling. The blue cover reads Need a Google Ads certification? Check by Jan 30, announced Dec 30, 2026 by Google. Slides explain that Google will pause accounts running restricted ads without the required certification, who it affects, and how to check Policy manager and apply or remove those ads before Jan 30. The last slide lists the Google source.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-update/reel.mp4?v=9d652c23",
+   "cover_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-update/s1.png?v=e000e247",
+   "hashtags": "#GoogleAds #PPC #SmallBusinessOwner #SmallBusiness #DigitalMarketing #NWIowa #LewisMarketing",
+   "sources": "Google Advertising Policies Help, account pausing policy update (Dec 30, 2026): https://support.google.com/adspolicy/answer/19018884?hl=en",
+   "qc": "tools/qc.py copy: ok, 0 errors, 0 warnings; video: ok, 1 warning (true peak -0.2 dB) (Dec 31, 2026)",
+   "made_by": "industry-updates",
+   "spec_path": "daily-social/extras/2027-01-01-update.json",
+   "notes": "Draft for Michael's approval; not scheduled. New Year's Day is a localcal 'none' date: Michael chose Jan 1 (Dec 31), so the post is informational only and the first comment has only Google's link (no Lewis Marketing link or CTA). Slides: https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-update/s1.png, https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-update/s2.png, https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-update/s3.png, https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-update/s4.png, https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-update/s5.png. Media: 15.7 s swipe reel of the 5 slides (carousels can't be scheduled through the API). Story tip: share slide 1 to Stories with a link sticker to Google's policy update.",
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ]
+  }
+ ]
+}

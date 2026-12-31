@@ -1,0 +1,37 @@
+{
+ "id": "2027-01-01-update",
+ "theme": "update",
+ "eyebrow": "WHAT CHANGED",
+ "tag": "GOOGLE ADS",
+ "date_line": "Announced Dec 30, 2026 by Google",
+ "head": [
+  ["NEED A GOOGLE ADS", "ink"],
+  ["CERTIFICATION?", "ink"],
+  ["CHECK BY JAN 30.", "blue"]
+ ],
+ "sub": "Google will pause accounts that run restricted ads without the certification those ads require.",
+ "slides": [
+  {
+   "title": "What changed",
+   "body": "Some ad categories need a Google certification or verification before they can run.\nStarting in January 2027, Google will pause the whole account if those ads run without it. Before, this applied only to gambling ads.",
+   "tip": "Editing or deleting the ads won't lift a pause. Only the certification will."
+  },
+  {
+   "title": "Who it affects",
+   "body": "Advertisers in regulated categories that Google asks to be certified or verified, such as certain healthcare and financial services.\nMost local businesses aren't in these categories, but it's worth a two-minute check."
+  },
+  {
+   "title": "What to do this week",
+   "body": "Open Google Ads and go to Policy manager.\nLook for any ad marked as needing a certification. Apply for it on your industry's policy page, or remove those ads before Jan 30.",
+   "tip": "Not sure if your ads count? Google's policy page is linked in the first comment."
+  }
+ ],
+ "cta": {
+  "head": "Questions about this change?",
+  "sub": "Google's policy update is linked in the first comment.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "Google Advertising Policies Help: account pausing policy update, Dec 30, 2026"
+ ]
+}

@@ -17,12 +17,16 @@
     "url": "https://support.google.com/adspolicy/answer/19018884?hl=en"
    },
    "also": [
-    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html"}
+    {
+     "name": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html"
+    }
    ],
-   "status": "new",
-   "note": "Rated medium: only advertisers in certification-required categories must act. The help page title says 'January 2026' but it was posted Dec 30, 2026 and describes enforcement from January 2027. Good candidate if Michael wants a post (press Make a post).",
+   "status": "drafted",
+   "note": "Rated medium: only advertisers in certification-required categories must act. The help page title says 'January 2026' but it was posted Dec 30, 2026 and describes enforcement from January 2027. Good candidate if Michael wants a post (press Make a post). Michael asked for a post on Dec 31; drafted as iu-2027-01-01 for Fri, Jan 1, 7:00 PM (review).",
    "at": "2026-12-31T15:50:00Z",
-   "addedBy": "industry-updates"
+   "addedBy": "industry-updates",
+   "dailyId": "iu-2027-01-01"
   },
   {
    "id": "u20261229-elementor-4-4-5-security",
@@ -41,7 +45,10 @@
     "url": "https://wordpress.org/plugins/elementor/"
    },
    "also": [
-    {"name": "Patchstack: Elementor < 4.4.4 cross-site scripting", "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-4-cross-site-scripting-xss-vulnerability"}
+    {
+     "name": "Patchstack: Elementor < 4.4.4 cross-site scripting",
+     "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-4-cross-site-scripting-xss-vulnerability"
+    }
    ],
    "status": "new",
    "note": "Changelog entries are generic ('improved code security enforcement'); severity comes from Patchstack (low, CVSS 6.5). Not high: login required.",
@@ -65,7 +72,10 @@
     "url": "https://support.google.com/google-ads/answer/16726130?hl=en"
    },
    "also": [
-    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html"}
+    {
+     "name": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html"
+    }
    ],
    "status": "new",
    "note": "Help-page change only; the page shows no date, so 'announced' is the date first reported (Dec 29).",
@@ -89,7 +99,10 @@
     "url": "https://support.google.com/google-ads/answer/16913326"
    },
    "also": [
-    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html"}
+    {
+     "name": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html"
+    }
    ],
    "status": "watch",
    "note": "Watch: the help page exists but gives no date or rollout status; sighting is from one advertiser's screenshot. Not posted.",
@@ -101,7 +114,7 @@
   "id": "2026-12-31-0950-updates",
   "at": "2026-12-31T15:50:00Z",
   "mode": "industry-updates",
-  "summary": "No new high-impact item and no requested items, so no post drafted. 3 new: Google Ads will pause accounts running restricted ads without certification from January 2027 (medium); Elementor 4.4.4/4.4.5 security fixes (medium); Google Ads lead form eligibility rules (low). 1 on watch: AI-qualified call leads appearing in Google Ads. Location confirmed Lewis Marketing. Pause off.",
+  "summary": "No new high-impact item and no requested items, so no post drafted. 3 new: Google Ads will pause accounts running restricted ads without certification from January 2027 (medium); Elementor 4.4.4/4.4.5 security fixes (medium); Google Ads lead form eligibility rules (low). 1 on watch: AI-qualified call leads appearing in Google Ads. Location confirmed Lewis Marketing. Pause off. Follow-up (Michael, Dec 31): drafted iu-2027-01-01 for Fri, Jan 1, 7:00 PM from the Google Ads certification item, status review, not scheduled.",
   "created": [
    "u20261230-google-ads-pause-uncertified-restricted-ads",
    "u20261229-elementor-4-4-5-security",
