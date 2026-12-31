@@ -1,0 +1,40 @@
+{
+ "format": "myth",
+ "style": "cards",
+ "howie": true,
+ "voice": true,
+ "sizes": ["916", "169"],
+ "pace": 0.85,
+ "music": 3,
+ "eyebrow": "SOCIAL MEDIA MYTHS",
+ "head1": "3 social media myths to drop in 2027,",
+ "head2": "with the platforms' own answers.",
+ "week": "Straight from Instagram and Meta, Dec 2026",
+ "items": [
+  {
+   "myth": "Saying \"link in bio\" hurts your reach.",
+   "fact": "Instagram's head says that's not true. Make the post worth sharing first.",
+   "vo": "Myth: saying link in bio hurts your reach. Fact: Instagram's head says that's *not* true. Make the post worth sharing first."
+  },
+  {
+   "myth": "An AI label kills your reach.",
+   "fact": "Instagram says labels don't affect distribution. Unlabeled realistic AI loses recommendations.",
+   "vo": "Myth: an AI label kills your reach. Fact: Instagram says labels *don't* affect distribution. It's unlabeled, realistic AI that loses recommendations."
+  },
+  {
+   "myth": "Small accounts never get recommended.",
+   "fact": "Meta says a post with a small, interested audience can go wider, based on how people respond early.",
+   "vo": "Myth: small accounts never get recommended. Fact: Meta says a post with a small, interested audience can go *wider*, based on how people respond early."
+  }
+ ],
+ "cta": "Post it. Label it. Answer early replies.",
+ "cta2": "Sources in the first comment.",
+ "button": "",
+ "vo": {
+  "intro": "Three social media myths to drop in twenty twenty-seven, with the platforms' *own* answers.",
+  "outro": "Post it, label it, and answer the early replies. The sources are in the first comment."
+ },
+ "gbpTitle": "3 social media myths to drop in 2027",
+ "out": "daily/video/2026-12-31-trend-2",
+ "note": "Trend radar 2026-12-31, idea i5. Draft for Thu Jan 7, 2027, 7:00 PM CT (evening, review). Sources: Social Media Today, Dec 20, 2026 (Mosseri, link in bio) https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/ ; TechCrunch, Dec 2, 2026 (Instagram AI labels) https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/ ; Meta, Dec 7, 2026 (Threads distribution) https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/"
+}

@@ -1,0 +1,45 @@
+{
+ "format": "list",
+ "style": "bold",
+ "howie": true,
+ "voice": true,
+ "sizes": ["916", "169"],
+ "pace": 0.85,
+ "music": 1,
+ "itemWord": "POST",
+ "eyebrow": "LINKEDIN FOR OWNERS",
+ "head1": "LinkedIn: CEO posts get 4x the engagement of the average post.",
+ "head2": "3 posts an owner can write this week.",
+ "sub2": "The first one takes 5 minutes.",
+ "week": "Source: LinkedIn, via Social Media Today, Dec 15, 2026",
+ "items": [
+  {
+   "title": "The question a customer asked you",
+   "why": "Write their question and your plain answer. Five minutes.",
+   "short": "Question",
+   "vo": "Post one: the question a customer asked you this week. Write their question, and your plain answer. Five minutes."
+  },
+  {
+   "title": "A lesson from a real job",
+   "why": "What happened, what you learned, what you'd do next time. No names.",
+   "short": "Lesson",
+   "vo": "Post two: a lesson from a real job. What happened, what you *learned*, and what you'd do next time. No customer names."
+  },
+  {
+   "title": "Why you started the business",
+   "why": "People hire people. Tell them who is behind the sign.",
+   "short": "Why",
+   "vo": "Post three, the one people remember: why you *started* the business. People hire people, so tell them who is behind the sign."
+  }
+ ],
+ "cta": "Pick one. Post it before Friday.",
+ "cta2": "Send this to an owner who never posts.",
+ "button": "",
+ "vo": {
+  "intro": "LinkedIn says CEO posts get *four times* the engagement of the average post. So here are three posts an owner can write this week. And the first one takes five minutes.",
+  "outro": "Pick one, and post it before Friday. Then send this to an owner who never posts."
+ },
+ "gbpTitle": "3 LinkedIn posts a business owner can write this week",
+ "out": "daily/video/2026-12-31-trend-1",
+ "note": "Trend radar 2026-12-31, idea i4 (Howie piece, double hook). Draft for Tue Jan 5, 2027, 7:00 PM CT (evening, review). Stat: LinkedIn, quoted by Social Media Today, Dec 15, 2026 https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/"
+}
