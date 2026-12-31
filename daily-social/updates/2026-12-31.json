@@ -1,0 +1,127 @@
+{
+ "updates": [
+  {
+   "id": "u20261230-google-ads-pause-uncertified-restricted-ads",
+   "platform": "Google Ads",
+   "headline": "Google Ads will pause accounts running restricted ads without the required certification",
+   "announced": "2026-12-30",
+   "what": "Google is expanding its account-pausing policy: accounts that serve ads under restricted content or features policies that require a certification or verification, without having it, will be paused. Until now this covered only online gambling. Enforcement begins in January 2027 and rolls out over the following weeks, and editing or deleting the ads does not lift a pause; only getting the certification does.",
+   "who": "Advertisers in categories Google requires certification or verification for (for example certain healthcare, financial and other regulated services). Most small businesses are not in these categories.",
+   "todo": [
+    "Check the Policy manager in Google Ads for any ads marked as needing a certification or verification.",
+    "Before Jan 30, 2027, either apply for the certification on your industry's policy page or remove those ads."
+   ],
+   "impact": "medium",
+   "source": {
+    "name": "Google Advertising Policies Help: Update to account pausing policy",
+    "url": "https://support.google.com/adspolicy/answer/19018884?hl=en"
+   },
+   "also": [
+    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html"}
+   ],
+   "status": "new",
+   "note": "Rated medium: only advertisers in certification-required categories must act. The help page title says 'January 2026' but it was posted Dec 30, 2026 and describes enforcement from January 2027. Good candidate if Michael wants a post (press Make a post).",
+   "at": "2026-12-31T15:50:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261229-elementor-4-4-5-security",
+   "platform": "Elementor",
+   "headline": "Elementor 4.4.4 and 4.4.5 include security fixes; update your site",
+   "announced": "2026-12-29",
+   "what": "Elementor's official changelog lists security fixes in version 4.4.4 (Dec 21) and 4.4.5 (Dec 29), and 4.4.6 followed on Dec 30. A vulnerability database rates the issue fixed in 4.4.4 as a cross-site scripting flaw that needs a contributor-level login to use.",
+   "who": "Businesses and organizations whose WordPress website is built with Elementor.",
+   "todo": [
+    "Back up your site, then update Elementor to the latest version (4.4.6 or newer).",
+    "Check that only people who need it have contributor or higher logins on your site."
+   ],
+   "impact": "medium",
+   "source": {
+    "name": "WordPress.org: Elementor plugin changelog",
+    "url": "https://wordpress.org/plugins/elementor/"
+   },
+   "also": [
+    {"name": "Patchstack: Elementor < 4.4.4 cross-site scripting", "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-4-cross-site-scripting-xss-vulnerability"}
+   ],
+   "status": "new",
+   "note": "Changelog entries are generic ('improved code security enforcement'); severity comes from Patchstack (low, CVSS 6.5). Not high: login required.",
+   "at": "2026-12-31T15:50:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261229-google-ads-lead-form-eligibility",
+   "platform": "Google Ads",
+   "headline": "Google Ads spelled out who can use lead forms as a full ad format",
+   "announced": "2026-12-29",
+   "what": "Google's lead form asset help page now lists eligibility rules. The Creative format (where the lead form is the ad) needs more than $1,000 in spend on the account or more than $15,000 across accounts, advertiser verification, responsive search ads, conversion-focused bidding and the 'Submit lead form (Google hosted)' goal. The button and extension formats only need a good policy history, an eligible vertical and a privacy policy URL.",
+   "who": "Local businesses collecting leads through Google Ads lead forms.",
+   "todo": [
+    "Make sure your lead form has a working privacy policy link.",
+    "Keep forms short; Google recommends 7 questions or fewer."
+   ],
+   "impact": "low",
+   "source": {
+    "name": "Google Ads Help: About lead form assets",
+    "url": "https://support.google.com/google-ads/answer/16726130?hl=en"
+   },
+   "also": [
+    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html"}
+   ],
+   "status": "new",
+   "note": "Help-page change only; the page shows no date, so 'announced' is the date first reported (Dec 29).",
+   "at": "2026-12-31T15:50:00Z",
+   "addedBy": "industry-updates"
+  },
+  {
+   "id": "u20261230-google-ads-ai-qualified-call-leads",
+   "platform": "Google Ads",
+   "headline": "Reports say AI-qualified call leads is showing up in Google Ads accounts",
+   "announced": "2026-12-30",
+   "what": "Advertisers report a new 'AI-qualified call leads' conversion action in Google Ads. Google's help page says it counts a call as a conversion only when AI reviewing the call recording judges it a real lead, and that call recording is on by default except for healthcare and financial services businesses. Google has not announced a rollout date.",
+   "who": "Local businesses that run call ads or call assets and count phone calls as conversions.",
+   "todo": [
+    "Watch for the new conversion action under Goals and check whether call recording is on.",
+    "If recording is on, make sure you are comfortable with it and that your call handling allows it."
+   ],
+   "impact": "medium",
+   "source": {
+    "name": "Google Ads Help: About AI-qualified call leads",
+    "url": "https://support.google.com/google-ads/answer/16913326"
+   },
+   "also": [
+    {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html"}
+   ],
+   "status": "watch",
+   "note": "Watch: the help page exists but gives no date or rollout status; sighting is from one advertiser's screenshot. Not posted.",
+   "at": "2026-12-31T15:50:00Z",
+   "addedBy": "industry-updates"
+  }
+ ],
+ "log": {
+  "id": "2026-12-31-0950-updates",
+  "at": "2026-12-31T15:50:00Z",
+  "mode": "industry-updates",
+  "summary": "No new high-impact item and no requested items, so no post drafted. 3 new: Google Ads will pause accounts running restricted ads without certification from January 2027 (medium); Elementor 4.4.4/4.4.5 security fixes (medium); Google Ads lead form eligibility rules (low). 1 on watch: AI-qualified call leads appearing in Google Ads. Location confirmed Lewis Marketing. Pause off.",
+  "created": [
+   "u20261230-google-ads-pause-uncertified-restricted-ads",
+   "u20261229-elementor-4-4-5-security",
+   "u20261229-google-ads-lead-form-eligibility",
+   "u20261230-google-ads-ai-qualified-call-leads"
+  ],
+  "scheduled": [],
+  "skipped": [
+   "Google Ads ad-group level automated bidding (SER Dec 30): no Google announcement or help page, only a LinkedIn post and screenshot.",
+   "Gemini connection to Google Ads (help doc, SER Dec 30): optional, available since about October; low relevance.",
+   "Google Ads 'not a government website' label now live: announced in September, outside the 14-day window.",
+   "LinkedIn Premium Company Page Plus and Pro tiers (Dec 15) and Meta Muse Image 2 / Video 2 (Dec 16): announced just outside the 14-day window.",
+   "Search Console API generative AI data (Search Central blog, December): developer-only; AI clicks already tracked (u20261201).",
+   "Reported Google search volatility over the holidays: no Search Status Dashboard incident since the Jan 2027 core update preannouncement (already tracked).",
+   "No new posts on WordPress.org news, Meta for Business, TikTok newsroom, YouTube blog or Microsoft Advertising blog that affect small businesses in the window. No change found to Google or Yahoo sender requirements.",
+   "HighLevel get-posts not checked: no post needed a slot this run."
+  ],
+  "flags": [
+   "Hub is a read-only archive since Dec 16 (SKILL.md); nothing written there. The scheduled task prompt still says to write to the hub.",
+   "Meta for Business news page could not be fetched this run."
+  ]
+ }
+}
