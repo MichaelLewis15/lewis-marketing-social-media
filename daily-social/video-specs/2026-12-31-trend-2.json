@@ -3,7 +3,10 @@
  "style": "cards",
  "howie": true,
  "voice": true,
- "sizes": ["916", "169"],
+ "sizes": [
+  "916",
+  "169"
+ ],
  "pace": 0.85,
  "music": 3,
  "eyebrow": "SOCIAL MEDIA MYTHS",
@@ -31,7 +34,7 @@
  "cta2": "Sources in the first comment.",
  "button": "",
  "vo": {
-  "intro": "Three social media myths to drop in twenty twenty-seven, with the platforms' *own* answers.",
+  "intro": "Three social media myths to drop in 2027, answered by the *platforms* themselves.",
   "outro": "Post it, label it, and answer the early replies. The sources are in the first comment."
  },
  "gbpTitle": "3 social media myths to drop in 2027",
