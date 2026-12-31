@@ -1,0 +1,38 @@
+{
+ "spec": "daily-social/video-specs/2026-12-31-trend-2.json",
+ "out": "daily/video/2026-12-31-trend-2",
+ "ok": true,
+ "at": "2026-12-31T19:57:22.126087Z",
+ "seconds": 43.0,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "49b3d9b460",
+  "cover916.jpg": "be26321432",
+  "gbp.png": "5c49c9a3b9",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "ff3baac32a",
+  "v916.mp4": "c7d9a107c8",
+  "voice-check.json": "7156416a7f"
+ },
+ "voiceCheck": {
+  "ok": false,
+  "flagged": [
+   {
+    "scene": 0,
+    "text": "Three social media myths to drop in twenty twenty-seven, with the platforms' own answers.",
+    "spoken": "Three social media myths to drop in twenty twenty-seven, with the platforms' own answers.",
+    "heard": "Three social media myths to drop in 2027, with the platform's own answers.",
+    "match": 0.84,
+    "ok": false,
+    "diffs": [
+     "twenty twenty seven -> 2027",
+     "platforms -> platform s"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "scene": 0,
+  "text": "LinkedIn says CEO posts get four times the engagement of the average post. So here are three posts an owner can write this week. And the first one takes five minutes.",
+  "spoken": "LinkedIn says CEO posts get four times the engagement of the average post. So here are three posts an owner can write this week. And the first one takes five minutes.",
+  "heard": "Linked in says CEO posts get four times the engagement of the average post. So here are three posts an owner can write this week. And the first one takes five minutes.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": [
+   "linkedin -> linked in"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Post one: the question a customer asked you this week. Write their question, and your plain answer. Five minutes.",
+  "spoken": "Post one: the question a customer asked you this week. Write their question, and your plain answer. Five minutes.",
+  "heard": "Post one. The question a customer asked you this week. Write their question and your plane answer. Five minutes.",
+  "match": 0.989,
+  "ok": true,
+  "diffs": [
+   "plain -> plane"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Post two: a lesson from a real job. What happened, what you learned, and what you'd do next time. No customer names.",
+  "spoken": "Post two: a lesson from a real job. What happened, what you learned, and what you'd do next time. No customer names.",
+  "heard": "Post 2. A lesson from a real job. What happened what you learned and what you do next time? No customer names.",
+  "match": 0.971,
+  "ok": true,
+  "diffs": [
+   "two -> 2",
+   "d -> "
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "Post three, the one people remember: why you started the business. People hire people, so tell them who is behind the sign.",
+  "spoken": "Post three, the one people remember: why you started the business. People hire people, so tell them who is behind the sign.",
+  "heard": "Post three, the one people remember. Why you started the business? People hire people, so tell them who is behind the sign.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Pick one, and post it before Friday. Then send this to an owner who never posts.",
+  "spoken": "Pick one, and post it before Friday. Then send this to an owner who never posts.",
+  "heard": "Pick one and post it before Friday. Then send this to an owner who never posts.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]

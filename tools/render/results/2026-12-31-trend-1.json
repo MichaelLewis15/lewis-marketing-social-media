@@ -1,0 +1,25 @@
+{
+ "spec": "daily-social/video-specs/2026-12-31-trend-1.json",
+ "out": "daily/video/2026-12-31-trend-1",
+ "ok": true,
+ "at": "2026-12-31T19:50:20.465400Z",
+ "seconds": 39.6,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover169.jpg": "bd6c24e86f",
+  "cover916.jpg": "935523d78e",
+  "gbp.png": "2efad600be",
+  "qc.json": "71ed98afbe",
+  "v169.mp4": "95853be760",
+  "v916.mp4": "0f65c3bece",
+  "voice-check.json": "1297ec06d3"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

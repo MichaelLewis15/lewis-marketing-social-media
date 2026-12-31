@@ -1,0 +1,54 @@
+[
+ {
+  "scene": 0,
+  "text": "Three social media myths to drop in twenty twenty-seven, with the platforms' own answers.",
+  "spoken": "Three social media myths to drop in twenty twenty-seven, with the platforms' own answers.",
+  "heard": "Three social media myths to drop in 2027, with the platform's own answers.",
+  "match": 0.84,
+  "ok": false,
+  "diffs": [
+   "twenty twenty seven -> 2027",
+   "platforms -> platform s"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "Myth: saying link in bio hurts your reach. Fact: Instagram's head says that's not true. Make the post worth sharing first.",
+  "spoken": "Myth: saying link in bio hurts your reach. Fact: Instagram's head says that's not true. Make the post worth sharing first.",
+  "heard": "Myth, saying Lincoln Bio hurts your reach. Fact. Instagram's head says that's not true. Make the post worth sharing first.",
+  "match": 0.974,
+  "ok": true,
+  "diffs": [
+   "link in -> lincoln"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Myth: an AI label kills your reach. Fact: Instagram says labels don't affect distribution. It's unlabeled, realistic AI that loses recommendations.",
+  "spoken": "Myth: an A.I. label kills your reach. Fact: Instagram says labels don't affect distribution. It's unlabeled, realistic A.I. that loses recommendations.",
+  "heard": "Myth, an AI label kills your reach. Fact, Instagram says labels don't affect distribution. It's unlabeled, realistic AI that loses recommendations.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "Myth: small accounts never get recommended. Fact: Meta says a post with a small, interested audience can go wider, based on how people respond early.",
+  "spoken": "Myth: small accounts never get recommended. Fact: Meta says a post with a small, interested audience can go wider, based on how people respond early.",
+  "heard": "Myth. Small accounts never get recommended. Vagged. Metas as opposed with a small, interested audience can go wider, based on how people respond early.",
+  "match": 0.938,
+  "ok": true,
+  "diffs": [
+   "fact meta says a post -> vagged metas as opposed"
+  ]
+ },
+ {
+  "scene": 4,
+  "text": "Post it, label it, and answer the early replies. The sources are in the first comment.",
+  "spoken": "Post it, label it, and answer the early replies. The sources are in the first comment.",
+  "heard": "Post it label it and answer the early replies. The sources are in the first comment.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
