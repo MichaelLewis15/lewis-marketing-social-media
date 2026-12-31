@@ -1,15 +1,12 @@
 [
  {
   "scene": 0,
-  "text": "Three social media myths to drop in twenty twenty-seven, with the platforms' own answers.",
-  "spoken": "Three social media myths to drop in twenty twenty-seven, with the platforms' own answers.",
-  "heard": "Three social media myths to drop in 2027, with the platform's own answers.",
-  "match": 0.84,
-  "ok": false,
-  "diffs": [
-   "twenty twenty seven -> 2027",
-   "platforms -> platform s"
-  ]
+  "text": "Three social media myths to drop in 2027, answered by the platforms themselves.",
+  "spoken": "Three social media myths to drop in 2027, answered by the platforms themselves.",
+  "heard": "Three social media myths to drop in 2027, answered by the platforms themselves.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
  },
  {
   "scene": 1,
