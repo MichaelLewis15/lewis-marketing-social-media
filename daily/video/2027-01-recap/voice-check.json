@@ -1,0 +1,51 @@
+[
+ {
+  "scene": 0,
+  "text": "334 new leads for our clients. Here's how December wrapped up.",
+  "spoken": "334 new leads for our clients. Here's how December wrapped up.",
+  "heard": "334 new leads for our clients. Here's how December wrapped up.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 1,
+  "text": "334 inbound leads came in for our clients. That's up 28% from November.",
+  "spoken": "334 inbound leads came in for our clients. That's up 28 percent from November.",
+  "heard": "334 inbound leads came in for our clients. That's up 28 % from November.",
+  "match": 0.94,
+  "ok": true,
+  "diffs": [
+   "percent -> "
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Sixteen client businesses grew their leads month over month.",
+  "spoken": "Sixteen client businesses grew their leads month over month.",
+  "heard": "16 client businesses grew their leads month over month.",
+  "match": 0.907,
+  "ok": true,
+  "diffs": [
+   "sixteen -> 16"
+  ]
+ },
+ {
+  "scene": 3,
+  "text": "And seven of them more than doubled their leads.",
+  "spoken": "And seven of them more than doubled their leads.",
+  "heard": "and seven of them more than doubled their leads.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "Thank you to every client who trusted us with their growth this year. Here's to an even stronger 2027.",
+  "spoken": "Thank you to every client who trusted us with their growth this year. Here's to an even stronger 2027.",
+  "heard": "Thank you to every client who trusted us with their growth this year. Here's to an even stronger 2027.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
