@@ -1,0 +1,62 @@
+{
+ "name": "monthly-recap-2027-01-v2-hold",
+ "at": "2027-01-01T13:20:59.062312Z",
+ "results": [
+  {
+   "key": "mr-2027-01",
+   "ch": "facebook",
+   "postId": "6b37a4aad877c1cdb92e6041",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "mr-2027-01",
+   "ch": "instagram",
+   "postId": "6b37a4ab6a0c4ef346609a5c",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "mr-2027-01",
+   "ch": "threads",
+   "postId": "6b37a4ac276123c1eaebcfb7",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "mr-2027-01",
+   "ch": "linkedin",
+   "postId": "6b37a4ac9fe0b6ccf0fd275c",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "mr-2027-01",
+   "ch": "bluesky",
+   "postId": "6b37a4ad6bc7e87b31f9d987",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "mr-2027-01",
+   "ch": "gbp",
+   "postId": "6b37a4ad4fd1d98903155d6d",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "mr-2027-01",
+   "ch": "youtube",
+   "postId": "6b37a4ae8be4d138e57f8299",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  },
+  {
+   "key": "mr-2027-01",
+   "ch": "tiktok",
+   "postId": "6b37a4af4eff5f238d5932dd",
+   "when": "2027-01-01T19:00:00.000Z",
+   "edited": true
+  }
+ ]
+}
