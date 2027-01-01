@@ -1,0 +1,60 @@
+{
+ "week": "Dec 28, 2026 - Jan 1, 2027",
+ "format": "list",
+ "style": "yearend",
+ "music": 1,
+ "voice": true,
+ "howie": true,
+ "button": "",
+ "out": "daily/hl-weekly/2027-01-01",
+ "eyebrow": "NEW IN HIGHLEVEL",
+ "head1": "4 HighLevel updates",
+ "head2": "to start 2027",
+ "items": [
+  {
+   "title": "Website health audit is out of beta",
+   "short": "Site audit",
+   "why": "The Marketing Audit Report in Prospecting now scores a website 0 to 100 on speed, on-page SEO, security and consent.",
+   "tag": "Update",
+   "vo": "The website health audit in Prospecting is out of beta. It scores a site from zero to one hundred on speed, on-page SEO, security and *consent*."
+  },
+  {
+   "title": "A clearer start for texting registration",
+   "short": "Trust Center",
+   "why": "A new Get Started screen in Trust Center explains each registration, shows its status and points to what to fix.",
+   "tag": "New",
+   "vo": "Trust Center has a new Get Started screen. It explains each registration, shows its status, and points you to what to *fix* if one is rejected."
+  },
+  {
+   "title": "Draw your service areas on a map",
+   "short": "Service map",
+   "why": "In Field Services you can now draw your coverage area freehand, not just set a radius or a list of ZIP codes.",
+   "tag": "New",
+   "vo": "In Field Services, you can now draw your service area right on a *map*, instead of only setting a radius or a list of zip codes."
+  },
+  {
+   "title": "Answer Google and Facebook reviews in your inbox",
+   "short": "Reviews",
+   "why": "Reviews now land in Conversations, with AI-drafted replies and Google review disputes in the same place.",
+   "tag": "New",
+   "vo": "And the big one: Google and Facebook reviews now land in Conversations, with AI drafted replies, and Google review disputes, all in one *inbox*."
+  }
+ ],
+ "cta": "Send this to whoever runs your HighLevel account.",
+ "cta2": "Happy New Year from all of us at Lewis Marketing.",
+ "vo": {
+  "intro": "Four HighLevel updates shipped this week. The last one puts your reviews right in your *inbox*.",
+  "outro": "Happy New Year from all of us at Lewis Marketing. And send this to whoever runs your HighLevel account."
+ },
+ "variants": {
+  "b": {
+   "head1": "Still answering reviews in two places?",
+   "head2": "HighLevel just fixed that",
+   "vo": {
+    "intro": "Still answering your reviews in two different places? This week, HighLevel *fixed* that. Here is what shipped."
+   }
+  }
+ },
+ "gbpTitle": "4 updates from this week",
+ "note": "Year-end look (seasonal window Dec 26 to Jan 3; the last video, 2027-01-recap, was navy). Howie in, party hat (in Dec 25 too). Hook test: A number, B question; brand accounts get B (Dec 18 gave brand A). Single hook (Dec 25 was double). Jan 1 is a localcal promo-none date and office closure: purely informational, no sales CTA, no end-card button, no lewismarketingoc.com link. Sources: HighLevel changelog Dec 30, 2026 to Jan 1, 2027."
+}
