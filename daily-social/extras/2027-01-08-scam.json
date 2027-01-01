@@ -1,0 +1,41 @@
+{
+ "id": "2027-01-08-scam",
+ "theme": "alert",
+ "eyebrow": "SCAM ALERT",
+ "tag": "CHARITIES AND DONORS",
+ "head": [
+  ["THAT FUNDRAISER", "ink"],
+  ["MAY NOT BE", "ink"],
+  ["THE REAL CHARITY", "blue"]
+ ],
+ "sub": "The FTC warns that scammers are copying real charities' fundraising pages on crowdfunding sites.",
+ "slides": [
+  {
+   "title": "What it looks like",
+   "body": "A fundraising page on a crowdfunding site that copies a real charity's page, so donations go to the copy.\nOr someone poses as a person raising money for a charity. Either way, the money goes to the scammer."
+  },
+  {
+   "title": "The red flags",
+   "body": "An emotional story on social media that pressures you to give quickly.\nA request that insists on cash, gift cards, wire transfers or cryptocurrency.",
+   "tip": "A post in your feed or shared by a friend isn't proof it's real."
+  },
+  {
+   "title": "What to do",
+   "body": "Find out who is behind the request. If a charity sponsors it, look up the charity yourself.\nIf a person is raising the money, you are counting on them to pass it on.",
+   "tip": "The FTC notes gifts to individuals aren't tax-deductible."
+  },
+  {
+   "title": "Report it",
+   "body": "Report it to the FTC at ReportFraud.ftc.gov, to your state attorney general and to the crowdfunding platform.",
+   "tip": "Send this to your board, volunteers and anyone who gives."
+  }
+ ],
+ "cta": {
+  "head": "Share this with your team",
+  "sub": "Scam alerts from Lewis Marketing, whenever one is hitting local businesses, organizations and the people who support them.",
+  "button": "lewismarketingoc.com"
+ },
+ "sources": [
+  "FTC Consumer Alert, Dec 28, 2026: Scammers impersonate real charities on crowdfunding sites (consumer.ftc.gov)"
+ ]
+}
