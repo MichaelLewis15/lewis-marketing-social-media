@@ -4,32 +4,32 @@
  "month": "December 2026",
  "music": 0,
  "eyebrow": "DECEMBER 2026 CLIENT RESULTS",
- "head1": "334 new leads",
+ "head1": "300+ leads",
  "head2": "for our clients",
- "sub2": "Combined across 82 client accounts in December.",
+ "sub2": "Combined across the businesses we work with in December.",
  "stats": [
   {
-   "value": "334",
+   "value": "300+",
    "label": "inbound leads came in for our clients",
-   "note": "up 28% from November",
-   "vo": "334 inbound leads came in for our clients. That's up 28% from *November*."
+   "note": "up more than 25% from November",
+   "vo": "More than 300 inbound leads came in for our clients. That's up more than 25% from *November*."
   },
   {
-   "value": "16",
+   "value": "12+",
    "label": "client businesses grew their leads from November",
-   "vo": "*Sixteen* client businesses grew their leads month over month."
+   "vo": "More than a *dozen* client businesses grew their leads month over month."
   },
   {
-   "value": "7",
+   "value": "5+",
    "label": "client businesses more than doubled their leads",
-   "vo": "And seven of them more than *doubled* their leads."
+   "vo": "And several of them more than *doubled* their leads."
   }
  ],
- "footnote": "Combined HighLevel CRM data from 82 client accounts Lewis Marketing manages, Dec 1-31, 2026. No individual client shown.",
+ "footnote": "Combined HighLevel CRM data from client accounts Lewis Marketing manages, December 2026. No individual client shown.",
  "cta": "Thank you for trusting us with your growth.",
  "cta2": "Here's to an even stronger 2027.",
  "vo": {
-  "intro": "334 new leads for our clients. Here's how *December* wrapped up.",
+  "intro": "More than 300 new leads for our clients. Here's how *December* wrapped up.",
   "outro": "Thank you to every client who trusted us with their growth this year. Here's to an even *stronger* 2027."
  },
  "howie": true,
