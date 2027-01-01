@@ -1,0 +1,84 @@
+{
+ "name": "hl-weekly-2027-01-01",
+ "at": "2027-01-01T18:19:40.181947Z",
+ "results": [
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "facebook",
+   "postId": "6b37ee355c8f6fc3e0e30422",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "instagram",
+   "postId": "6b37ee35ec753477940f8555",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "instagram-b",
+   "postId": "6b37ee366aee8a60d3caed34",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "threads",
+   "postId": "6b37ee36c88e3dd0e45d6ff1",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "threads-b",
+   "postId": "6b37ee37a23709d4b7a5d7fe",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "linkedin",
+   "postId": "6b37ee370311811c38d13381",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "linkedin-b",
+   "postId": "6b37ee380cf57d4029f1c236",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "bluesky",
+   "postId": "6b37ee38b7717c3eebc0d5e6",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "youtube",
+   "postId": "6b37ee396bc7e87b311b85c5",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "youtube-b",
+   "postId": "6b37ee390c1ddbf13b3555ed",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "tiktok",
+   "postId": "6b37ee3a9a6ef3de52af4857",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "tiktok-b",
+   "postId": "6b37ee3ac88e3dd0e45d71cb",
+   "when": "2027-01-01T20:30:00.000Z"
+  },
+  {
+   "key": "hlw-2027-01-01",
+   "ch": "gbp",
+   "postId": "6b37ee3b6aee8a60d3caf20b",
+   "when": "2027-01-01T20:30:00.000Z"
+  }
+ ]
+}

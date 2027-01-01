@@ -1,0 +1,52 @@
+{
+ "name": "queue-hl-weekly-2027-01-01",
+ "records": [
+  {
+   "post_key": "hlw-2027-01-01",
+   "status": "scheduled",
+   "made_by": "queue:hl-weekly-2027-01-01",
+   "hl_post_ids": "{\"facebook\": \"6b37ee355c8f6fc3e0e30422\", \"instagram\": \"6b37ee35ec753477940f8555\", \"instagram_b\": \"6b37ee366aee8a60d3caed34\", \"threads\": \"6b37ee36c88e3dd0e45d6ff1\", \"threads_b\": \"6b37ee37a23709d4b7a5d7fe\", \"linkedin\": \"6b37ee370311811c38d13381\", \"linkedin_b\": \"6b37ee380cf57d4029f1c236\", \"bluesky\": \"6b37ee38b7717c3eebc0d5e6\", \"youtube\": \"6b37ee396bc7e87b311b85c5\", \"youtube_b\": \"6b37ee390c1ddbf13b3555ed\", \"tiktok\": \"6b37ee3a9a6ef3de52af4857\", \"tiktok_b\": \"6b37ee3ac88e3dd0e45d71cb\", \"gbp\": \"6b37ee3b6aee8a60d3caf20b\"}",
+   "channels": [
+    "bluesky",
+    "facebook",
+    "gbp",
+    "instagram",
+    "instagram_b",
+    "linkedin",
+    "linkedin_b",
+    "threads",
+    "threads_b",
+    "tiktok",
+    "tiktok_b",
+    "youtube",
+    "youtube_b"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-01T20:30:00.000Z",
+   "post_date": "2027-01-01",
+   "post_time": "2:30 PM",
+   "copy_facebook": "Still answering reviews in two places?\n\n1. The website health audit in Prospecting is out of beta. The Marketing Audit Report now scores a site from 0 to 100 on loading speed, on-page SEO, security, and compliance and consent.\n2. Trust Center has a new Get Started screen that explains each phone registration in plain terms, shows its status, and shows what to fix if a brand or campaign is rejected.\n3. In Field Services, you can now draw a service area freehand on a map, alongside the radius and ZIP code options.\n4. Google and Facebook reviews now land in Conversations. Reply with AI-drafted suggestions you can edit, see full Facebook review threads, and start Google review disputes right from the inbox.\n\nSend this to whoever runs your HighLevel account. Full release notes are in the first comment.\n\nHappy New Year from all of us at Lewis Marketing.\n\n#HighLevel #MarketingAutomation #NWIowa",
+   "hook": "Still answering reviews in two places?",
+   "title": "Still answering reviews in two places?",
+   "first_comment": "This week's HighLevel release notes: https://highlevel.canny.io/changelog",
+   "alt_text": "Widescreen video: What's new in HighLevel, Dec 28, 2026 to Jan 1, 2027, in Lewis Marketing's year-end look (gold on midnight navy, fireworks lines) with Howie, the Lewis Marketing robot, in a party hat, and a voiceover with captions. Four updates: Website health audit is out of beta; A clearer start for texting registration; Draw your service areas on a map; Answer Google and Facebook reviews in your inbox.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2027-01-01/v169-b.mp4",
+   "format": "video",
+   "copy_instagram": "Still answering reviews in two places?\n\n1. The website health audit in Prospecting is out of beta. The Marketing Audit Report now scores a site from 0 to 100 on loading speed, on-page SEO, security, and compliance and consent.\n2. Trust Center has a new Get Started screen that explains each phone registration in plain terms, shows its status, and shows what to fix if a brand or campaign is rejected.\n3. In Field Services, you can now draw a service area freehand on a map, alongside the radius and ZIP code options.\n4. Google and Facebook reviews now land in Conversations. Reply with AI-drafted suggestions you can edit, see full Facebook review threads, and start Google review disputes right from the inbox.\n\nSend this to whoever runs your HighLevel account. Full release notes are in the first comment.\n\nHappy New Year from all of us at Lewis Marketing.\n\n#HighLevel #GoHighLevel #MarketingAutomation #NWIowa #LewisMarketing",
+   "copy_threads": "Still answering reviews in two places?\n\nNew in HighLevel: reviews in Conversations with AI-drafted replies, the website health audit out of beta, a simpler Trust Center start, and service areas you can draw on a map.\n\nHappy New Year from Lewis Marketing. #HighLevel",
+   "copy_linkedin": "Still answering reviews in two places?\n\nEvery Friday I go through the HighLevel changelog so you don't have to. Here is what shipped in the last week of 2026:\n\n1. Google and Facebook reviews in the Conversations inbox.\n2. The website health audit in Prospecting, now out of beta.\n3. A new Get Started screen in Trust Center.\n4. Freehand service areas on a map in Field Services.\n\nThe one I'd look at first is number 1. Reviews now land in the same inbox as your texts and emails, with AI-drafted replies you can edit before sending, full Facebook review threads, and Google review disputes started from the inbox. Reviewers are created as contacts, and you can merge them with existing ones (merges can't be undone, so take a second look first).\n\nNumber 3 matters for anyone who texts customers. The Trust Center now explains each registration in plain terms, shows its status, and points to what to fix if a brand or campaign is rejected.\n\nThe full release notes are in the first comment. Happy New Year from all of us at Lewis Marketing.\n\n#HighLevel #MarketingAutomation #SmallBusiness",
+   "copy_bluesky": "4 HighLevel updates this week: Google and Facebook reviews in Conversations, the website health audit out of beta, a simpler Trust Center start, and service areas drawn on a map. #HighLevel",
+   "copy_youtube": "Still answering reviews in two places?\n\nEvery Friday I go through the HighLevel changelog so you don't have to. Here is what shipped in the last week of 2026:\n\n1. Google and Facebook reviews in the Conversations inbox.\n2. The website health audit in Prospecting, now out of beta.\n3. A new Get Started screen in Trust Center.\n4. Freehand service areas on a map in Field Services.\n\nThe one I'd look at first is number 1. Reviews now land in the same inbox as your texts and emails, with AI-drafted replies you can edit before sending, full Facebook review threads, and Google review disputes started from the inbox. Reviewers are created as contacts, and you can merge them with existing ones (merges can't be undone, so take a second look first).\n\nNumber 3 matters for anyone who texts customers. The Trust Center now explains each registration in plain terms, shows its status, and points to what to fix if a brand or campaign is rejected.\n\nHappy New Year from all of us at Lewis Marketing.\n\nThis week's HighLevel release notes: https://highlevel.canny.io/changelog\n\n#HighLevel #GoHighLevel #MarketingAutomation",
+   "youtube_title": "What's New in HighLevel: Dec 28, 2026 - Jan 1, 2027",
+   "copy_tiktok": "HighLevel updates this week. Still answering reviews in two places?\n\n1. The website health audit in Prospecting is out of beta. The Marketing Audit Report now scores a site from 0 to 100 on loading speed, on-page SEO, security, and compliance and consent.\n2. Trust Center has a new Get Started screen that explains each phone registration in plain terms, shows its status, and shows what to fix if a brand or campaign is rejected.\n3. In Field Services, you can now draw a service area freehand on a map, alongside the radius and ZIP code options.\n4. Google and Facebook reviews now land in Conversations. Reply with AI-drafted suggestions you can edit, see full Facebook review threads, and start Google review disputes right from the inbox.\n\nSend this to whoever runs your HighLevel account.\n\nHappy New Year from all of us at Lewis Marketing.\n\n#HighLevel #GoHighLevel #MarketingAutomation #SmallBusinessTips #NWIowa",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2027-01-01/v916.mp4",
+   "copy_gbp": "New in HighLevel this week: Google and Facebook reviews now land in the Conversations inbox, with AI-drafted replies and Google review disputes in one place. The website health audit in Prospecting is out of beta, Trust Center has a simpler Get Started screen for phone registrations, and Field Services can map service areas freehand. Happy New Year from Lewis Marketing in Orange City.",
+   "gbp_image": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/hl-weekly/2027-01-01/gbp.png",
+   "cta_link": "https://highlevel.canny.io/changelog"
+  }
+ ]
+}
