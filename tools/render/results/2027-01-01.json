@@ -1,0 +1,38 @@
+{
+ "spec": "daily-social/hl-weekly/specs/2027-01-01.json",
+ "out": "daily/hl-weekly/2027-01-01",
+ "ok": true,
+ "at": "2027-01-01T18:16:19.304450Z",
+ "seconds": 54.1,
+ "qc": {
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ "files": {
+  "cover11-b.jpg": "949b17e24f",
+  "cover11.jpg": "2b60260873",
+  "cover169-b.jpg": "8b6762769c",
+  "cover169.jpg": "e5398f25c7",
+  "cover45-b.jpg": "382ca0ebc0",
+  "cover45.jpg": "53b327849b",
+  "cover916-b.jpg": "42aa659626",
+  "cover916.jpg": "32b4c476bc",
+  "gbp.png": "a6c94af7f4",
+  "qc.json": "71ed98afbe",
+  "v11-b.mp4": "35c32619ab",
+  "v11.mp4": "6c3be51b7b",
+  "v169-b.mp4": "8134439bc6",
+  "v169.mp4": "44a6abddc2",
+  "v45-b.mp4": "023bbbcae9",
+  "v45.mp4": "f218ec4089",
+  "v916-b.mp4": "3ea4e5a7d0",
+  "v916.mp4": "5f76d9b893",
+  "voice-check-b.json": "5cc7765d32",
+  "voice-check.json": "b11f802dc9"
+ },
+ "voiceCheck": {
+  "ok": true,
+  "flagged": []
+ }
+}

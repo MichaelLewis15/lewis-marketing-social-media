@@ -1,0 +1,62 @@
+[
+ {
+  "scene": 0,
+  "text": "Four HighLevel updates shipped this week. The last one puts your reviews right in your inbox.",
+  "spoken": "Four High Level updates shipped this week. The last one puts your reviews right in your inbox.",
+  "heard": "for high -level updates shipped this week. The last one puts your reviews right in your inbox.",
+  "match": 0.993,
+  "ok": true,
+  "diffs": [
+   "four -> for"
+  ]
+ },
+ {
+  "scene": 1,
+  "text": "The website health audit in Prospecting is out of beta. It scores a site from zero to one hundred on speed, on-page SEO, security and consent.",
+  "spoken": "The website health audit in Prospecting is out of beta. It scores a site from zero to one hundred on speed, on-page S.E.O., security and consent.",
+  "heard": "The website health audit and prospecting is out of beta. It scores a site from zero to 100 on speed on page S, EO, security, and consent.",
+  "match": 0.927,
+  "ok": true,
+  "diffs": [
+   "in -> and",
+   "one hundred -> 100",
+   "seo -> s eo"
+  ]
+ },
+ {
+  "scene": 2,
+  "text": "Trust Center has a new Get Started screen. It explains each registration, shows its status, and points you to what to fix if one is rejected.",
+  "spoken": "Trust Center has a new Get Started screen. It explains each registration, shows its status, and points you to what to fix if one is rejected.",
+  "heard": "Trust Center has a new Get Started screen. It explains each registration shows its status and points you to what to fix if one is rejected.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 3,
+  "text": "In Field Services, you can now draw your service area right on a map, instead of only setting a radius or a list of zip codes.",
+  "spoken": "In Field Services, you can now draw your service area right on a map, instead of only setting a radius or a list of zip codes.",
+  "heard": "In field services, you can now draw your service area right on a map, instead of only setting a radius or a list of zip codes.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 4,
+  "text": "And the big one: Google and Facebook reviews now land in Conversations, with AI drafted replies, and Google review disputes, all in one inbox.",
+  "spoken": "And the big one: Google and Facebook reviews now land in Conversations, with A.I. drafted replies, and Google review disputes, all in one inbox.",
+  "heard": "and the big one. Google and Facebook reviews now land in conversations with AI, drafted replies, and Google review disputes all in one inbox.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ },
+ {
+  "scene": 5,
+  "text": "Happy New Year from all of us at Lewis Marketing. And send this to whoever runs your HighLevel account.",
+  "spoken": "Happy New Year from all of us at Lewis Marketing. And send this to whoever runs your High Level account.",
+  "heard": "Happy New Year from all of us at Lewis Marketing. And send this to whoever runs your high -level account.",
+  "match": 1.0,
+  "ok": true,
+  "diffs": []
+ }
+]
