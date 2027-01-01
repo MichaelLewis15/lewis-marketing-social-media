@@ -1,0 +1,46 @@
+{
+ "name": "queue-monthly-recap-2027-01",
+ "records": [
+  {
+   "post_key": "mr-2027-01",
+   "status": "scheduled",
+   "made_by": "queue:monthly-recap-2027-01",
+   "hl_post_ids": "{\"facebook\": \"6b37a4aad877c1cdb92e6041\", \"instagram\": \"6b37a4ab6a0c4ef346609a5c\", \"threads\": \"6b37a4ac276123c1eaebcfb7\", \"linkedin\": \"6b37a4ac9fe0b6ccf0fd275c\", \"bluesky\": \"6b37a4ad6bc7e87b31f9d987\", \"gbp\": \"6b37a4ad4fd1d98903155d6d\", \"youtube\": \"6b37a4ae8be4d138e57f8299\", \"tiktok\": \"6b37a4af4eff5f238d5932dd\"}",
+   "channels": [
+    "bluesky",
+    "facebook",
+    "gbp",
+    "instagram",
+    "linkedin",
+    "threads",
+    "tiktok",
+    "youtube"
+   ],
+   "_create_only": [
+    "title",
+    "hook",
+    "format"
+   ],
+   "schedule_at": "2027-01-01T19:00:00.000Z",
+   "post_date": "2027-01-01",
+   "post_time": "1:00 PM",
+   "copy_facebook": "334 inbound leads in December, up 28% from November.\n\nThat is the combined picture across the 82 client accounts we manage, with no one business named:\n- 334 inbound leads came in for our clients, up 28% from November\n- 16 client businesses grew their leads from November\n- 7 client businesses more than doubled their leads\n\nA lead is only a start. Our clients are the ones who answered the calls, replied to the forms and earned the work, and the credit for December belongs to them. We are grateful to have been part of your 2026.\n\nHere's to building on it together in 2027.\n\n#SmallBusinessMarketing #Siouxland",
+   "hook": "334 inbound leads in December, up 28% from November.",
+   "title": "334 inbound leads in December, up 28% from November.",
+   "alt_text": "Client Results graphic for December 2026 titled Last Month With Lewis Marketing. Three white cards on navy: 334 inbound leads came in for our clients, up 28% from November; 16 client businesses grew their leads from November; 7 client businesses more than doubled their leads. Small print notes the numbers are combined HighLevel CRM data from 82 client accounts Lewis Marketing manages, Dec 1-31, 2026, with no individual client shown. Howie, the Lewis Marketing robot, stands in the corner with both arms raised in celebration.",
+   "media_url": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-recap/s1.png",
+   "format": "graphic",
+   "copy_instagram": "334 inbound leads in December, up 28% from November.\n\nOur client results, combined across the 82 accounts we manage:\n- 334 inbound leads came in for our clients, up 28% from November\n- 16 client businesses grew their leads from November\n- 7 client businesses more than doubled their leads\n\nThe part that counts happened on our clients' side: answering, following up and winning the job. Thank you for a great 2026.\n\nHere's to building on it together in 2027.\n\n#SmallBusinessMarketing #LeadGeneration #SmallBusinessOwner #NWIowa #LewisMarketing",
+   "copy_threads": "334 inbound leads in December, up 28% from November.\n\nCombined across the 82 client accounts we manage:\n- 16 client businesses grew their leads\n- 7 more than doubled them\n\nOur clients answered, followed up and earned the work. Thank you, and here's to 2027. #LeadGeneration",
+   "copy_linkedin": "334 inbound leads in December, up 28% from November.\n\nOn the first of each month we total up results across the client accounts we manage, without pointing to any one business. December, across 82 client accounts, combined:\n\n- 334 inbound leads came in for our clients, up 28% from November\n- 16 client businesses grew their leads from November\n- 7 client businesses more than doubled their leads\n\nThe growth was spread across 16 different businesses, not carried by one or two. Those leads came through websites, Google profiles, ads and the follow-up systems we build inside each CRM.\n\nMost of the credit belongs to our clients. They returned the calls, replied quickly and earned the business that each inquiry could become. It was a privilege to work alongside them this past year.\n\nHere's to building on it together in 2027.\n\n#SmallBusinessMarketing #LeadGeneration #IowaSmallBusiness",
+   "copy_bluesky": "334 inbound leads in December, up 28% from November, across 82 client accounts we manage.\n\n- 16 businesses grew their leads\n- 7 more than doubled them\n\nCredit to our clients. Here's to 2027. #SmallBusiness #LeadGeneration",
+   "copy_gbp": "December client results from Lewis Marketing in Orange City: 334 inbound leads reached the 82 client accounts we manage, up 28% from November. Sixteen client businesses saw their leads grow month over month, and 7 more than doubled them. Our thanks go to the Northwest Iowa businesses behind those numbers, who answered those calls and forms. Here's to a strong 2027 for small businesses across Siouxland.",
+   "gbp_image": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/x/2027-01-01-recap/gbp.png",
+   "cta_link": "https://lewismarketingoc.com/?utm_source=google&utm_medium=organic&utm_campaign=monthly-recap&utm_content=pmr-2027-01",
+   "copy_youtube": "December was up 28% from November for the businesses we work with. The month at a glance, all 82 client accounts we manage added together:\n\n- 334 inbound leads came in for our clients, up 28% from November\n- 16 client businesses grew their leads from November\n- 7 client businesses more than doubled their leads\n\nThe credit belongs to our clients, who returned the calls and earned the work. We are grateful for 2026.\n\nSource: HighLevel CRM data from 82 client accounts Lewis Marketing manages, Dec 1-31, 2026, combined. No individual client shown.\n\nLewis Marketing, Orange City, Iowa: https://lewismarketingoc.com/?utm_source=youtube&utm_medium=social&utm_campaign=monthly-recap&utm_content=pmr-2027-01\n\n#SmallBusinessMarketing #LeadGeneration #LewisMarketing",
+   "youtube_title": "December 2026 Client Results: 334 Leads, Up 28% | Lewis Marketing",
+   "copy_tiktok": "Small business lead generation results: 334 inbound leads for our clients in December, up 28% from November. Thank you, clients. Here's to 2027. #leadgeneration #smallbusinessmarketing #smallbusinessowner #siouxland",
+   "media_916": "https://raw.githubusercontent.com/MichaelLewis15/lewis-marketing-social-media/main/daily/video/2027-01-recap/v916.mp4?v=5c96f654"
+  }
+ ]
+}
